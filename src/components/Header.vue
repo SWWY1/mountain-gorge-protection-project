@@ -1,0 +1,242 @@
+<template>
+    <div class="container">
+        <div class="left-nav">
+            <div class="time">
+                    {{ dateFormat?.split(' ')[1]  }}
+            </div>    
+            <div class="date">
+                <span>
+                {{ dateFormat?.split(' ')[0]  }}
+                {{ dateFormat?.split(' ')[2]  }}
+                </span> 
+            </div>
+
+            <router-link class="overview" to="overview"><span>综合展示</span></router-link>
+            <router-link class="confusion5" to="confusion5"><span>五乱专题</span></router-link>
+        </div>
+        <div class="center-nav">
+            <span>数字秦岭综合监管平台</span>
+        </div>
+        <div class="right-nav">
+            <router-link class="water-air" to="water-air"><span>水质空气专题</span></router-link>
+            <router-link class="fire-alarm" to="fire-alarm"><span>防火专题</span></router-link>
+            <div class="weather">
+                <img src="../assets/images/天气.png" alt="">
+                <span class="temp">16~20℃</span>
+                <span class="air">空气质量：优</span>
+            </div>
+        </div>
+    </div>
+
+</template>
+
+<script setup lang='ts'>
+import {reactive,computed} from 'vue';
+const state = reactive({
+    date: new Date(),
+    weather: {
+        quality: '',
+        temp: 0,
+        icon: '',
+    },
+});
+
+const dateFormat = computed(() => {
+    var y = state.date.getFullYear();
+    var m = state.date.getMonth() + 1;
+    m = m < 10 ? '0' + m : m;
+    var d = state.date.getDate();
+    d = d < 10 ? '0' + d : d;
+    var h = state.date.getHours();
+    h = h < 10 ? '0' + h : h;
+    var minute = state.date.getMinutes();
+    minute = minute < 10 ? '0' + minute : minute;
+    var second = state.date.getSeconds();
+    second = second < 10 ? '0' + second : second;
+    let week = state.date.getDay();
+    return (
+        y +
+        '-' +
+        m +
+        '-' +
+        d +
+        ' ' +
+        h +
+        ':' +
+        minute +
+        ':' +
+        second +
+        ' ' +
+        '星期' +
+        ['日', '一', '二', '三', '四', '五', '六'][week]
+    );
+});
+
+
+
+</script>
+
+<style scoped lang='scss'>
+.container{
+    min-width: 2560px;
+    display: flex;
+}
+.left-nav{
+    display: flex;  
+    text-align: center;
+    .time{
+        font-size: 25px;
+        letter-spacing: 1px;
+        line-height: 42px;
+        text-transform: uppercase;
+        // color: #ffffff;
+        width: 122px;
+        height: 25px;
+    }
+    .date{
+        font-size: 14px;
+        letter-spacing: 0px;
+        line-height: 20px;
+        text-transform: uppercase;
+        width: 61px;
+        height: 32px;
+        font-size: 10px;
+        text-align: left;
+        margin-right: 102px;
+    }
+    .overview{
+        font-size: 22px;
+        color: #F5BD4A;
+        font-weight: 500;
+        // font-family: "Source Han Sans CN";
+        // text-align: right;
+        filter: drop-shadow(0.717px 1.867px 2.5px rgba(25,17,0,0.35));
+        width: 177px;
+        height: 42px;
+        line-height: 42px;
+        background-image: url('../assets/images/综合展示.png');
+        span{
+            background: linear-gradient(
+            180deg,
+            #FFFBF3 16%,
+            #FFC44E 100%
+        );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        }
+
+    }
+    .confusion5{
+        font-size: 22px;
+        color: #7cc1b1;
+        font-weight: 500;
+        // font-family: "Source Han Sans CN";
+        // text-align: right;
+        filter: drop-shadow(0.717px 1.867px 2.5px rgba(1,22,15,0.35));
+        width: 177px;
+        height: 42px;
+        line-height: 42px;
+        background-image: url('../assets/images/五乱专题-绿.png');
+        margin-left: 21px;
+        margin-right: 393px;
+        span{
+            background: linear-gradient(
+            180deg,
+            #FFFBF3 16%,
+            #7cc1b1 100%
+        );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        }
+    }
+}
+.center-nav{
+    font-size: 34px;
+    letter-spacing: 2px;
+    line-height: 37px;
+    text-transform: uppercase;
+    color: #ffffff;
+    font-weight: bold;
+    // font-family: "Source Han Sans CN";
+    filter: drop-shadow(0.927px 2.853px 0px rgba(9,65,44,0.57));
+    width: 371px;
+    height: 35px;
+    span{
+            background: linear-gradient(
+            180deg,
+            #FFFBF3 16%,
+            #61CFA7 100%
+        );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        }
+}
+.right-nav{
+    display: flex;  
+    .water-air{
+        font-size: 22px;
+        color: #7cc1b1;
+        font-weight: 500;
+        // font-family: "Source Han Sans CN";
+        // text-align: right;
+        filter: drop-shadow(0.717px 1.867px 2.5px rgba(1,22,15,0.35));
+        width: 177px;
+        height: 42px;
+        line-height: 42px;
+        background-image: url('../assets/images/五乱专题-绿.png');
+        margin-left: 346px;
+        margin-right: 21px;
+        span{
+            background: linear-gradient(
+            180deg,
+            #FFFBF3 16%,
+            #7cc1b1 100%
+        );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        }
+    }
+    .fire-alarm{
+        font-size: 22px;
+        color: #7cc1b1;
+        font-weight: 500;
+        // font-family: "Source Han Sans CN";
+        // text-align: right;
+        filter: drop-shadow(0.717px 1.867px 2.5px rgba(1,22,15,0.35));
+        width: 177px;
+        height: 42px;
+        line-height: 42px;
+        background-image: url('../assets/images/五乱专题-绿.png');
+        span{
+            background: linear-gradient(
+            180deg,
+            #FFFBF3 16%,
+            #7cc1b1 100%
+        );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        }
+    }
+    .weather{
+        width: 92px;
+        height: 35px;
+        margin-left: 216px;
+        font-size: 14px;
+        img{
+            width: 22px;
+            height: 16px;
+            margin-right: 13px;
+        }
+        .temp{
+            width: 55px;
+            height: 13px;
+            // padding-left: 13px;
+            font-size: 13px;
+        }
+        .air{
+            display: block;
+        }
+    }
+}
+
+</style>
