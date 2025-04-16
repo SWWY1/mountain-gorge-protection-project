@@ -15,7 +15,7 @@
             <router-link class="confusion5" to="confusion5"><span>五乱专题</span></router-link>
         </div>
         <div class="center-nav">
-            <span>数字秦岭综合监管平台</span>
+            <span>山地生态保护项目</span>
         </div>
         <div class="right-nav">
             <router-link class="water-air" to="water-air"><span>水质空气专题</span></router-link>

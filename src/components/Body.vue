@@ -7,7 +7,7 @@
         </div>
 
         <!-- 底部资源 -->
-         <div class="resource" v-for="item in data" :key="item.name">
+         <div class="resource" v-for="item in resourceData" :key="item.name">
             <div class="resource-font"><span>{{ item }}</span></div>
             <div class="resource-img"></div>
          </div>
@@ -18,7 +18,7 @@
 export default{
     data(){
         return{
-            data:['地理时空','专项整治','清除',]
+            resourceData:['地理时空','专项整治','清除',]
         }
     }
 }
