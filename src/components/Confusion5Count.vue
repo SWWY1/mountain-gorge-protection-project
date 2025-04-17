@@ -1,12 +1,33 @@
 <template>
-    <div class="container">        
-        <div class="nav"><span>各区县五乱事件统计</span></div>
-        <AreaConfusion5Count/>
+    <div class="container">
+        <!-- 地址下拉框 -->
+        <el-select-v2
+        class="select"
+        v-model="value"
+        :options="options"
+        placeholder="请选择"
+        style="width: 240px"
+        multiple
+        />
+        <Confusion5CountArea/>
+        <Confusion5CountAnalysis/>
     </div>
 </template>
 
 <script setup lang='ts'>
-import AreaConfusion5Count from './AreaConfusion5Count.vue';
+import { ref } from 'vue'
+import Confusion5CountArea from './Confusion5CountArea.vue';
+import Confusion5CountAnalysis from './Confusion5CountAnalysis.vue';
+
+const initials = ['全市范围内', '高新区', '鄠邑区', '长安区', '灞桥区', '临潼区', '周至县', '蓝田县']
+
+const value = ref([])
+const options = ref(
+    Array.from({ length: 1000 }).map((_, idx) => ({
+        value: `Option ${idx + 1}`,
+        label: `${initials[idx % 10]}`,
+    }))
+)
 
 </script>
 
@@ -14,25 +35,10 @@ import AreaConfusion5Count from './AreaConfusion5Count.vue';
 .container{
     display: flex;
     flex-wrap: wrap;
-    // background-color: red;
-    .nav{
-        width: 100%;
-        display: flex;
-        align-items: center;
-        height: 34px;
-        margin-top: 23px;
-        text-align: left;
-        background-image: url('../assets/images/左-天空地网.png');
-        span{
-            margin-left: 36px;
-            background: linear-gradient(
-            180deg,
-            #EAF9F7 16%,
-            #439479 100%
-        );
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
-        }
+    .select{
+        height: 24px;
+        margin-top: 32px;
+        margin-bottom: -50px;
     }
 }
 </style>

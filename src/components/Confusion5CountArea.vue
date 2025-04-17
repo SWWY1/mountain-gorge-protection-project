@@ -1,5 +1,6 @@
 <template>
-    <div class="container">
+    <div class="container">        
+        <div class="nav"><span>各区县五乱事件统计</span></div>
         <div class="total-left">
             <div class="title-left">
                 <span>各区县五乱事件统计</span>
@@ -21,7 +22,8 @@
 
 <script setup lang='ts'>
 import { ref,onMounted,onBeforeUnmount } from 'vue';
-import * as echarts from 'echarts';  
+import * as echarts from 'echarts'; 
+ 
 
 onMounted(()=>{
     initBarChart()
@@ -51,6 +53,7 @@ const initBarChart=() => {
                 {
                 data: [360, 50, 240, 38, 92, 160],
                 type: 'bar',
+                color:'#E74A4A',
                 showBackground: true,
                 backgroundStyle: {
                     color: 'rgba(180, 180, 180, 0.2)'
@@ -78,8 +81,7 @@ const initRightChart=() => {
             tooltip: {
             trigger: 'axis',
             axisPointer: {
-            // Use axis to trigger tooltip
-            type: 'shadow' // 'shadow' as default; can also be 'line' or 'shadow'
+            type: 'shadow' 
             }
             },
             legend: {},
@@ -90,7 +92,7 @@ const initRightChart=() => {
                 containLabel: true
             },
             xAxis: {
-                type: 'value'
+                type: 'value',
             },
             yAxis: {
                 type: 'category',
@@ -98,8 +100,9 @@ const initRightChart=() => {
             },
             series: [
                 {
-                name: 'Direct',
+                name: '已处置',
                 type: 'bar',
+                color:'#46DAE9',
                 stack: 'total',
                 label: {
                     show: true
@@ -108,11 +111,11 @@ const initRightChart=() => {
                     focus: 'series'
                 },
                 data: [93, 103, 42, 93, 23, 103]
-                // data: [320, 302, 301, 334, 390, 330, 320]
                 },
                 {
-                name: 'Mail Ad',
+                name: '未处置',
                 type: 'bar',
+                color:'#FFC144',
                 stack: 'total',
                 label: {
                     show: true
@@ -122,42 +125,7 @@ const initRightChart=() => {
                 },
                 data: [163, 183, 173, 163, 183, 156]
                 },
-                // {
-                // name: 'Affiliate Ad',
-                // type: 'bar',
-                // stack: 'total',
-                // label: {
-                //     show: true
-                // },
-                // emphasis: {
-                //     focus: 'series'
-                // },
-                // data: [93, 103, 42, 93, 23, 103]
-                // },
-                // {
-                // name: 'Video Ad',
-                // type: 'bar',
-                // stack: 'total',
-                // label: {
-                //     show: true
-                // },
-                // emphasis: {
-                //     focus: 'series'
-                // },
-                // // data: [150, 212, 201, 154, 190, 330, 410]
-                // },
-                // {
-                // name: 'Search Engine',
-                // type: 'bar',
-                // stack: 'total',
-                // label: {
-                //     show: true
-                // },
-                // emphasis: {
-                //     focus: 'series'
-                // },
-                // // data: [820, 832, 901, 934, 1290, 1330, 1320]
-                // }
+
             ]
         }
     )
@@ -177,7 +145,26 @@ const initRightChart=() => {
 
 <style scoped lang='scss'>
 .container{
-    // background-image: url('../assets/images/');
+    .nav{
+        width: 100%;
+        display: flex;
+        align-items: center;
+        height: 34px;
+        margin-top: 23px;
+        text-align: left;
+        margin-bottom: -20px;
+        background-image: url('../assets/images/左-天空地网.png');
+        span{
+            margin-left: 36px;
+            background: linear-gradient(
+            180deg,
+            #EAF9F7 16%,
+            #439479 100%
+        );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        }
+    }
     .title-left{
         width: 264px;
         height: 19px;
