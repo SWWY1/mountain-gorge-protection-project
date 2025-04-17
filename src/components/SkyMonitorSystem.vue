@@ -236,12 +236,14 @@ export default{
             height: 19px;
             line-height: 16px;
             text-align: left;
-            margin-left: 22px;
+            margin: 18px 0 18px 22px;
+            // margin-left: 22px;
+            // margin-bottom: 18px;
+            font-size: 15px;
             background-image: url('../assets/images/资源监测.png');
             background-repeat: no-repeat;
             span{
                 margin-left: 20px;
-                font-size: 12px;
                 color: #fff;
                 top: 5px;
                 background: linear-gradient(
@@ -256,9 +258,9 @@ export default{
     }
     
     .subtitle{
-        color: #ffc144;//#FFFFFF
+        color: #FFFFFF;
         display: flex;
-        margin-left: 40px;
+        margin-left: 20px;
         position: relative;
         .font{
             position: absolute;
@@ -283,6 +285,7 @@ export default{
     .monitor-data{
         text-align: left;
         margin-left: 20px;
+        // margin-bottom: 18px;
         .data-content{
             color: #F0D8A3;
             margin-right: 10px;

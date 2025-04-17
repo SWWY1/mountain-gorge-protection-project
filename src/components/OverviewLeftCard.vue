@@ -52,6 +52,7 @@ const options = ref(
         height: 34px;
         margin-top: 23px;
         text-align: left;
+        font-size: 18px;
         background-image: url('../assets/images/左-天空地网.png');
         span{
             margin-left: 36px;

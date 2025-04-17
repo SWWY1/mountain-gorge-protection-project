@@ -10,10 +10,10 @@
             </div>
         </div>
         <div class="total-rigth">
-            <div class="title-right">
+            <div class="title-line">
                 <span>五乱事件变化趋势图</span>
             </div>
-            <div ref="chartLine" class="chart-right">
+            <div ref="chartLine" class="chart-line">
                 
             </div>
         </div>
@@ -44,35 +44,40 @@ const initRightChart=() => {
                     {
                         name:'乱采乱挖',
                         textStyle:{
-                            color:'#EFF2F1'
+                            color:'#EFF2F1',
+                            fontSize:10
                         },
                         icon:'../assets/images/line图例-4.png'
                     },
                     {
                         name:'乱搭乱建',
                         textStyle:{
-                            color:'#EFF2F1'
+                            color:'#EFF2F1',
+                            fontSize:10
                         },
                         icon:'../assets/images/line图例-4.png'
                     },
                     {
                         name:'乱排乱放',
                         textStyle:{
-                            color:'#EFF2F1'
+                            color:'#EFF2F1',
+                            fontSize:10
                         },
                         icon:'../assets/images/line图例-4.png'
                     },
                     {
                         name:'乱捕乱猎',
                         textStyle:{
-                            color:'#EFF2F1'
+                            color:'#EFF2F1',
+                            fontSize:10
                         },
                         icon:'../assets/images/line图例-4.png'
                     },
                     {
                         name:'乱砍乱伐',
                         textStyle:{
-                            color:'#EFF2F1'
+                            color:'#EFF2F1',
+                            fontSize:10,
                         },
                         icon:'../assets/images/line图例-4.png'
                     }
@@ -178,6 +183,7 @@ const initRightChart=() => {
         line-height: 16px;
         text-align: left;
         margin-left: 35px;
+        margin-bottom: 18px;
         background-image: url('../assets/images/资源监测.png');
         background-repeat: no-repeat;
         span{
@@ -194,12 +200,13 @@ const initRightChart=() => {
             -webkit-text-fill-color: transparent;
         }
     }
-    .title-right{
+    .title-line{
         width: 264px;
         height: 19px;
         line-height: 16px;
         text-align: left;
         margin-left: 35px;
+        margin-bottom: 18px;
         background-image: url('../assets/images/资源监测.png');
         background-repeat: no-repeat;
         span{
@@ -222,11 +229,10 @@ const initRightChart=() => {
         margin-left: 35px;
         font-size: 15px;
     }
-    .chart-right{
+    .chart-line{
         width: 250px;
         height: 250px;
         margin-left: 35px;
-        font-size: 15px;
     }
 
 }

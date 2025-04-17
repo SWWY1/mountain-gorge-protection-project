@@ -80,6 +80,7 @@ export default{
         width: 258px;
         height: 37px;
         margin-bottom: 2px;
+        font-size: 13px;
         text-align: center;
         vertical-align: middle;
         background-image: url('../assets/images/同环比.png');
@@ -100,6 +101,7 @@ export default{
         width: 258px;
         height: 37px;
         margin-bottom: 2px;
+        font-size: 14px;
         text-align: center;
         vertical-align: middle;
         border-collapse:collapse;
@@ -119,26 +121,25 @@ export default{
         td:nth-child(3){
             width: 70px;
         }
+        tr:nth-child(odd){
+            background-image: url('../assets//images/同环比1.png');
+            td:nth-child(3){
+                color: #5CE680;
+            }
+            td:nth-child(4){
+                color: #5CE680;
+            }
+        }
+        tr:nth-child(even){
+            background-image: url('../assets//images/同环比2.png');
+            td:nth-child(3){
+                color: #FF5858;
+            }
+            td:nth-child(4){
+                color: #FF5858;
+            }
+        }
     }
-    table tr:nth-child(odd){
-        background-image: url('../assets//images/同环比1.png');
-        td:nth-child(3){
-            color: #5CE680;
-        }
-        td:nth-child(4){
-            color: #5CE680;
-        }
-    }
-    table tr:nth-child(even){
-        background-image: url('../assets//images/同环比2.png');
-        td:nth-child(3){
-            color: #FF5858;
-        }
-        td:nth-child(4){
-            color: #FF5858;
-        }
-    }
-
 }
 
 </style>
