@@ -27,52 +27,47 @@ export default{
 
 <style scoped lang='scss'>
 .container{
-    width: 2560px;
-    height: 830px;
-}
-.alarm{
-    width: 780px;
-    background-image: url('../assets/images/top-警情通告.png');
-    margin: auto;
-    img{
-        margin-top: 8px;
-    }
-    span{
-        font-size: 16px;
-        line-height: 34px;
-        text-transform: uppercase;
-        color: #ffe3ab;
-        // text-align: center;
-    }
-}
-.resource{
-    display: inline-block;
-    margin-top: 875px;
-    padding-right: 86px;
-    .resource-font{
-        width: 86px;
-        height: 52px;
-        margin: auto;
-        background-image: url('../assets/images/地理时空.png');
+
+    .alarm{
+        width: 100%;
+        background-image: url('../assets/images/top-警情通告.png');
         background-repeat: no-repeat;
+        margin-top: 0;
+        img{
+            margin-top: 8px;
+        }
         span{
-            background: linear-gradient(
-            180deg,
-            #FFFBF3 16%,
-            #36D59A 100%
-            );
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            font-size: 18px;
-            color: #36D59A;
-            font-weight: 500;
-            filter: drop-shadow(0.717px 1.867px 2.5px rgba(1,22,15,0.35));
+            font-size: 16px;
+            line-height: 34px;
+            text-transform: uppercase;
+            color: #ffe3ab;
+            // text-align: center;
         }
+    }
+    .resource{
+        display: inline-block;
+        // margin-bottom: 10px;
+        padding-right: 86px;
+        .resource-font{
+            width: 86px;
+            height: 52px;
+            margin: auto;
+            background-image: url('../assets/images/地理时空.png');
+            background-repeat: no-repeat;
+            span{
+                background: linear-gradient(
+                180deg,
+                #FFFBF3 16%,
+                #36D59A 100%
+                );
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+                font-size: 18px;
+                color: #36D59A;
+                font-weight: 500;
+                filter: drop-shadow(0.717px 1.867px 2.5px rgba(1,22,15,0.35));
+            }
         }
-    
-}
-
-span{
-
+    }
 }
 </style>

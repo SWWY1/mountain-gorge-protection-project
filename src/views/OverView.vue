@@ -1,9 +1,9 @@
 <template>
-    <OverviewLeftCard/>
+    <!-- <OverviewLeftCard/> -->
 </template>
 
 <script setup lang='ts'>
-import OverviewLeftCard from '../components/OverviewLeftCard.vue';
+// import OverviewLeftCard from '../components/OverviewLeftCard.vue';
 
 </script>
 

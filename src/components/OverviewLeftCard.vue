@@ -40,8 +40,6 @@ const options = ref(
 
 <style scoped lang='scss'>
 .left-card{
-    width: 602px;
-    height: 825px;
     color: aquamarine;
     .select{
         margin-top: 32px;

@@ -108,8 +108,6 @@ const dateFormat = computed(() => {
         font-size: 22px;
         color: #F5BD4A;
         font-weight: 500;
-        // font-family: "Source Han Sans CN";
-        // text-align: right;
         filter: drop-shadow(0.717px 1.867px 2.5px rgba(25,17,0,0.35));
         width: 177px;
         height: 42px;
@@ -130,8 +128,6 @@ const dateFormat = computed(() => {
         font-size: 22px;
         color: #7cc1b1;
         font-weight: 500;
-        // font-family: "Source Han Sans CN";
-        // text-align: right;
         filter: drop-shadow(0.717px 1.867px 2.5px rgba(1,22,15,0.35));
         width: 177px;
         height: 42px;
@@ -187,6 +183,7 @@ const dateFormat = computed(() => {
         margin-left: 346px;
         margin-right: 21px;
         span{
+            padding-left: 38px;
             background: linear-gradient(
             180deg,
             #FFFBF3 16%,
@@ -208,6 +205,7 @@ const dateFormat = computed(() => {
         line-height: 42px;
         background-image: url('../assets/images/五乱专题-绿.png');
         span{
+            padding-left: 38px;
             background: linear-gradient(
             180deg,
             #FFFBF3 16%,

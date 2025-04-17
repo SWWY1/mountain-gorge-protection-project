@@ -1,5 +1,5 @@
 <template>
-    <span>aaaa</span>
+   <div></div>
 </template>
 
 <script setup lang='ts'>
