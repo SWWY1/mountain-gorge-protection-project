@@ -85,6 +85,7 @@ const dateFormat = computed(() => {
     display: flex;  
     text-align: center;
     .time{
+        color: #E1E5E4;
         font-size: 25px;
         letter-spacing: 1px;
         line-height: 42px;
@@ -94,6 +95,7 @@ const dateFormat = computed(() => {
         height: 25px;
     }
     .date{
+        color: #E1E5E4;
         font-size: 14px;
         letter-spacing: 0px;
         line-height: 20px;
@@ -153,10 +155,9 @@ const dateFormat = computed(() => {
     text-transform: uppercase;
     color: #ffffff;
     font-weight: bold;
-    // font-family: "Source Han Sans CN";
     filter: drop-shadow(0.927px 2.853px 0px rgba(9,65,44,0.57));
     width: 371px;
-    height: 35px;
+    height: 20px;
     span{
             background: linear-gradient(
             180deg,
@@ -216,6 +217,7 @@ const dateFormat = computed(() => {
         }
     }
     .weather{
+        color: #E1E5E4;
         width: 92px;
         height: 35px;
         margin-left: 216px;
@@ -226,12 +228,14 @@ const dateFormat = computed(() => {
             margin-right: 13px;
         }
         .temp{
+            color: #E1E5E4;
             width: 55px;
             height: 13px;
             // padding-left: 13px;
             font-size: 13px;
         }
         .air{
+            color: #E1E5E4;
             display: block;
         }
     }

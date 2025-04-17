@@ -32,13 +32,19 @@ import Confudion5Count from './components/Confusion5Count.vue'
 <style lang="less">
 #app{
     max-width: 2560px;
-    background: rgb(255, 255, 255);
+    background-image: url('./assets/images/背景.png');
+    }
+    .header-top{
+        margin-top: 30px;
+        margin-left: 50px;
     }
 .container{
+    margin-top: 40px;
     display: flex;
     .overview-left{
         width: 602px;
         height: 825px;
+        margin-left: 50px;
     }
     .body-center{
         width: 1356px;
@@ -48,6 +54,7 @@ import Confudion5Count from './components/Confusion5Count.vue'
     .confusion5-right{
         width: 602px;
         height: 825px;
+        margin-right: 50px;
     }
 }
 </style>

@@ -11,13 +11,17 @@
         <tr>
             <td>{{item.id}}</td>
             <td>{{item.type}}</td>
-            <td>{{item.same}}</td>
-            <td>{{item.ring}}</td>
+            <td><img :src="item.src" alt="">{{item.same}}</td>
+            <td><img :src="item.src" alt="">{{item.ring}}</td>
         </tr>
     </table>
 </template>
 
 <script>
+import bgImg2 from '../assets/images/红上.png'
+import bgImg1 from '../assets/images/绿下.png'
+import sameImg from '../assets/images/同环比1.png'
+import ringImg from '../assets/images/同环比2.png'
 export default{
     data(){
         return{
@@ -27,32 +31,42 @@ export default{
                     type:'乱砍乱伐',
                     same:'0.25',
                     ring:'0.13',
+                    src:bgImg1,
+                    pic:sameImg
                 },
                 {
                     id:'02',
                     type:'乱捕乱猎',
                     same:'1.26',
                     ring:'0.26',
+                    src:bgImg2,
+                    pic:ringImg
                 },
                 {
                     id:'03',
                     type:'乱搭乱建',
                     same:'0.25',
                     ring:'0.13',
+                    src:bgImg1,
+                    pic:sameImg
                 },
                 {
                     id:'04',
                     type:'乱排乱放',
                     same:'1.26',
                     ring:'0.26',
+                    src:bgImg2,
+                    pic:ringImg
                 },
                 {
                     id:'05',
                     type:'乱采乱挖',
                     same:'0.25',
                     ring:'0.13',
+                    src:bgImg1,
+                    pic:sameImg
                 },
-            ]
+            ],
         }
     }
 }
@@ -68,7 +82,7 @@ export default{
         margin-bottom: 2px;
         text-align: center;
         vertical-align: middle;
-        background-image: url('../assets/images/');
+        background-image: url('../assets/images/同环比.png');
         td:first-child{
             width: 58px;
         }
@@ -88,6 +102,11 @@ export default{
         margin-bottom: 2px;
         text-align: center;
         vertical-align: middle;
+        border-collapse:collapse;
+        background-image: url('../assets/images/同环比1.png');
+        img{
+            margin-right: 4px;
+        }
         td:first-child{
             width: 58px;
         }
@@ -101,6 +120,25 @@ export default{
             width: 70px;
         }
     }
+    table tr:nth-child(odd){
+        background-image: url('../assets//images/同环比1.png');
+        td:nth-child(3){
+            color: #5CE680;
+        }
+        td:nth-child(4){
+            color: #5CE680;
+        }
+    }
+    table tr:nth-child(even){
+        background-image: url('../assets//images/同环比2.png');
+        td:nth-child(3){
+            color: #FF5858;
+        }
+        td:nth-child(4){
+            color: #FF5858;
+        }
+    }
+
 }
 
 </style>

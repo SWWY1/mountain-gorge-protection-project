@@ -40,9 +40,11 @@ const options = ref(
 
 <style scoped lang='scss'>
 .left-card{
-    color: aquamarine;
+    color: #B8FFE8;
+    background-image: url('../assets//images/天地网背景.png');
     .select{
         margin-top: 32px;
+        opacity: 0.3;
     }
     .nav{
         display: flex;

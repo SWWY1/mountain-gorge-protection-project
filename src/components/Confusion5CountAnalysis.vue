@@ -29,46 +29,6 @@ onMounted(()=>{
     initRightChart()
 })
 
-// const chartBar = ref()
-// let barChart;
-// const initBarChart=() => {
-//     barChart = echarts.init(chartBar.value)
-//     barChart.setOption(
-//         {
-//             grid: {
-//                 left: '4%',
-//                 right: '4%',
-//                 bottom: '3%',
-//                 containLabel: true
-//             },
-//             xAxis: {
-//             type: 'category',
-//             data: ['长安', '临潼', '鄠邑', '周至', '灞桥', '蓝田']
-//         },
-//             yAxis: {
-//                 type: 'value',
-//             },
-//             series: [
-//                 {
-//                 data: [360, 50, 240, 38, 92, 160],
-//                 type: 'bar',
-//                 showBackground: true,
-//                 backgroundStyle: {
-//                     color: 'rgba(180, 180, 180, 0.2)'
-//                 }
-//                 }
-//             ]
-//         }
-//     )
-//     const obs =new ResizeObserver(()=>{
-//         barChart.resize()
-//         })
-
-//         obs.observe(chartBar.value)
-//         onBeforeUnmount( ()=>{
-//             obs.disconnect()
-//         })
-// }
 
 const chartLine = ref()
 let linetChart;
@@ -76,9 +36,6 @@ const initRightChart=() => {
     linetChart = echarts.init(chartLine.value)
     linetChart.setOption(
         {
-            title: {
-            // text: 'Stacked Line'
-            },
             tooltip: {
                 trigger: 'axis'
             },
@@ -130,7 +87,6 @@ const initRightChart=() => {
             },
             toolbox: {
                 feature: {
-                saveAsImage: {}
                 }
             },
             xAxis: {
@@ -195,6 +151,7 @@ const initRightChart=() => {
 
 <style scoped lang='scss'>
 .container{
+    margin: 0;
     .nav{
         width: 100%;
         display: flex;
@@ -260,13 +217,13 @@ const initRightChart=() => {
         }
     }
     .bar-chart{
-        width: 264px;
+        width: 250px;
         height: 250px;
         margin-left: 35px;
         font-size: 15px;
     }
     .chart-right{
-        width: 264px;
+        width: 250px;
         height: 250px;
         margin-left: 35px;
         font-size: 15px;

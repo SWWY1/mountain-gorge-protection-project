@@ -33,12 +33,16 @@ const options = ref(
 
 <style scoped lang='scss'>
 .container{
+    width: 601px;
     display: flex;
     flex-wrap: wrap;
+    margin: 0;
+    color: #F1F3F3;
     .select{
         height: 24px;
         margin-top: 32px;
         margin-bottom: -50px;
+        opacity: 0.3;
     }
 }
 </style>
