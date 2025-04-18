@@ -23,20 +23,19 @@
             <div class="subtitle">
                 <img :src="item.pic" >
                 <div class="font" >
-                    <span class="subtitle-font">{{ item.subtitle }}</span> <span class="subtitle-num">{{ item.num }}</span><span class="subtitle-unit">{{ item.unit }}</span>
+                    <span class="subtitle-font">{{ item.subtitle }}</span>
+                    <span class="subtitle-num">{{ item.num }}</span>
+                    <span class="subtitle-unit">{{ item.unit }}</span>
                 </div>
             </div>
             <!-- 数据 -->
-            <div class="monitor-data">
-                <span class="monitor-data-title">{{ item.dataCon.name1 }}</span><span class="data-content">{{ item.dataCon.content1 }}</span>
-                <span class="monitor-data-title">{{ item.dataCon.name2 }}</span><span class="data-content">{{ item.dataCon.content2 }}</span>
-                <span class="monitor-data-title">{{ item.dataCon.name3 }}</span><span class="data-content">{{ item.dataCon.content3 }}</span>
-                <span class="monitor-data-title">{{ item.dataCon.name4 }}</span><span class="data-content">{{ item.dataCon.content4 }}</span>
-                <span class="monitor-data-title">{{ item.dataCon.name5 }}</span><span class="data-content">{{ item.dataCon.content5 }}</span>
-                <span class="monitor-data-title">{{ item.dataCon.name6 }}</span><span class="data-content">{{ item.dataCon.content6 }}</span>
-                <span class="monitor-data-title">{{ item.dataCon.name7 }}</span><span class="data-content">{{ item.dataCon.content7 }}</span>
-                <span class="monitor-data-title">{{ item.dataCon.name8 }}</span><span class="data-content">{{ item.dataCon.content8 }}</span>
-            </div> 
+            <div class="detail-data">
+                <div class="monitor-data" v-for="itemChild in item.dataCon" :key="itemChild">
+                    <img src="../assets/images/左-小三角.png" alt="">
+                    <span class="monitor-data-title">{{ itemChild.name }}</span>
+                    <span class="data-content">{{ itemChild.content }}</span>
+                </div>
+            </div>
         </div>
     </div>
 </template>
@@ -92,23 +91,40 @@ export default{
                     pic:satellite,
                     num:5,
                     unit:'颗',
-                    dataCon:{
-                        name1:'监测类型:',
-                        content1:'五乱、火情',
-                        name2:'可用卫星:',
-                        content2:'3颗',
-                        name3:'影像类型:',
-                        content3:'可见光',
-                        name4:'监测周期:',
-                        content4:'逐月',
-                        name5:'监测类型:',
-                        content5:'水质',
-                        name6:'可用卫星:',
-                        content6:'3颗',
-                        name7:'影像类型:',
-                        content7:'高谱光',
-                        name8:'监测周期:',
-                        content8:'逐月',}
+                    dataCon:[
+                        {
+                            name:'监测类型：',
+                            content:'五乱、火情',
+                        },
+                        {
+                            name:'可用卫星：',
+                            content:'3颗',
+                        },
+                        {
+                            name:'影像类型：',
+                            content:'可见光',
+                        },
+                        {
+                            name:'监测周期：',
+                            content:'逐月',
+                        },
+                        {
+                            name:'监测类型：',
+                            content:'水质',
+                        },
+                        {
+                            name:'可用卫星：',
+                            content:'2颗',
+                        },
+                        {
+                            name:'影像类型：',
+                            content:'高谱光',
+                        },
+                        {
+                            name:'监测周期：',
+                            content:'逐月',
+                        },
+                    ]
                 },
                 {
                     title:'无人机监测',
@@ -117,23 +133,29 @@ export default{
                     pic:uav,
                     num:52,
                     unit:'架',
-                    dataCon:{
-                        name1:'飞行架次:',
-                        content1:'70次',
-                        name2:'飞行里程:',
-                        content2:'220km',
-                        name3:'飞行时长:',
-                        content3:'5h',
-                        name4:'巡查面积:',
-                        content4:'500km²',
-                        name5:'重点区域覆盖范围:',
-                        content5:'120%',
-                        name6:'',
-                        content6:'',
-                        name7:'',
-                        content7:'',
-                        name8:'',
-                        content8:'',}
+                    dataCon:[
+                        {
+                            name:'飞行架次：',
+                            content:'70次',
+                        },
+                        {
+                            name:'飞行里程：',
+                            content:'220km',
+                        },
+                        {
+                            name:'飞行时长：',
+                            content:'5h',
+                        },
+                        {
+                            name:'巡查面积：',
+                            content:'500km²',
+                        },
+                        {
+                            name:'重点区域覆盖范围：',
+                            content:'120%',
+                        },
+                        
+                    ]
                 },
                 {
                     title:'地面传感器监测',
@@ -142,23 +164,33 @@ export default{
                     pic:floor,
                     num:1005,
                     unit:'处',
-                    dataCon:{
-                        name1:'省行业部门:',
-                        content1:'120/125',
-                        name2:'市行业部门:',
-                        content2:'120/125',
-                        name3:'区县:',
-                        content3:'120/125',
-                        name4:'一般保护区覆盖率:',
-                        content4:'88%',
-                        name5:'建设控制地带覆盖率:',
-                        content5:'88%',
-                        name6:'水源覆盖率:',
-                        content6:'100%',
-                        name7:'',
-                        content7:'',
-                        name8:'',
-                        content8:'',}
+                    dataCon:[
+                        {
+                            name:'省行业部门：',
+                            content:'120/125',
+                        },
+                        {
+                            name:'市行业部门：',
+                            content:'120/125',
+                        },
+                        {
+                            name:'区县：',
+                            content:'120/125',
+                        },
+                        {
+                            name:'一般保护区覆盖率：',
+                            content:'88%',
+                        },
+                        {
+                            name:'建设控制地带覆盖率：',
+                            content:'88%',
+                        },
+                        {
+                            name:'水源覆盖率：',
+                            content:'100%',
+                        },
+                        
+                    ]
                 },
                 {
                     title:'网格员巡查监测',
@@ -167,24 +199,35 @@ export default{
                     pic:worker,
                     num:88,
                     unit:'人',
-                    dataCon:{
-                        name1:'巡查网格',
-                        content1:'70个',
-                        name2:'巡查里程',
-                        content2:'220km ',
-                        name3:'',
-                        content3:'',
-                        name4:'',
-                        content4:'',
-                        name5:'',
-                        content5:'',
-                        name6:'',
-                        content6:'',
-                        name7:'',
-                        content7:'',
-                        name8:'',
-                        content8:'',},
-            },
+                    dataCon:[
+                        {
+                            name:'巡查网格：',
+                            content:'70个',
+                        },
+                        {
+                            name:'巡查里程：',
+                            content:'220km ',
+                        },
+
+                    ]
+                },
+                // {
+                //     subtitle:'监督巡查:',
+                //     pic:check,
+                //     num:8,
+                //     unit:'人',
+                //     dataCon:[
+                //         {
+                //             name:'人均在线时长：',
+                //             content:'5h',
+                //         },
+                //         {
+                //             name:'网格覆盖率：',
+                //             content:'99% ',
+                //         },
+
+                //     ]
+                // },
             ],
 
         }
@@ -196,18 +239,23 @@ export default{
 <style scoped lang='scss'>
 .monitor-total{
     display: flex;
+    margin-left: 23px;
     .monitor-num{
         width: 146px;
+        height: 43px;
         display: flex;
+        align-items: flex-end;
         flex-wrap: wrap;
+        padding: 25px 0 23px 0;
         img{
+            width: 43px;
+            height: 43px;
             margin: 7px 9px 9px 5px;
         }
         .total{
-            padding-top: 25px;
         .total-font{
             height: 14px;
-            font-size: 14px;
+            font-size: 15px;
             margin-bottom: 8px;
         }
         .num{
@@ -236,31 +284,20 @@ export default{
             height: 19px;
             line-height: 16px;
             text-align: left;
-            margin: 18px 0 18px 22px;
-            // margin-left: 22px;
-            // margin-bottom: 18px;
+            margin-left: 23px;
             font-size: 15px;
             background-image: url('../assets/images/资源监测.png');
             background-repeat: no-repeat;
             span{
                 margin-left: 20px;
                 color: #fff;
-                top: 5px;
-                background: linear-gradient(
-                    180deg,
-                    #EAF9F7 16%,
-                    #439479 100%
-                );
-                -webkit-background-clip: text;
-                -webkit-text-fill-color: transparent;
             }
         }
     }
-    
     .subtitle{
         color: #FFFFFF;
         display: flex;
-        margin-left: 20px;
+        margin: 10px 0 0 24px;
         position: relative;
         .font{
             position: absolute;
@@ -270,6 +307,11 @@ export default{
             .subtitle-font{
                 font-size: 16px;
                 font-weight: bold;
+                // background: linear-gradient(
+                // 180deg,
+                // #EAF9F7 16%,
+                // #439479 100%
+                // );
             }
             .subtitle-num{
                 font-size: 24px;
@@ -281,15 +323,17 @@ export default{
             }
         }
     }
-
+.detail-data{
+    display: flex;
+    font-size: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 24px;
     .monitor-data{
-        text-align: left;
-        margin-left: 20px;
-        // margin-bottom: 18px;
+        display: flex;
         .data-content{
             color: #F0D8A3;
-            margin-right: 10px;
         }
     }
+}
 }
 </style>

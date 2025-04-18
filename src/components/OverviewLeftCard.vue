@@ -6,16 +6,17 @@
         v-model="value"
         :options="options"
         placeholder="请选择"
-        style="width: 240px"
+        style="width: 207px"
+        suffix-icon="el-icon-triangle"
         multiple
         />
 
         <!-- 天地网检测体系 -->
-         <div class="sky-monitor-system">
+        <div class="sky-monitor-system">
             <div class="nav"><span>天空地网监测体系</span></div>
             <!-- 不同方式监测数量展示 -->
             <SkyMonitorSystem/>
-         </div>
+        </div>
 
     </div>
 
@@ -39,6 +40,10 @@ const options = ref(
 </script>
 
 <style scoped lang='scss'>
+.el-icon-triangle{
+    background: url('../assets/images/倒三角.png') center center no-repeat;
+    background-size: 4px;
+}
 .left-card{
     color: #B8FFE8;
     margin-top: 34px;
@@ -47,12 +52,11 @@ const options = ref(
         opacity: 0.3;
     }
     .nav{
+        height: 36px;
+        font-size: 18px;
+        margin-top: 23px;
         display: flex;
         align-items: center;
-        height: 36px;
-        margin-top: 23px;
-        text-align: left;
-        font-size: 18px;
         background-image: url('../assets/images/左-天空地网.png');
         span{
             margin-left: 36px;

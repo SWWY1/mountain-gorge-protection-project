@@ -190,7 +190,7 @@ const initRightChart=() => {
             background-repeat: no-repeat;
             span{
                 margin-left: 20px;
-                font-size: 12px;
+                font-size: 15px;
                 color: #fff;
             }
         }
@@ -214,7 +214,7 @@ const initRightChart=() => {
             background-repeat: no-repeat;
             span{
                 margin-left: 20px;
-                font-size: 12px;
+                font-size: 15px;
                 color: #fff;
             }
         }
