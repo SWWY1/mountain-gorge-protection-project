@@ -40,7 +40,6 @@ import ScaleBox from './components/ScaleBox.vue'
     .body-center{
         width: 1356px;
         height: 825px;
-        display: flex;
     }
     .confusion5-right{
         width: 602px;
