@@ -1,20 +1,20 @@
 <template>
     <div class="container">        
         <div class="nav"><span>各区县五乱事件统计</span></div>
+        <!-- 左侧柱状图 -->
         <div class="total-left">
             <div class="title-left">
                 <span>各区县五乱事件统计</span>
             </div>
             <div ref="chartBar" class="bar-chart">
-
             </div>
         </div>
-        <div class="total-rigth">
+        <!-- 右侧条形图 -->
+        <div class="total-right">
             <div class="title-right">
                 <span>各区县五乱事件处置率</span>
             </div>
             <div ref="chartRight" class="chart-right">
-                
             </div>
         </div>
     </div>
@@ -143,83 +143,73 @@ const initRightChart=() => {
 
 </script>
 
-<style scoped lang='scss'>
+<style scoped lang='less'>
 .container{
+    background-image: url('../assets/images/五乱背景.png');
     .nav{
         width: 100%;
+        height: 36px;
         display: flex;
-        align-items: center;
-        height: 34px;
-        margin-top: 23px;
+        font-size: 18px;
         text-align: left;
-        margin-bottom: -20px;
+        align-items: center;
         background-image: url('../assets/images/左-天空地网.png');
         span{
             margin-left: 36px;
             background: linear-gradient(
             180deg,
             #EAF9F7 16%,
-            #439479 100%
+            #61CDA7 100%
         );
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
         }
     }
-    .title-left{
-        width: 264px;
-        height: 19px;
-        line-height: 16px;
-        text-align: left;
-        margin-left: 35px;
-        background-image: url('../assets/images/资源监测.png');
-        background-repeat: no-repeat;
-        span{
-            margin-left: 20px;
+    .total-left{
+        .title-left{
+            width: 264px;
+            height: 19px;
+            line-height: 16px;
+            text-align: left;
+            margin-top: 20px;
+            margin-left: 35px;
+            background-image: url('../assets/images/资源监测.png');
+            background-repeat: no-repeat;
+            span{
+                margin-left: 20px;
+                font-size: 12px;
+                color: #fff;
+            }
+        }
+        .bar-chart{
+            width: 258px;
+            height: 300px;
             font-size: 12px;
-            color: #fff;
-            top: 5px;
-            background: linear-gradient(    
-                180deg,
-                #EAF9F7 16%,
-                #439479 100%
-            );
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
+            margin-left: 35px;
         }
     }
-    .title-right{
-        width: 264px;
-        height: 19px;
-        line-height: 16px;
-        text-align: left;
-        margin-left: 35px;
-        background-image: url('../assets/images/资源监测.png');
-        background-repeat: no-repeat;
-        span{
-            margin-left: 20px;
-            font-size: 12px;
-            color: #fff;
-            top: 5px;
-            background: linear-gradient(
-                180deg,
-                #EAF9F7 16%,
-                #439479 100%
-            );
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
+    .total-right{
+        .title-right{
+            width: 264px;
+            height: 19px;
+            line-height: 16px;
+            text-align: left;
+            margin-top: 20px;
+            margin-left: 35px;
+            background-image: url('../assets/images/资源监测.png');
+            background-repeat: no-repeat;
+            span{
+                margin-left: 20px;
+                font-size: 12px;
+                color: #fff;
+            }
         }
-    }
-    .bar-chart{
-        width: 264px;
-        height: 250px;
-        margin-left: 35px;
-        font-size: 15px;
-    }
-    .chart-right{
-        width: 264px;
-        height: 250px;
-        margin-left: 35px;
-        font-size: 15px;
+        .chart-right{
+            width: 258px;
+            height: 300px;
+            font-size: 12px;
+            margin-left: 35px;
+        }
     }
 
 }

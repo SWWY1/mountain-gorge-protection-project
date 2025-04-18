@@ -20,6 +20,7 @@ export default{
     width: 86px;
     height: 59px;
     display: flex;
+    margin: 0  43px;
     justify-content: center;
     background-image: url('../assets/images/地理时空.png');
     background-repeat: no-repeat;

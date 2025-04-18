@@ -84,24 +84,28 @@ export default{
         text-align: center;
         vertical-align: middle;
         background-image: url('../assets/images/同环比.png');
+        th{
+            // width: 258px;
+            // height: 37px;
+        }
         td:first-child{
-            width: 58px;
+            width: 52px;
         }
         td:nth-child(2){
-            width: 70px;
+            width: 72px;
         }
         td:nth-child(3){
-            width: 70px;
+            width: 72px;
         }
         td:nth-child(3){
-            width: 70px;
+            width: 72px;
         }
     }
     .change-body{
         width: 258px;
         height: 37px;
-        margin-bottom: 2px;
         font-size: 14px;
+        margin-bottom: 2px;
         text-align: center;
         vertical-align: middle;
         border-collapse:collapse;

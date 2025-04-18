@@ -41,7 +41,7 @@ const options = ref(
 <style scoped lang='scss'>
 .left-card{
     color: #B8FFE8;
-    background-image: url('../assets//images/天地网背景.png');
+    margin-top: 34px;
     .select{
         margin-top: 32px;
         opacity: 0.3;
@@ -49,7 +49,7 @@ const options = ref(
     .nav{
         display: flex;
         align-items: center;
-        height: 34px;
+        height: 36px;
         margin-top: 23px;
         text-align: left;
         font-size: 18px;
@@ -64,6 +64,9 @@ const options = ref(
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
         }
+    }
+    .sky-monitor-system{
+        background-image: url('../assets//images/天地网背景.png');
     }
 }
 </style>

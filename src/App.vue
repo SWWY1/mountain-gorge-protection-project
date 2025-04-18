@@ -37,7 +37,7 @@ import ScaleBox from './components/ScaleBox.vue'
         margin-left: 50px;
     }
     .body-center{
-        width: 1356px;
+        width: 1276px;
         height: 825px;
     }
     .confusion5-right{

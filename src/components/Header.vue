@@ -1,5 +1,6 @@
 <template>
     <div class="container">
+        <!-- 左侧导航栏 -->
         <div class="left-nav">
             <div class="time">
                     {{ dateFormat?.split(' ')[1]  }}
@@ -10,20 +11,21 @@
                 {{ dateFormat?.split(' ')[2]  }}
                 </span> 
             </div>
-
             <router-link class="overview" to="overview"><span>综合展示</span></router-link>
             <router-link class="confusion5" to="confusion5"><span>五乱专题</span></router-link>
         </div>
+        <!-- 主题 -->
         <div class="center-nav">
             <span>山地生态保护项目</span>
         </div>
+        <!-- 右侧导航栏 -->
         <div class="right-nav">
             <router-link class="water-air" to="water-air"><span>水质空气专题</span></router-link>
             <router-link class="fire-alarm" to="fire-alarm"><span>防火专题</span></router-link>
             <div class="weather">
                 <img src="../assets/images/天气.png" alt="">
                 <span class="temp">16~20℃</span>
-                <span class="air">空气质量：优</span>
+                <span class="air">空气质量：<span class="type">优</span></span>
             </div>
         </div>
     </div>
@@ -158,11 +160,12 @@ const dateFormat = computed(() => {
     filter: drop-shadow(0.927px 2.853px 0px rgba(9,65,44,0.57));
     width: 371px;
     height: 20px;
-    span{
-            background: linear-gradient(
-            180deg,
-            #FFFBF3 16%,
-            #61CFA7 100%
+    span{           
+        padding-left: 35px;
+        background: linear-gradient(
+        180deg,
+        #FFFBF3 16%,
+        #61CFA7 100%
         );
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
@@ -184,7 +187,7 @@ const dateFormat = computed(() => {
         margin-left: 346px;
         margin-right: 21px;
         span{
-            padding-left: 38px;
+            padding-left: 30px;
             background: linear-gradient(
             180deg,
             #FFFBF3 16%,
@@ -206,7 +209,7 @@ const dateFormat = computed(() => {
         line-height: 42px;
         background-image: url('../assets/images/五乱专题-绿.png');
         span{
-            padding-left: 38px;
+            padding-left: 45px;
             background: linear-gradient(
             180deg,
             #FFFBF3 16%,
@@ -228,15 +231,17 @@ const dateFormat = computed(() => {
             margin-right: 13px;
         }
         .temp{
-            color: #E1E5E4;
+            color: #1BD78A;
             width: 55px;
             height: 13px;
-            // padding-left: 13px;
             font-size: 13px;
         }
         .air{
             color: #E1E5E4;
             display: block;
+        }
+        .type{
+            color: #1BD78A;
         }
     }
 }
