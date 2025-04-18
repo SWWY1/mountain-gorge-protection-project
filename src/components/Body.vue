@@ -1,21 +1,20 @@
 <template>
     <div class="container">
         <!-- 警情通知 -->
-        <WarningInform/>
+        <WarningInform class="warning"/>
         <!-- 顶部事件 -->
-        <TopEvents/>
+        <TopEvents class="events"/>
         <!-- 内容 -->
-        <BodyContent/>
+        <CenterContent class="content"/>
         <!-- 底部资源 -->
-        <BottomResource/>
-
+        <BottomResource class="resource"/>
     </div>
 </template>
 
 <script setup>
 import WarningInform from './WarningInform.vue';
 import TopEvents from './TopEvents.vue';
-import BodyContent from './BodyContent.vue';
+import CenterContent from './CenterContent.vue';
 import BottomResource from './BottomResource.vue';
 
 
@@ -25,5 +24,6 @@ import BottomResource from './BottomResource.vue';
 .container{
     display: flex;
     flex-wrap: wrap;
+    justify-content: center;
 }
 </style>

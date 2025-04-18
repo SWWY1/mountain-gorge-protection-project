@@ -30,7 +30,6 @@ import ScaleBox from './components/ScaleBox.vue'
     margin-left: 50px;
 }
 .container{
-    margin-top: 40px;
     display: flex;
     .overview-left{
         width: 602px;

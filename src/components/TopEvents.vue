@@ -1,11 +1,9 @@
 <template>
-    <div class="container">
-        <!-- 顶部事件 -->
-        <div class="events" v-for="item in eventsData" :key="item">
-            <div class="events-num">{{ item.num }}</div>
-            <div class="events-unit">{{ item.unit }}</div>
-            <div class="events-title">{{ item.title }}</div>
-        </div>
+    <!-- 顶部事件 -->
+    <div class="events" v-for="item in eventsData" :key="item">
+        <div class="events-num">{{ item.num }}</div>
+        <div class="events-unit">{{ item.unit }}</div>
+        <div class="events-title">{{ item.title }}</div>
     </div>
 </template>
 
@@ -51,11 +49,53 @@ export default{
 
 </script>
 
-<style scoped lang='scss'>
-.container{
-    width: 1356px;
-    height: 130px;
+<style  lang='less'>
+.events{
     display: flex;
-
+    width: 161px;
+    height: 66px;
+    align-items: center;
+    justify-content: center;
+    background-image: url('../assets/images/175乱搭乱建.png');
+    background-repeat: no-repeat;
+    color: #fff;
+    margin-left: 18px;
+    vertical-align: bottom;
+    .events-num{
+        color: #ffc144;
+        font-size: 24px;
+        font-weight: bold;
+    }
+    .events-unit{
+        color: #ffc144;
+        font-size: 15px;
+        font-weight: 100;
+        margin-left: 4px;
+        margin-right: 10px;
+    }
+    .events-title{
+        font-size: 15px;
+        font-weight: 500;
+    }
+}
+.events:first-child{
+    background-image: url('../assets/images/886乱采乱挖.png');
+    background-repeat: no-repeat;
+    color: #FFB0B0;
+    margin-left: 0;
+    .events-num{
+        font-size: 24px;
+        font-weight: bold;
+        color: #FFB0B0;
+    }
+    .events-unit{
+        font-size: 15px;
+        font-weight: 100;
+        color: #FFB0B0;
+    }
+    .events-title{
+        font-size: 15px;
+        font-weight: 500;
+    }
 }
 </style>
