@@ -27,13 +27,24 @@
                     <span class="subtitle-num">{{ item.num }}</span>
                     <span class="subtitle-unit">{{ item.unit }}</span>
                 </div>
+                <img class="font1-img" :src="item.pic1" >
+                <div class="font1" >
+                    <span class="subtitle-font">{{ item.subtitle1 }}</span>
+                    <span class="subtitle-num">{{ item.num1 }}</span>
+                    <span class="subtitle-unit">{{ item.unit1 }}</span>
+                </div>
             </div>
             <!-- 数据 -->
             <div class="detail-data">
-                <div class="monitor-data" v-for="itemChild in item.dataCon" :key="itemChild">
-                    <img src="../assets/images/左-小三角.png" alt="">
+                <div class="detail-monitor-data" v-for="itemChild in item.dataCon" :key="itemChild">
+                    <img src="../assets/images/左-小三角.png" >
                     <span class="monitor-data-title">{{ itemChild.name }}</span>
                     <span class="data-content">{{ itemChild.content }}</span>
+                </div>
+                <div class="detail-monitor-data" v-for="itemChild1 in item.dataCon1" :key="itemChild1">
+                    <img src="../assets/images/左-小三角.png" >
+                    <span class="monitor-data-title">{{ itemChild1.name }}</span>
+                    <span class="data-content">{{ itemChild1.content }}</span>
                 </div>
             </div>
         </div>
@@ -196,9 +207,13 @@ export default{
                     title:'网格员巡查监测',
                     src:bgimage,
                     subtitle:'网格员:',
+                    subtitle1:'监督检查:',
                     pic:worker,
+                    pic1:check,
                     num:88,
+                    num1:8,
                     unit:'人',
+                    unit1:'人',
                     dataCon:[
                         {
                             name:'巡查网格：',
@@ -208,26 +223,18 @@ export default{
                             name:'巡查里程：',
                             content:'220km ',
                         },
-
+                    ],
+                    dataCon1:[
+                        {
+                            name:'人均在线时长：',
+                            content:'5h',
+                        },
+                        {
+                            name:'网格覆盖率：',
+                            content:'99%',
+                        },
                     ]
                 },
-                // {
-                //     subtitle:'监督巡查:',
-                //     pic:check,
-                //     num:8,
-                //     unit:'人',
-                //     dataCon:[
-                //         {
-                //             name:'人均在线时长：',
-                //             content:'5h',
-                //         },
-                //         {
-                //             name:'网格覆盖率：',
-                //             content:'99% ',
-                //         },
-
-                //     ]
-                // },
             ],
 
         }
@@ -297,7 +304,7 @@ export default{
     .subtitle{
         color: #FFFFFF;
         display: flex;
-        margin: 10px 0 0 24px;
+        margin: 10px 0 0 7px;
         position: relative;
         .font{
             position: absolute;
@@ -307,11 +314,27 @@ export default{
             .subtitle-font{
                 font-size: 16px;
                 font-weight: bold;
-                // background: linear-gradient(
-                // 180deg,
-                // #EAF9F7 16%,
-                // #439479 100%
-                // );
+            }
+            .subtitle-num{
+                font-size: 24px;
+                font-weight: bold;
+                margin: 0 7px;
+            }
+            .subtitle-unit{
+                font-size: 14px;
+            }
+        }
+        .font1-img{
+            margin-left: 42px;
+        }
+        .font1{
+            position: absolute;
+            top: 8px;
+            left: 366px;
+            align-items: flex-end;
+            .subtitle-font{
+                font-size: 16px;
+                font-weight: bold;
             }
             .subtitle-num{
                 font-size: 24px;
@@ -323,17 +346,25 @@ export default{
             }
         }
     }
-.detail-data{
-    display: flex;
-    font-size: 15px;
-    flex-wrap: wrap;
-    margin-bottom: 24px;
-    .monitor-data{
+    .detail-data{
         display: flex;
-        .data-content{
-            color: #F0D8A3;
+        font-size: 15px;
+        flex-wrap: wrap;
+        margin-bottom: 7px;
+        .detail-monitor-data{
+            display: flex;
+            margin-bottom: 12px;
+            align-items: baseline;
+            img{
+                margin-left: 16px;
+            }
+            &:nth-child(6){
+                margin-left: 45px;
+            }
+            .data-content{
+                color: #F0D8A3;
+            }
         }
     }
-}
 }
 </style>

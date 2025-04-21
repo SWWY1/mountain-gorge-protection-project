@@ -143,7 +143,7 @@ const dateFormat = computed(() => {
             background: linear-gradient(
             180deg,
             #FFFBF3 16%,
-            #7cc1b1 100%
+            #15CE89 100%
         );
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
@@ -157,6 +157,7 @@ const dateFormat = computed(() => {
     text-transform: uppercase;
     color: #ffffff;
     font-weight: bold;
+    margin-top: -17px;
     filter: drop-shadow(0.927px 2.853px 0px rgba(9,65,44,0.57));
     width: 371px;
     height: 20px;
@@ -165,7 +166,7 @@ const dateFormat = computed(() => {
         background: linear-gradient(
         180deg,
         #FFFBF3 16%,
-        #61CFA7 100%
+        #15CE89 100%
         );
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
@@ -191,7 +192,7 @@ const dateFormat = computed(() => {
             background: linear-gradient(
             180deg,
             #FFFBF3 16%,
-            #7cc1b1 100%
+            #15CE89 100%
         );
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
@@ -213,7 +214,7 @@ const dateFormat = computed(() => {
             background: linear-gradient(
             180deg,
             #FFFBF3 16%,
-            #7cc1b1 100%
+            #15CE89 100%
         );
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;

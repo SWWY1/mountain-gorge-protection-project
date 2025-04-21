@@ -33,10 +33,10 @@ onMounted(()=>{
 
 
 const chartLine = ref()
-let linetChart;
+let lineChart;
 const initRightChart=() => {
-    linetChart = echarts.init(chartLine.value)
-    linetChart.setOption(
+    lineChart = echarts.init(chartLine.value)
+    lineChart.setOption(
         {
             tooltip: {
                 trigger: 'axis'
@@ -46,7 +46,7 @@ const initRightChart=() => {
                     {
                         name:'乱采乱挖',
                         textStyle:{
-                            color:'#EFF2F1',
+                            color:'#fff',
                             fontSize:10
                         },
                         icon:'../assets/images/line图例-4.png'
@@ -84,7 +84,7 @@ const initRightChart=() => {
                         icon:'../assets/images/line图例-4.png'
                     }
                 ],
-                
+                itemHeight: 4,
             },
             grid: {
                 left: '3%',
@@ -143,7 +143,7 @@ const initRightChart=() => {
         }
     )
     const obs2 =new ResizeObserver(()=>{
-        linetChart.resize()
+        lineChart.resize()
         })
 
         obs2.observe(chartLine.value)

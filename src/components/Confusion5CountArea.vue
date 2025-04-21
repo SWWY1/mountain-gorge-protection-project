@@ -23,6 +23,7 @@
 <script setup lang='ts'>
 import { ref,onMounted,onBeforeUnmount } from 'vue';
 import * as echarts from 'echarts'; 
+import func from '../../vue-temp/vue-editor-bridge';
  
 
 onMounted(()=>{
@@ -84,7 +85,25 @@ const initRightChart=() => {
             type: 'shadow' 
             }
             },
-            legend: {},
+            legend: {
+                data:[
+                    {
+                        name:'已处置',
+                        textStyle:{
+                            color:'#fff',
+                            fontSize:10
+                        }
+                    },
+                    {
+                        name:'未处置',
+                        textStyle:{
+                            color:'#fff',
+                            fontSize:10
+                        }
+                    }
+                ],
+                itemHeight: 5,
+            },
             grid: {
                 left: '3%',
                 right: '4%',
@@ -93,6 +112,11 @@ const initRightChart=() => {
             },
             xAxis: {
                 type: 'value',
+                axisLabel:{
+                    formatter:function(value,index){
+                        return value +'%'
+                    }
+                },
             },
             yAxis: {
                 type: 'category',
@@ -194,6 +218,7 @@ const initRightChart=() => {
             height: 19px;
             line-height: 16px;
             text-align: left;
+                color: #fff;
             margin-top: 20px;
             margin-left: 35px;
             background-image: url('../assets/images/资源监测.png');

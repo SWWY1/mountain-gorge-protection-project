@@ -16,7 +16,7 @@
 .container{
     width: 1356px;
     height: 50px;
-    margin: 30px auto 0;
+    margin: 72px auto 0;
     display: flex;
     align-items: center;
     justify-content: center;

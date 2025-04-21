@@ -18,9 +18,9 @@ export default{
 <style scoped lang='scss'>
 .resource{
     width: 86px;
-    height: 59px;
+    height: 76px;
     display: flex;
-    margin: 0  43px;
+    margin: -20px 43px 0;
     justify-content: center;
     background-image: url('../assets/images/地理时空.png');
     background-repeat: no-repeat;

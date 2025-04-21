@@ -4,9 +4,10 @@
         <div class="phase-option" v-for="item in pharseData" :key="item">
             <div class="phase">{{ item }}</div>
         </div>
+        <!-- v-model="value" -->
         <div class="date-option">
             <el-date-picker
-            v-model="value"
+            
             type="date"
             placeholder="自定义时间段"
             />
