@@ -7,8 +7,8 @@
             <td>环比</td>
         </th>
     </table>
-    <table class="change-body" v-for="item in changeData" :key="item.id">
-        <tr>
+    <table style="border-collapse: collapse;">
+        <tr class="change-body" v-for="item in changeData" :key="item.id" style="margin-bottom: 3px;">
             <td>{{item.id}}</td>
             <td>{{item.type}}</td>
             <td><img :src="item.src" alt="">{{item.same}}</td>
@@ -18,8 +18,8 @@
 </template>
 
 <script>
-import bgImg2 from '../assets/images/红上.png'
 import bgImg1 from '../assets/images/绿下.png'
+import bgImg2 from '../assets/images/红上.png'
 import sameImg from '../assets/images/同环比1.png'
 import ringImg from '../assets/images/同环比2.png'
 export default{
@@ -81,35 +81,50 @@ export default{
         height: 37px;
         margin-bottom: 2px;
         font-size: 13px;
-        text-align: center;
         vertical-align: middle;
         background-image: url('../assets/images/同环比.png');
-        th{
-            // width: 258px;
-            // height: 37px;
-        }
         td:first-child{
-            width: 52px;
+            width: 58px;
         }
         td:nth-child(2){
-            width: 72px;
+            width: 70px;
         }
         td:nth-child(3){
-            width: 72px;
+            width: 70px;
         }
-        td:nth-child(3){
-            width: 72px;
+        td:nth-child(4){
+            width: 70px;
+        }
+    }
+    table{
+        &:nth-child(2){
+        background-image: url('../assets/images/同环比1.png');
         }
     }
     .change-body{
         width: 258px;
         height: 37px;
         font-size: 14px;
-        margin-bottom: 2px;
+        margin-bottom: 3px;
         text-align: center;
-        vertical-align: middle;
-        border-collapse:collapse;
-        background-image: url('../assets/images/同环比1.png');
+        &:nth-child(odd){
+            td:nth-child(3){
+                color: #5CE680;
+            }
+            td:nth-child(4){
+                color: #5CE680;
+            }
+            // background-image: url('../assets/images/同环比1.png');
+        }
+        &:nth-child(even){
+            td:nth-child(3){
+                color: #FF5858;
+            }
+            td:nth-child(4){
+                color: #FF5858;
+            }
+            background-image: url('../assets/images/同环比2.png');
+        }
         img{
             margin-right: 4px;
         }
@@ -122,26 +137,8 @@ export default{
         td:nth-child(3){
             width: 70px;
         }
-        td:nth-child(3){
+        td:nth-child(4){
             width: 70px;
-        }
-        tr:nth-child(odd){
-            background-image: url('../assets//images/同环比1.png');
-            td:nth-child(3){
-                color: #5CE680;
-            }
-            td:nth-child(4){
-                color: #5CE680;
-            }
-        }
-        tr:nth-child(even){
-            background-image: url('../assets//images/同环比2.png');
-            td:nth-child(3){
-                color: #FF5858;
-            }
-            td:nth-child(4){
-                color: #FF5858;
-            }
         }
     }
 }

@@ -108,9 +108,10 @@ const initRightChart=() => {
                 type: 'value',
                 min:0,
                 max:30,
-                axisTick:{
+                splitLine:{
                     lineStyle:{
-                        type:'dashed'
+                        type:'dashed',
+                        color:'#38554E'
                     }
                 }
             },

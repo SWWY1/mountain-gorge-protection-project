@@ -24,7 +24,6 @@
 import { ref,onMounted,onBeforeUnmount } from 'vue';
 import * as echarts from 'echarts'; 
 import func from '../../vue-temp/vue-editor-bridge';
- 
 
 onMounted(()=>{
     initBarChart()
@@ -38,6 +37,7 @@ const initBarChart=() => {
     barChart.setOption(
         {
             grid: {
+                top:'10%',
                 left: '4%',
                 right: '4%',
                 bottom: '3%',
@@ -49,12 +49,19 @@ const initBarChart=() => {
                 axisLabel:{
                     color:'white'
                 },
+                axisTick:{
+                    show:false
+                },
+                
         },
             yAxis: {
                 type: 'value',
                 axisLabel:{
                     color:'#4F7971'
                 },
+                splitLine:{
+                    show:false
+                }
             },
             series: [
                 {
@@ -64,7 +71,16 @@ const initBarChart=() => {
                 showBackground: true,
                 backgroundStyle: {
                     color: 'rgba(180, 180, 180, 0.2)'
-                }
+                },
+                barWidth:13,
+                label:{
+                    show:true,
+                    position:'top',
+                    textStyle:{
+                        color:'#fff',
+                        fontSize:14
+                    }
+                    }
                 }
             ]
         }
@@ -109,8 +125,10 @@ const initRightChart=() => {
                     }
                 ],
                 itemHeight: 5,
+                top:'5%'
             },
             grid: {
+                top:'10%',
                 left: '3%',
                 right: '4%',
                 bottom: '3%',
@@ -120,10 +138,13 @@ const initRightChart=() => {
                 type: 'value',
                 axisLabel:{
                     formatter:function(value,index){
-                        return value +'%'
+                        return value * 0.4 +'%'
                     },
                     color:'#4F7971'
                 },
+                splitLine:{
+                    show:false
+                }
             },
             yAxis: {
                 type: 'category',
@@ -131,6 +152,9 @@ const initRightChart=() => {
                 axisLabel:{
                     color:'white'
                 },
+                axisTick:{
+                    show:false
+                }
             },
             series: [
                 {
@@ -144,7 +168,11 @@ const initRightChart=() => {
                 emphasis: {
                     focus: 'series'
                 },
-                data: [93, 103, 42, 93, 23, 103]
+                data: [93, 103, 42, 93, 23, 103],
+                showBackground: true,
+                backgroundStyle: {
+                    color: 'rgba(180, 180, 180, 0.2)'
+                },
                 },
                 {
                 name: '未处置',
@@ -157,7 +185,8 @@ const initRightChart=() => {
                 emphasis: {
                     focus: 'series'
                 },
-                data: [163, 183, 173, 163, 183, 156]
+                data: [163, 183, 173, 163, 183, 156],
+                barWidth:11
                 },
 
             ]
