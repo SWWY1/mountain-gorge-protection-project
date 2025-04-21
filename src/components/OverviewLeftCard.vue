@@ -46,7 +46,7 @@ const options = ref(
 }
 .left-card{
     color: #B8FFE8;
-    margin-top: 34px;
+    // margin-top: 34px;
     .select{
         margin-top: 32px;
         opacity: 0.3;

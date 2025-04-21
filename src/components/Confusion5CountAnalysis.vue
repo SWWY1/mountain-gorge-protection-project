@@ -99,12 +99,20 @@ const initRightChart=() => {
             xAxis: {
                 type: 'category',
                 boundaryGap: true,
-                data: ['2月', '4月', '6月', '8月', '10月', '12月']
+                data: ['2月', '4月', '6月', '8月', '10月', '12月'],
+                axisLabel:{
+                    color:'white'
+                }
             },
             yAxis: {
                 type: 'value',
                 min:0,
-                max:30
+                max:30,
+                axisTick:{
+                    lineStyle:{
+                        type:'dashed'
+                    }
+                }
             },
             series: [
                 {

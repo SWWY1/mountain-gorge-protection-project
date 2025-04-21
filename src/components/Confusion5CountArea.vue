@@ -45,10 +45,16 @@ const initBarChart=() => {
             },
             xAxis: {
             type: 'category',
-            data: ['长安', '临潼', '鄠邑', '周至', '灞桥', '蓝田']
+            data: ['长安', '临潼', '鄠邑', '周至', '灞桥', '蓝田'],
+                axisLabel:{
+                    color:'white'
+                },
         },
             yAxis: {
                 type: 'value',
+                axisLabel:{
+                    color:'#4F7971'
+                },
             },
             series: [
                 {
@@ -115,12 +121,16 @@ const initRightChart=() => {
                 axisLabel:{
                     formatter:function(value,index){
                         return value +'%'
-                    }
+                    },
+                    color:'#4F7971'
                 },
             },
             yAxis: {
                 type: 'category',
-                data: ['长安', '临潼', '鄠邑', '周至', '灞桥', '蓝田']
+                data: ['长安', '临潼', '鄠邑', '周至', '灞桥', '蓝田'],
+                axisLabel:{
+                    color:'white'
+                },
             },
             series: [
                 {

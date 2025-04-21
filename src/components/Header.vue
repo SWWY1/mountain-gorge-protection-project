@@ -3,7 +3,8 @@
         <!-- 左侧导航栏 -->
         <div class="left-nav">
             <div class="time">
-                    {{ dateFormat?.split(' ')[1]  }}
+                {{ currentTime }}
+                    <!-- {{ dateFormat?.split(' ')[1]  }} -->
             </div>    
             <div class="date">
                 <span>
@@ -33,7 +34,7 @@
 </template>
 
 <script setup lang='ts'>
-import {reactive,computed} from 'vue';
+import {ref,reactive,computed, onMounted,onBeforeUnmount} from 'vue';
 const state = reactive({
     date: new Date(),
     weather: {
@@ -42,6 +43,7 @@ const state = reactive({
         icon: '',
     },
 });
+
 
 const dateFormat = computed(() => {
     var y = state.date.getFullYear();
@@ -74,8 +76,20 @@ const dateFormat = computed(() => {
     );
 });
 
+const currentTime = ref(new Date().toLocaleTimeString());
+let timer;
 
+const updateTime = () => {
+    currentTime.value = new Date().toLocaleTimeString();
+};
 
+onMounted(() => {
+    timer = setInterval(updateTime, 1000);
+});
+
+onBeforeUnmount(() => {
+    clearInterval(timer);
+});
 </script>
 
 <style scoped lang='scss'>

@@ -350,21 +350,18 @@ export default{
         display: flex;
         font-size: 15px;
         flex-wrap: wrap;
+        margin-left: 23px;
         margin-bottom: 7px;
         .detail-monitor-data{
-            display: flex;
-            margin-bottom: 12px;
+            margin-bottom: 17px;
             align-items: baseline;
-            img{
-                margin-left: 16px;
-            }
-            &:nth-child(6){
-                margin-left: 45px;
-            }
             .data-content{
-                color: #F0D8A3;
+                color: #FFE3AB;
             }
         }
     }
+}
+.monitor-data:nth-child(1){
+    color: red;
 }
 </style>
