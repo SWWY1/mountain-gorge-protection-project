@@ -24,6 +24,7 @@
 import { ref,onMounted,onBeforeUnmount } from 'vue';
 import * as echarts from 'echarts'; 
 import func from '../../vue-temp/vue-editor-bridge';
+import { min } from 'moment';
 
 onMounted(()=>{
     initBarChart()
@@ -56,11 +57,19 @@ const initBarChart=() => {
         },
             yAxis: {
                 type: 'value',
+                min:0,
+                max:400,
+                interval:50,
                 axisLabel:{
                     color:'#4F7971'
                 },
                 splitLine:{
-                    show:false
+                    show:true,
+                    lineStyle:{
+                        opacity:0.1,
+                        width:15,
+                        color:'#fff'
+                    }
                 }
             },
             series: [
@@ -68,10 +77,6 @@ const initBarChart=() => {
                 data: [360, 50, 240, 38, 92, 160],
                 type: 'bar',
                 color:'#E74A4A',
-                showBackground: true,
-                backgroundStyle: {
-                    color: 'rgba(180, 180, 180, 0.2)'
-                },
                 barWidth:13,
                 label:{
                     show:true,
@@ -124,8 +129,10 @@ const initRightChart=() => {
                         }
                     }
                 ],
-                itemHeight: 5,
-                top:'5%'
+                itemWidth:15,
+                itemHeight: 11,
+                top:'5%',
+                itemGap:47,
             },
             grid: {
                 top:'10%',
@@ -136,14 +143,22 @@ const initRightChart=() => {
             },
             xAxis: {
                 type: 'value',
+                min:0,
+                max:200,
+                interval:40,
                 axisLabel:{
                     formatter:function(value,index){
-                        return value * 0.4 +'%'
+                        return value * 0.5 +'%'
                     },
                     color:'#4F7971'
                 },
                 splitLine:{
-                    show:false
+                    show:true,
+                    lineStyle:{
+                        opacity:0.1,
+                        width:15,
+                        color:'#fff'
+                    }
                 }
             },
             yAxis: {
@@ -160,6 +175,7 @@ const initRightChart=() => {
                 {
                 name: '已处置',
                 type: 'bar',
+                clip: true,
                 color:'#46DAE9',
                 stack: 'total',
                 label: {
@@ -168,15 +184,12 @@ const initRightChart=() => {
                 emphasis: {
                     focus: 'series'
                 },
-                data: [93, 103, 42, 93, 23, 103],
-                showBackground: true,
-                backgroundStyle: {
-                    color: 'rgba(180, 180, 180, 0.2)'
-                },
+                data: [163, 183, 173, 163, 183, 156],
                 },
                 {
                 name: '未处置',
                 type: 'bar',
+                clip: true,
                 color:'#FFC144',
                 stack: 'total',
                 label: {
@@ -185,7 +198,7 @@ const initRightChart=() => {
                 emphasis: {
                     focus: 'series'
                 },
-                data: [163, 183, 173, 163, 183, 156],
+                data: [93, 103, 42, 93, 23, 103],
                 barWidth:11
                 },
 

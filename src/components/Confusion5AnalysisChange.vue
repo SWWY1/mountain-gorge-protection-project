@@ -8,7 +8,7 @@
         </th>
     </table>
     <table style="border-collapse: collapse;">
-        <tr class="change-body" v-for="item in changeData" :key="item.id" style="margin-bottom: 3px;">
+        <tr class="change-body" v-for="item in changeData" :key="item.id">
             <td>{{item.id}}</td>
             <td>{{item.type}}</td>
             <td><img :src="item.src" alt="">{{item.same}}</td>
@@ -79,7 +79,7 @@ export default{
     .change-head{
         width: 258px;
         height: 37px;
-        margin-bottom: 2px;
+        margin-bottom: 3px;
         font-size: 13px;
         vertical-align: middle;
         background-image: url('../assets/images/同环比.png');

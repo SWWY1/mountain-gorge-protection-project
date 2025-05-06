@@ -47,7 +47,7 @@ const initRightChart=() => {
                         name:'乱采乱挖',
                         textStyle:{
                             color:'#fff',
-                            fontSize:10
+                            fontSize:8
                         },
                         icon:'../assets/images/line图例-4.png'
                     },
@@ -55,7 +55,7 @@ const initRightChart=() => {
                         name:'乱搭乱建',
                         textStyle:{
                             color:'#EFF2F1',
-                            fontSize:10
+                            fontSize:8
                         },
                         icon:'../assets/images/line图例-4.png'
                     },
@@ -63,7 +63,7 @@ const initRightChart=() => {
                         name:'乱排乱放',
                         textStyle:{
                             color:'#EFF2F1',
-                            fontSize:10
+                            fontSize:8
                         },
                         icon:'../assets/images/line图例-4.png'
                     },
@@ -71,7 +71,7 @@ const initRightChart=() => {
                         name:'乱捕乱猎',
                         textStyle:{
                             color:'#EFF2F1',
-                            fontSize:10
+                            fontSize:8
                         },
                         icon:'../assets/images/line图例-4.png'
                     },
@@ -79,12 +79,13 @@ const initRightChart=() => {
                         name:'乱砍乱伐',
                         textStyle:{
                             color:'#EFF2F1',
-                            fontSize:10,
+                            fontSize:8,
                         },
                         icon:'../assets/images/line图例-4.png'
                     }
                 ],
-                itemHeight: 4,
+                itemWidth:4,
+                itemHeight: 11
             },
             grid: {
                 left: '3%',
@@ -228,7 +229,7 @@ const initRightChart=() => {
             }
         }
         .chart-line{
-            width: 250px;
+            width: 264px;
             height: 250px;
             font-size: 12px;
             margin-top: 18px;
