@@ -37,19 +37,14 @@ const options = ref(
     flex-wrap: wrap;
     margin: 0;
     color: #F1F3F3;
-    position: relative;
-    // margin-top: 45px;
     .date-picker{
-        position: absolute;
-        top: 34px;
+        margin-top: 34px;
     }
     .area{
-        position: absolute;
-        top: 87px;
+        margin-top: 19px;
     }
     .analysis{
-        position: absolute;
-        top: 471px;
+        margin-top: 17px;
     }
     .select{
         opacity: 0.3;

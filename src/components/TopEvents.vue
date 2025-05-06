@@ -86,11 +86,10 @@ export default{
             font-weight: 500;
         }
     }
-    .events:first-child{
+    .events:hover{
         background-image: url('../assets/images/886乱采乱挖.png');
         background-repeat: no-repeat;
         color: #FFB0B0;
-        margin-left: 0;
         .events-num{
             font-size: 24px;
             font-weight: bold;

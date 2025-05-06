@@ -7,7 +7,6 @@
         <!-- v-model="value" -->
         <div class="date-option">
             <el-date-picker
-            
             type="date"
             placeholder="自定义时间段"
             />
@@ -34,19 +33,17 @@ const value = ref('')
 .date-picker{
     height: 34px;
     display: flex;
-    // margin-top: 32px;
-    // margin-bottom: -50px;
     .phase-option{
         width: 76px;
         height: 34px;
         line-height: 34px;
         text-align: center;
     }
-    .phase-option:not(:first-child){
+    .phase-option{
         background-image: url('../assets/images/本月.png');
         background-repeat: no-repeat;
     }
-    .phase-option:first-child{
+    .phase-option:hover{
         background-image: url('../assets/images/本周.png');
         background-repeat: no-repeat;
     }

@@ -38,4 +38,21 @@ export default{
         filter: drop-shadow(0.717px 1.867px 2.5px rgba(1,22,15,0.35));
     }
 }
+.resource:hover{
+    span{
+        background: linear-gradient(
+        180deg,
+        #FFFBF3 16%,
+        #36D59A 100%
+        );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        text-shadow: 0 0 5px #dcfef1,0 0 10px #dcfef1,0 0 15px #dcfef1,0 0 20px #dcfef1;
+        font-size: 18px;
+        color: #36D59A;
+        font-weight: 500;
+        filter: drop-shadow(0.717px 1.867px 2.5px rgba(1,22,15,0.35));
+    }
+}
+
 </style>

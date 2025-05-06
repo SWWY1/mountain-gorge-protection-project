@@ -13,11 +13,9 @@ import ScaleBox from './components/ScaleBox.vue'
         <Header class="header-top"/>
         <div class="container">
             <!-- 综合展示 -->
-            <OverviewLeftCard class="overview-left"/>        
-
+            <OverviewLeftCard class="overview-left"/>      
             <!-- 中间-底部 -->
             <Body class="body-center"/>
-
             <!-- 五乱 -->
             <Confudion5Count class="confusion5-right"/>
         </div>
@@ -25,12 +23,27 @@ import ScaleBox from './components/ScaleBox.vue'
 </template>
 
 <style lang="less">
+@keyframes slideIn {
+    0% {
+    transform: translateX(-100%);
+    }
+    100% {
+    transform: translateX(0);
+    }
+}
+::-webkit-scrollbar{
+    width: 0 !important;
+}
+::-webkit-scrollbar{
+    width: 0 !important;height: 0;
+}
 .header-top{
     margin-top: 30px;
     margin-left: 50px;
 }
 .container{
     display: flex;
+    animation: slideIn 1s ease-in-out;
     .overview-left{
         width: 602px;
         height: 825px;
