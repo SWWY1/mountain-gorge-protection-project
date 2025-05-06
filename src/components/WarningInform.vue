@@ -31,6 +31,7 @@
         img{
             width: 19px;
             height: 23px;
+            margin-right: 7px;
         }
         span{
             font-size: 16px;

@@ -47,7 +47,7 @@ export default{
         );
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
-        text-shadow: 0 0 5px #dcfef1,0 0 10px #dcfef1,0 0 15px #dcfef1,0 0 20px #dcfef1;
+        text-shadow: 0 0 5px #dcfef150,0 0 10px #dcfef150,0 0 15px #dcfef150,0 0 20px #dcfef150;
         font-size: 18px;
         color: #36D59A;
         font-weight: 500;
