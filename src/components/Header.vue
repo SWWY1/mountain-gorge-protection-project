@@ -12,6 +12,7 @@
                 {{ dateFormat?.split(' ')[2]  }}
                 </span> 
             </div>
+            
             <router-link class="overview" to="overview"><span>综合展示</span></router-link>
             <router-link class="confusion5" to="confusion5"><span>五乱专题</span></router-link>
         </div>
@@ -130,17 +131,28 @@ onBeforeUnmount(() => {
         width: 177px;
         height: 42px;
         line-height: 42px;
-        background-image: url('../assets/images/综合展示.png');
+        background-image: url('../assets/images/五乱专题-绿.png');
         span{
             background: linear-gradient(
             180deg,
             #FFFBF3 16%,
-            #FFC44E 100%
+            #15CE89 100%
         );
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
         }
-
+        &:hover{
+            background-image: url('../assets/images/综合展示.png');
+            span{
+                background: linear-gradient(
+                180deg,
+                #FFFBF3 16%,
+                #FFC44E 100%
+            );
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            }
+        }
     }
     .confusion5{
         font-size: 22px;
@@ -161,6 +173,18 @@ onBeforeUnmount(() => {
         );
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
+        }
+        &:hover{
+            background-image: url('../assets/images/综合展示.png');
+            span{
+                background: linear-gradient(
+                180deg,
+                #FFFBF3 16%,
+                #FFC44E 100%
+            );
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            }
         }
     }
 }
@@ -211,6 +235,18 @@ onBeforeUnmount(() => {
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
         }
+        &:hover{
+            background-image: url('../assets/images/综合展示.png');
+            span{
+                background: linear-gradient(
+                180deg,
+                #FFFBF3 16%,
+                #FFC44E 100%
+            );
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            }
+        }
     }
     .fire-alarm{
         font-size: 22px;
@@ -232,6 +268,18 @@ onBeforeUnmount(() => {
         );
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
+        }
+        &:hover{
+            background-image: url('../assets/images/综合展示.png');
+            span{
+                background: linear-gradient(
+                180deg,
+                #FFFBF3 16%,
+                #FFC44E 100%
+            );
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            }
         }
     }
     .weather{
