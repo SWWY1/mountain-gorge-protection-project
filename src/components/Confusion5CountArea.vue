@@ -74,7 +74,124 @@ const initBarChart=() => {
             },
             series: [
                 {
-                data: [360, 50, 240, 38, 92, 160],
+                data: [
+                    {
+                        value:360,
+                        itemStyle:{
+                            color:'#ef533e'
+                        },
+                    },
+                    {
+                        value:50,
+                        itemStyle:{
+                            color: {
+                                type: 'linear',
+                                x: 0,
+                                y: 0,
+                                x2: 0,
+                                y2: 1,
+                                colorStops: [
+                                    {
+                                        offset: 0,
+                                        color: '#F65C5C'
+                                    },
+                                    {
+                                        offset: 1,
+                                        color: '#D83636'
+                                    }
+                                ],
+                            },
+                        }
+                    },
+                    {
+                        value:240,
+                        itemStyle:{
+                            color: {
+                                type: 'linear',
+                                x: 0,
+                                y: 0,
+                                x2: 0,
+                                y2: 1,
+                                colorStops: [
+                                    {
+                                        offset: 0,
+                                        color: '#F65C5C'
+                                    },
+                                    {
+                                        offset: 1,
+                                        color: '#D83636'
+                                    }
+                                ],
+                            },
+                        }
+                    },
+                    {
+                        value:38,
+                        itemStyle:{
+                            color: {
+                                type: 'linear',
+                                x: 0,
+                                y: 0,
+                                x2: 0,
+                                y2: 1,
+                                colorStops: [
+                                    {
+                                        offset: 0,
+                                        color: '#F65C5C'
+                                    },
+                                    {
+                                        offset: 1,
+                                        color: '#D83636'
+                                    }
+                                ],
+                            },
+                        }
+                    },
+                    {
+                        value:92,
+                        itemStyle:{
+                            color: {
+                                type: 'linear',
+                                x: 0,
+                                y: 0,
+                                x2: 0,
+                                y2: 1,
+                                colorStops: [
+                                    {
+                                        offset: 0,
+                                        color: '#F65C5C'
+                                    },
+                                    {
+                                        offset: 1,
+                                        color: '#D83636'
+                                    }
+                                ],
+                            },
+                        }
+                    },
+                    {
+                        value:160,
+                        itemStyle:{
+                            color: {
+                                type: 'linear',
+                                x: 0,
+                                y: 0,
+                                x2: 0,
+                                y2: 1,
+                                colorStops: [
+                                    {
+                                        offset: 0,
+                                        color: '#F65C5C'
+                                    },
+                                    {
+                                        offset: 1,
+                                        color: '#D83636'
+                                    }
+                                ],
+                            },
+                        }
+                    }
+                ],
                 type: 'bar',
                 color:'#E74A4A',
                 barWidth:13,
@@ -184,7 +301,7 @@ const initRightChart=() => {
                 emphasis: {
                     focus: 'series'
                 },
-                data: [163, 183, 173, 163, 183, 156],
+                data: [163, 183, 173, 163, 183, 156],           
                 },
                 {
                 name: '未处置',
