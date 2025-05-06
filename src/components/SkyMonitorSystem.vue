@@ -314,6 +314,13 @@ export default{
             .subtitle-font{
                 font-size: 16px;
                 font-weight: bold;
+                background: linear-gradient(
+                180deg,
+                #FFFBF3 16%,
+                #C1F9FD 100%
+                );
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
             }
             .subtitle-num{
                 font-size: 24px;
@@ -352,6 +359,7 @@ export default{
         flex-wrap: wrap;
         margin-left: 23px;
         margin-bottom: 7px;
+        justify-content: space-between;
         .detail-monitor-data{
             margin-bottom: 17px;
             align-items: baseline;
