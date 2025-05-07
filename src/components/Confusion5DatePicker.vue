@@ -38,19 +38,17 @@ const value = ref('')
         height: 34px;
         line-height: 34px;
         text-align: center;
-    }
-    .phase-option{
-        background-image: url('../assets/images/本月.png');
         background-repeat: no-repeat;
+        background-image: url('../assets/images/本月.png');
     }
     .phase-option:hover{
         background-image: url('../assets/images/本周.png');
         background-repeat: no-repeat;
     }
     .date-option{
-        opacity: 0.3;
         margin-left: 23px;
-        border: 1px solid #0A8457;
+        border: 1px solid #0A8456;
+        --el-fill-color-blank:rgba(0,0,0,0);
     }
 }
 </style>

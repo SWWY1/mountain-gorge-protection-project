@@ -5,8 +5,7 @@
         class="select"
         v-model="value"
         :options="options"
-        placeholder="请选择"
-        style="width: 207px"
+        placeholder="全市范围"
         suffix-icon="el-icon-triangle"
         multiple
         />
@@ -40,16 +39,19 @@ const options = ref(
 </script>
 
 <style scoped lang='scss'>
-.el-icon-triangle{
-    background: url('../assets/images/倒三角.png') center center no-repeat;
-    background-size: 4px;
-}
+// .el-icon-triangle{
+//     background: url('../assets/images/倒三角.png') center center no-repeat;
+//     background-size: 4px;
+// }
 .left-card{
     color: #B8FFE8;
-    // margin-top: 34px;
     .select{
+        width: 207px;
+        height: 33px;
         margin-top: 32px;
-        opacity: 0.3;
+        border-radius: 2px;
+        border: 1px solid #0A8456;
+        --el-fill-color-blank:rgba(0,0,0,0);
     }
     .nav{
         height: 36px;

@@ -358,6 +358,7 @@ export default{
         font-size: 15px;
         flex-wrap: wrap;
         margin-left: 23px;
+        margin-right: 33px;
         margin-bottom: 7px;
         justify-content: space-between;
         .detail-monitor-data{

@@ -96,17 +96,13 @@ export default{
             width: 70px;
         }
     }
-    table{
-        &:nth-child(2){
-        background-image: url('../assets/images/同环比1.png');
-        }
-    }
     .change-body{
         width: 258px;
         height: 37px;
-        font-size: 14px;
-        margin-bottom: 3px;
+        display: flex;
         text-align: center;
+        align-items: center;
+        margin-bottom: 3px;
         &:nth-child(odd){
             td:nth-child(3){
                 color: #5CE680;
@@ -114,7 +110,7 @@ export default{
             td:nth-child(4){
                 color: #5CE680;
             }
-            // background-image: url('../assets/images/同环比1.png');
+            background-image: url('../assets/images/同环比1.png');
         }
         &:nth-child(even){
             td:nth-child(3){
@@ -130,15 +126,19 @@ export default{
         }
         td:first-child{
             width: 58px;
+            font-size: 14px;
         }
         td:nth-child(2){
             width: 70px;
+            font-size: 14px;
         }
         td:nth-child(3){
             width: 70px;
+            font-size: 13px;
         }
         td:nth-child(4){
             width: 70px;
+            font-size: 13px;
         }
     }
 }
