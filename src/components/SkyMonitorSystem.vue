@@ -14,39 +14,99 @@
     </div>
     <!-- 不同方式监测数据展示 -->
     <div class="monitor-data">
+        <!-- 1、卫星资源监测 -->
         <!-- 标题 -->
-        <div class="data-title" v-for="item in monitorDataTitle" :key="item">
-            <div class="title">
-                <div class="title-font"><span>{{ item.title }}</span></div>
+        <div class="title-font"><span>卫星资源监测</span></div>
+        <!-- 副标题 -->
+        <div class="subtitle">
+            <img src="../assets/images/卫星总数.png" >
+            <div class="font" >
+                <span class="subtitle-font">卫星数量</span>
+                <span class="subtitle-num">5</span>
+                <span class="subtitle-unit">颗</span>
             </div>
-            <!-- 副标题 -->
-            <div class="subtitle">
-                <img :src="item.pic" >
-                <div class="font" >
-                    <span class="subtitle-font">{{ item.subtitle }}</span>
-                    <span class="subtitle-num">{{ item.num }}</span>
-                    <span class="subtitle-unit">{{ item.unit }}</span>
-                </div>
-                <img class="font1-img" :src="item.pic1" >
-                <div class="font1" >
-                    <span class="subtitle-font">{{ item.subtitle1 }}</span>
-                    <span class="subtitle-num">{{ item.num1 }}</span>
-                    <span class="subtitle-unit">{{ item.unit1 }}</span>
-                </div>
+        </div>
+        <!-- 数据 -->
+        <div class="find-detail-data">
+            <div class="detail-monitor-data" v-for="item in findData" :key="item">
+                <img src="../assets/images/左-小三角.png" >
+                <span class="monitor-data-title">{{ item.name }}</span>
+                <span class="data-content">{{ item.content }}</span>
             </div>
-            <!-- 数据 -->
-            <div class="detail-data">
-                <div class="detail-monitor-data" v-for="itemChild in item.dataCon" :key="itemChild">
+        </div>
+
+        <!-- 2、无人机监测 -->
+        <!-- 标题 -->
+        <div class="title-font"><span>无人机监测</span></div>
+        <!-- 副标题 -->
+        <div class="subtitle">
+            <img src="../assets/images/卫星总数.png" >
+            <div class="font" >
+                <span class="subtitle-font">无人机</span>
+                <span class="subtitle-num">52</span>
+                <span class="subtitle-unit">架</span>
+            </div>
+        </div>
+        <!-- 数据 -->
+        <div class="detail-data">
+            <div class="detail-monitor-data" v-for="item in uvaData" :key="item">
+                <img src="../assets/images/左-小三角.png" >
+                <span class="monitor-data-title">{{ item.name }}</span>
+                <span class="data-content">{{ item.content }}</span>
+            </div>
+        </div>
+
+        <!-- 3、地面传感器监测 -->
+        <!-- 标题 -->
+        <div class="title-font"><span>地面传感器监测</span></div>
+        <!-- 副标题 -->
+        <div class="subtitle">
+            <img src="../assets/images/卫星总数.png" >
+            <div class="font" >
+                <span class="subtitle-font">地面传感器</span>
+                <span class="subtitle-num">1005</span>
+                <span class="subtitle-unit">处</span>
+            </div>
+        </div>
+        <!-- 数据 -->
+        <div class="monitor-detail-data">
+            <div class="detail-monitor-data" v-for="item in monitorData" :key="item">
+                <img src="../assets/images/左-小三角.png" >
+                <span class="monitor-data-title">{{ item.name }}</span>
+                <span class="data-content">{{ item.content }}</span>
+            </div>
+        </div>
+
+        <!-- 4、网格员巡查监测 -->
+        <!-- 标题 -->
+        <div class="title-font"><span>网格员巡查监测</span></div>
+        <!-- 副标题 -->
+        <div class="subtitle">
+            <img src="../assets/images/卫星总数.png" >
+            <div class="font" >
+                <span class="subtitle-font">网格员</span>
+                <span class="subtitle-num">88</span>
+                <span class="subtitle-unit">人</span>
+            </div>
+            <img src="../assets/images/卫星总数.png" >
+            <div class="check-font" >
+                <span class="subtitle-font">监督检查</span>
+                <span class="subtitle-num">8</span>
+                <span class="subtitle-unit">人</span>
+            </div>
+        </div>
+        <!-- 数据 -->
+        <div class="detail-data">
+            <div class="detail-monitor-data" v-for="item in workerData" :key="item">
+                <img src="../assets/images/左-小三角.png" >
+                <span class="monitor-data-title">{{ item.name }}</span>
+                <span class="data-content">{{ item.content }}</span>
+            </div>
+            <div class="detail-monitor-data" v-for="item1 in checkData" :key="item1">
                     <img src="../assets/images/左-小三角.png" >
-                    <span class="monitor-data-title">{{ itemChild.name }}</span>
-                    <span class="data-content">{{ itemChild.content }}</span>
+                    <span class="monitor-data-title">{{ item1.name }}</span>
+                    <span class="data-content">{{ item1.content }}</span>
                 </div>
-                <div class="detail-monitor-data" v-for="itemChild1 in item.dataCon1" :key="itemChild1">
-                    <img src="../assets/images/左-小三角.png" >
-                    <span class="monitor-data-title">{{ itemChild1.name }}</span>
-                    <span class="data-content">{{ itemChild1.content }}</span>
-                </div>
-            </div>
         </div>
     </div>
 </template>
@@ -63,7 +123,6 @@ import uav from '../assets/images/无人机.png'
 import floor from '../assets/images/地面传感器.png'
 import worker from '../assets/images/网格员.png'
 import check from '../assets/images/监督检查.png'
-import triangle from '../assets/images/左-小三角.png'
 
 export default{
     data(){
@@ -94,153 +153,111 @@ export default{
                     unit:'起'
                 },
             ],
-            monitorDataTitle:[
+            findData:[
                 {
-                    title:'卫星资源监测',
-                    src:bgimage,
-                    subtitle:'卫星总数:',
-                    pic:satellite,
-                    num:5,
-                    unit:'颗',
-                    dataCon:[
-                        {
-                            name:'监测类型：',
-                            content:'五乱、火情',
-                        },
-                        {
-                            name:'可用卫星：',
-                            content:'3颗',
-                        },
-                        {
-                            name:'影像类型：',
-                            content:'可见光',
-                        },
-                        {
-                            name:'监测周期：',
-                            content:'逐月',
-                        },
-                        {
-                            name:'监测类型：',
-                            content:'水质',
-                        },
-                        {
-                            name:'可用卫星：',
-                            content:'2颗',
-                        },
-                        {
-                            name:'影像类型：',
-                            content:'高谱光',
-                        },
-                        {
-                            name:'监测周期：',
-                            content:'逐月',
-                        },
-                    ]
+                    name:'监测类型：',
+                    content:'五乱、火情',
                 },
                 {
-                    title:'无人机监测',
-                    src:bgimage,
-                    subtitle:'无人机:',
-                    pic:uav,
-                    num:52,
-                    unit:'架',
-                    dataCon:[
-                        {
-                            name:'飞行架次：',
-                            content:'70次',
-                        },
-                        {
-                            name:'飞行里程：',
-                            content:'220km',
-                        },
-                        {
-                            name:'飞行时长：',
-                            content:'5h',
-                        },
-                        {
-                            name:'巡查面积：',
-                            content:'500km²',
-                        },
-                        {
-                            name:'重点区域覆盖范围：',
-                            content:'120%',
-                        },
-                        
-                    ]
+                    name:'可用卫星：',
+                    content:'3颗',
                 },
                 {
-                    title:'地面传感器监测',
-                    src:bgimage,
-                    subtitle:'地面传感器:',
-                    pic:floor,
-                    num:1005,
-                    unit:'处',
-                    dataCon:[
-                        {
-                            name:'省行业部门：',
-                            content:'120/125',
-                        },
-                        {
-                            name:'市行业部门：',
-                            content:'120/125',
-                        },
-                        {
-                            name:'区县：',
-                            content:'120/125',
-                        },
-                        {
-                            name:'一般保护区覆盖率：',
-                            content:'88%',
-                        },
-                        {
-                            name:'建设控制地带覆盖率：',
-                            content:'88%',
-                        },
-                        {
-                            name:'水源覆盖率：',
-                            content:'100%',
-                        },
-                        
-                    ]
+                    name:'影像类型：',
+                    content:'可见光',
                 },
                 {
-                    title:'网格员巡查监测',
-                    src:bgimage,
-                    subtitle:'网格员:',
-                    subtitle1:'监督检查:',
-                    pic:worker,
-                    pic1:check,
-                    num:88,
-                    num1:8,
-                    unit:'人',
-                    unit1:'人',
-                    dataCon:[
-                        {
-                            name:'巡查网格：',
-                            content:'70个',
-                        },
-                        {
-                            name:'巡查里程：',
-                            content:'220km ',
-                        },
-                    ],
-                    dataCon1:[
-                        {
-                            name:'人均在线时长：',
-                            content:'5h',
-                        },
-                        {
-                            name:'网格覆盖率：',
-                            content:'99%',
-                        },
-                    ]
+                    name:'监测周期：',
+                    content:'逐月',
+                },
+                {
+                    name:'监测类型：',
+                    content:'水质',
+                },
+                {
+                    name:'可用卫星：',
+                    content:'2颗',
+                },
+                {
+                    name:'影像类型：',
+                    content:'高谱光',
+                },
+                {
+                    name:'监测周期：',
+                    content:'逐月',
                 },
             ],
-
+            uvaData:[
+                {
+                    name:'飞行架次：',
+                    content:'70次',
+                },
+                {
+                    name:'飞行里程：',
+                    content:'220km',
+                },
+                {
+                    name:'飞行时长：',
+                    content:'5h',
+                },
+                {
+                    name:'巡查面积：',
+                    content:'500km²',
+                },
+                {
+                    name:'重点区域覆盖范围：',
+                    content:'120%',
+                },
+            ],
+            monitorData:[
+                {
+                    name:'省行业部门：',
+                    content:'120/125',
+                },
+                {
+                    name:'市行业部门：',
+                    content:'120/125',
+                },
+                {
+                    name:'区县：',
+                    content:'120/125',
+                },
+                {
+                    name:'一般保护区覆盖率：',
+                    content:'88%',
+                },
+                {
+                    name:'建设控制地带覆盖率：',
+                    content:'88%',
+                },
+                {
+                    name:'水源覆盖率：',
+                    content:'100%',
+                },
+            ],
+            workerData:[
+                {
+                    name:'巡查网格：',
+                    content:'70个',
+                },
+                {
+                    name:'巡查里程：',
+                    content:'220km ',
+                },
+            ],
+            checkData:[
+                {
+                    name:'人均在线时长：',
+                    content:'5h',
+                },
+                {
+                    name:'网格覆盖率：',
+                    content:'99%',
+                },
+            ]
         }
     }
 }
-
 </script>
 
 <style scoped lang='scss'>
@@ -286,19 +303,17 @@ export default{
     }
 }
 .monitor-data{
-    .title{
-        .title-font{
-            height: 19px;
-            line-height: 16px;
-            text-align: left;
-            margin-left: 23px;
-            font-size: 15px;
-            background-image: url('../assets/images/资源监测.png');
-            background-repeat: no-repeat;
-            span{
-                margin-left: 20px;
-                color: #fff;
-            }
+    .title-font{
+        height: 19px;
+        line-height: 16px;
+        text-align: left;
+        margin-left: 23px;
+        font-size: 15px;
+        background-image: url('../assets/images/资源监测.png');
+        background-repeat: no-repeat;
+        span{
+            margin-left: 20px;
+            color: #fff;
         }
     }
     .subtitle{
@@ -350,6 +365,40 @@ export default{
             }
             .subtitle-unit{
                 font-size: 14px;
+            }
+        }
+    }
+    .find-detail-data{
+        display: grid;
+        font-size: 15px;
+        flex-wrap: wrap;
+        margin-left: 23px;
+        margin-right: 33px;
+        margin-bottom: 7px;
+        justify-content: space-between;
+        grid-template-columns: 166px 1fr 1.2fr 1fr;
+        .detail-monitor-data{
+            margin-bottom: 17px;
+            align-items: baseline;
+            .data-content{
+                color: #FFE3AB;
+            }
+        }
+    }
+    .monitor-detail-data{
+        display: grid;
+        font-size: 15px;
+        flex-wrap: wrap;
+        margin-left: 23px;
+        margin-right: 33px;
+        margin-bottom: 7px;
+        justify-content: space-between;
+        grid-template-columns: 190px 1.5fr 1fr;
+        .detail-monitor-data{
+            margin-bottom: 17px;
+            align-items: baseline;
+            .data-content{
+                color: #FFE3AB;
             }
         }
     }
