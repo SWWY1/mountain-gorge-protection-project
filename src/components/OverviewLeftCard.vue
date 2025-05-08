@@ -1,14 +1,24 @@
 <template>
     <div class="left-card">
         <!-- 地址下拉框 -->
-        <el-select-v2
-        class="select"
-        v-model="value"
-        :options="options"
-        placeholder="全市范围"
-        suffix-icon="el-icon-triangle"
-        multiple
-        />
+        <el-dropdown>
+            <el-button class="elButton" type="primary">
+                全市范围
+                <el-icon class="el-icon--right"><img src="../assets/images/倒三角.png" alt=""></el-icon>
+            </el-button>
+            <template #dropdown>
+                <el-dropdown-menu>
+                <el-dropdown-item>全市范围内</el-dropdown-item>
+                <el-dropdown-item>高新区</el-dropdown-item>
+                <el-dropdown-item>鄠邑区</el-dropdown-item>
+                <el-dropdown-item>长安区</el-dropdown-item>
+                <el-dropdown-item>灞桥区</el-dropdown-item>
+                <el-dropdown-item>临潼区</el-dropdown-item>
+                <el-dropdown-item>周至县</el-dropdown-item>
+                <el-dropdown-item>蓝田县</el-dropdown-item>
+                </el-dropdown-menu>
+            </template>
+        </el-dropdown>
 
         <!-- 天地网检测体系 -->
         <div class="sky-monitor-system">
@@ -25,33 +35,26 @@
 import { ref } from 'vue'
 import SkyMonitorSystem from './SkyMonitorSystem.vue'
 
-const initials = ['全市范围内', '高新区', '鄠邑区', '长安区', '灞桥区', '临潼区', '周至县', '蓝田县']
-
-const value = ref([])
-const options = ref(
-  Array.from({ length: 1000 }).map((_, idx) => ({
-    value: `Option ${idx + 1}`,
-    label: `${initials[idx % 10]}`,
-  }))
-)
-
-
 </script>
 
 <style scoped lang='scss'>
-// .el-icon-triangle{
-//     background: url('../assets/images/倒三角.png') center center no-repeat;
-//     background-size: 4px;
-// }
 .left-card{
     color: #B8FFE8;
-    .select{
+    .elButton{
         width: 207px;
-        height: 33px;
+        height: 32px;
+        display: flex;
+        font-size: 15px;
         margin-top: 32px;
-        border-radius: 2px;
+        justify-content: space-between;
         border: 1px solid #0A8456;
-        --el-fill-color-blank:rgba(0,0,0,0);
+        background-color: rgba(0, 0, 0, 0);
+        --el-color-primary: rgba(0, 0, 0, 0);
+        --el-fill-color-blank: rgba(0, 0, 0, 0);
+        --el-button-outline-color: rgba(0, 0, 0, 0);
+        .el-icon--right{
+            margin-left: 104px;
+        }
     }
     .nav{
         height: 36px;
