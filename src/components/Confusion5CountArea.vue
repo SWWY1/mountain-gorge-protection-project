@@ -74,124 +74,26 @@ const initBarChart=() => {
             },
             series: [
                 {
-                data: [
-                    {
-                        value:360,
-                        itemStyle:{
-                            color:'#ef533e'
+                data: [360,50,240,38,92,160],
+                itemStyle:{
+                            color: {
+                                type: 'linear',
+                                x: 0,
+                                y: 0,
+                                x2: 0,
+                                y2: 1,
+                                colorStops: [
+                                    {
+                                        offset: 0,
+                                        color: '#F65C5C'
+                                    },
+                                    {
+                                        offset: 1,
+                                        color: '#D83636'
+                                    }
+                                ],
+                            },
                         },
-                    },
-                    {
-                        value:50,
-                        itemStyle:{
-                            color: {
-                                type: 'linear',
-                                x: 0,
-                                y: 0,
-                                x2: 0,
-                                y2: 1,
-                                colorStops: [
-                                    {
-                                        offset: 0,
-                                        color: '#F65C5C'
-                                    },
-                                    {
-                                        offset: 1,
-                                        color: '#D83636'
-                                    }
-                                ],
-                            },
-                        }
-                    },
-                    {
-                        value:240,
-                        itemStyle:{
-                            color: {
-                                type: 'linear',
-                                x: 0,
-                                y: 0,
-                                x2: 0,
-                                y2: 1,
-                                colorStops: [
-                                    {
-                                        offset: 0,
-                                        color: '#F65C5C'
-                                    },
-                                    {
-                                        offset: 1,
-                                        color: '#D83636'
-                                    }
-                                ],
-                            },
-                        }
-                    },
-                    {
-                        value:38,
-                        itemStyle:{
-                            color: {
-                                type: 'linear',
-                                x: 0,
-                                y: 0,
-                                x2: 0,
-                                y2: 1,
-                                colorStops: [
-                                    {
-                                        offset: 0,
-                                        color: '#F65C5C'
-                                    },
-                                    {
-                                        offset: 1,
-                                        color: '#D83636'
-                                    }
-                                ],
-                            },
-                        }
-                    },
-                    {
-                        value:92,
-                        itemStyle:{
-                            color: {
-                                type: 'linear',
-                                x: 0,
-                                y: 0,
-                                x2: 0,
-                                y2: 1,
-                                colorStops: [
-                                    {
-                                        offset: 0,
-                                        color: '#F65C5C'
-                                    },
-                                    {
-                                        offset: 1,
-                                        color: '#D83636'
-                                    }
-                                ],
-                            },
-                        }
-                    },
-                    {
-                        value:160,
-                        itemStyle:{
-                            color: {
-                                type: 'linear',
-                                x: 0,
-                                y: 0,
-                                x2: 0,
-                                y2: 1,
-                                colorStops: [
-                                    {
-                                        offset: 0,
-                                        color: '#F65C5C'
-                                    },
-                                    {
-                                        offset: 1,
-                                        color: '#D83636'
-                                    }
-                                ],
-                            },
-                        }
-                    }
-                ],
                 type: 'bar',
                 color:'#E74A4A',
                 barWidth:13,
@@ -225,9 +127,6 @@ const initRightChart=() => {
         {
             tooltip: {
             trigger: 'axis',
-            axisPointer: {
-            type: 'shadow' 
-            }
             },
             legend: {
                 data:[
