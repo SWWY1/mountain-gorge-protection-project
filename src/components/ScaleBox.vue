@@ -17,7 +17,7 @@ export default {
 },
     mounted() {
         this.setScale();
-        window.addEventListener("resize", this.debounce(this.setScale));
+        window.addEventListener("resize", this.debounce(this.setScale, 30));
     },
     methods: {
         getScale() {
