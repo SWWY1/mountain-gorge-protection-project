@@ -2,6 +2,7 @@
     <div class="container">
         <!-- 左侧导航栏 -->
         <div class="left-nav">
+            <!-- 时间日期 -->
             <div class="time">
                 {{ currentTime }}
                     <!-- {{ dateFormat?.split(' ')[1]  }} -->
@@ -12,9 +13,9 @@
                 {{ dateFormat?.split(' ')[2]  }}
                 </span> 
             </div>
-            
-            <router-link class="overview" to="overview"><span>综合展示</span></router-link>
-            <router-link class="confusion5" to="confusion5"><span>五乱专题</span></router-link>
+            <!-- 导航按钮 -->
+            <div class="overview" to="overview"><span>综合展示</span></div>
+            <div class="confusion5" to="confusion5"><span>五乱专题</span></div>
         </div>
         <!-- 主题 -->
         <div class="center-nav">
@@ -22,8 +23,10 @@
         </div>
         <!-- 右侧导航栏 -->
         <div class="right-nav">
-            <router-link class="water-air" to="water-air"><span>水质空气专题</span></router-link>
-            <router-link class="fire-alarm" to="fire-alarm"><span>防火专题</span></router-link>
+            <!-- 导航按钮 -->
+            <div class="water-air" to="water-air"><span>水质空气专题</span></div>
+            <div class="fire-alarm" to="fire-alarm"><span>防火专题</span></div>
+            <!-- 空气质量 -->
             <div class="weather">
                 <img src="../assets/images/天气.png" alt="">
                 <span class="temp">16~20℃</span>
@@ -132,6 +135,7 @@ onBeforeUnmount(() => {
         height: 42px;
         line-height: 42px;
         background-image: url('../assets/images/五乱专题-绿.png');
+        transition: background-image 0.3s ease-out;
         span{
             background: linear-gradient(
             180deg,
@@ -163,6 +167,7 @@ onBeforeUnmount(() => {
         height: 42px;
         line-height: 42px;
         background-image: url('../assets/images/五乱专题-绿.png');
+        transition: background-image 0.3s ease-out;
         margin-left: 21px;
         margin-right: 393px;
         span{
@@ -223,6 +228,7 @@ onBeforeUnmount(() => {
         height: 42px;
         line-height: 42px;
         background-image: url('../assets/images/五乱专题-绿.png');
+        transition: background-image 0.3s ease-out;
         margin-left: 346px;
         margin-right: 21px;
         span{
@@ -259,6 +265,7 @@ onBeforeUnmount(() => {
         height: 42px;
         line-height: 42px;
         background-image: url('../assets/images/五乱专题-绿.png');
+        transition: background-image 0.3s ease-out;
         span{
             padding-left: 45px;
             background: linear-gradient(

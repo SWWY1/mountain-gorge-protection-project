@@ -22,6 +22,8 @@ export default{
     display: flex;
     margin: -20px 43px 0;
     justify-content: center;
+    transform: scale(1);
+    transition: transform 0.2s ease-in;
     background-image: url('../assets/images/地理时空.png');
     background-repeat: no-repeat;
     span{
@@ -39,6 +41,7 @@ export default{
     }
 }
 .resource:hover{
+    transform: scale(1.2);
     span{
         background: linear-gradient(
         180deg,

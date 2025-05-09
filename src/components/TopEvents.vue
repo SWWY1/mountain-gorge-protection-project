@@ -61,8 +61,10 @@ export default{
         display: flex;
         width: 161px;
         height: 66px;
+        transform: translate(0,0);
         align-items: center;
         justify-content: center;
+        transition: background-image,transform 0.2s ease-in;
         background-image: url('../assets/images/175乱搭乱建.png');
         background-repeat: no-repeat;
         color: #fff;
@@ -87,9 +89,10 @@ export default{
         }
     }
     .events:hover{
+        color: #FFB0B0;
+        transform: translate(0,-10px);
         background-image: url('../assets/images/886乱采乱挖.png');
         background-repeat: no-repeat;
-        color: #FFB0B0;
         .events-num{
             font-size: 24px;
             font-weight: bold;

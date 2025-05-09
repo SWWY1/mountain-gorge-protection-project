@@ -47,6 +47,7 @@ const defaultTime = ref<[Date,Date]>([
         text-align: center;
         background-repeat: no-repeat;
         background-image: url('../assets/images/本月.png');
+        transition: background-image 0.3s ease-out;
     }
     }
     .phase:hover{
