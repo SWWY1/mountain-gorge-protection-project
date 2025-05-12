@@ -100,6 +100,17 @@ onBeforeUnmount(() => {
 .container{
     min-width: 2560px;
     display: flex;
+    animation: sideInTop 1s ease;
+    @keyframes sideInTop {
+        from{
+            opacity: 0;
+            transform: translateY(-50px);
+        }
+        to{
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
 }
 .left-nav{
     display: flex;  
