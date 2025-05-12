@@ -62,6 +62,7 @@ import SkyMonitorSystem from './SkyMonitorSystem.vue'
         margin-top: 23px;
         display: flex;
         align-items: center;
+        overflow: hidden;
         background-image: url('../assets/images/左-天空地网.png');
         span{
             margin-left: 36px;
@@ -72,6 +73,17 @@ import SkyMonitorSystem from './SkyMonitorSystem.vue'
         );
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
+        }
+        animation: typing 2s steps(10,end);
+        @keyframes typing {
+            from{
+                opacity: 0;
+                width: 0;
+            }
+            to{
+                opacity: 1;
+                width: 100%;
+            }
         }
     }
     .sky-monitor-system{

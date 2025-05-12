@@ -17,9 +17,9 @@ export default{
 
 <style scoped lang='scss'>
 @keyframes bounce {
-    0%{opacity: 0.2; transform: translateY(0) scale(1); }
-    50% {opacity: 0.5; transform: translateY(-50px) scale(1.2); }
-    100%{opacity: 1; transform: translateY(0) scale(1); }
+    0%{opacity: 0.2; transform: translateY(0) scale(1); text-shadow: none;}
+    50% {opacity: 0.5; transform: translateY(-50px) scale(1.1); text-shadow: 0 0 5px #dcfef150,0 0 10px #dcfef150,0 0 15px #dcfef150,0 0 20px #dcfef150;}
+    100%{opacity: 1; transform: translateY(0) scale(1); text-shadow: none;}
 }
 .resource{
     width: 86px;
@@ -47,7 +47,7 @@ export default{
     }
 }
 .resource:hover{
-    transform: scale(1.2);
+    transform: scale(1.1);
     span{
         background: linear-gradient(
         180deg,

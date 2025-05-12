@@ -58,9 +58,9 @@ export default{
     display: flex;
     justify-content: center;
     @keyframes bounce {
-        0%{opacity: 0.2; transform: translateY(0) scale(1); }
-        50% {opacity: 0.5; transform: translateY(-50px) scale(1.2); }
-        100%{opacity: 1; transform: translateY(0) scale(1); }
+        0%{opacity: 0.2; transform: translateY(0) scale(1); background-image: url('../assets/images/175乱搭乱建.png');}
+        50% {opacity: 0.5; transform: translateY(-50px) scale(1.1); background-image: url('../assets/images/886乱采乱挖.png');}
+        100%{opacity: 1; transform: translateY(0) scale(1); background-image: url('../assets/images/175乱搭乱建.png');}
     }
     .events{
         display: flex;

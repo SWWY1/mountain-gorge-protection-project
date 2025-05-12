@@ -268,38 +268,56 @@ export default{
         align-items: flex-end;
         flex-wrap: wrap;
         padding: 25px 0 23px 0;
+            animation: fadeIn 2s ease;
+            @keyframes fadeIn {
+                from{
+                    opacity: 0;
+                }
+                to{
+                    opacity: 1;
+                }
+            }
         img{
             width: 43px;
             height: 43px;
             margin: 7px 9px 9px 5px;
         }
         .total{
-        .total-font{
-            height: 14px;
-            font-size: 15px;
-            color: #fff;
-            margin-bottom: 8px;
-        }
-        .num{
-            display: flex;
-            .total-num{
-                font-size: 20px;
-                color: #ffc144;
-                font-weight: bold;
-                margin-right: 11px;
-                font-style: italic;
-                font-synthesis: style;
-            }
-            .total-unit{
-                width: 12px;
-                height: 12px;
-                font-size: 12px;
-                margin-top: 8px;
+            .total-font{
+                height: 14px;
+                font-size: 15px;
                 color: #fff;
+                margin-bottom: 8px;
             }
-        }
-        
-    
+            .num{
+                display: flex;
+                .total-num{
+                    font-size: 20px;
+                    color: #ffc144;
+                    font-weight: bold;
+                    margin-right: 11px;
+                    font-style: italic;
+                    font-synthesis: style;
+                    animation: breathing 2s ease infinite;
+                    @keyframes breathing {
+                        0%,100%{
+                            opacity: 0.6;
+                            transform: scale(1)
+                        }
+                        50%{
+                            opacity: 1;
+                            transform: scale(1.1)
+                        }
+                    }
+                }
+                .total-unit{
+                    width: 12px;
+                    height: 12px;
+                    font-size: 12px;
+                    margin-top: 8px;
+                    color: #fff;
+                }
+            }
         }
     }
 }
@@ -311,7 +329,17 @@ export default{
         margin-left: 23px;
         font-size: 15px;
         background-image: url('../assets/images/资源监测.png');
-        background-repeat: no-repeat;
+        background-repeat: no-repeat;animation: typing 2s steps(10,end);
+        @keyframes typing {
+            from{
+                opacity: 0;
+                width: 0;
+            }
+            to{
+                opacity: 1;
+                width: 100%;
+            }
+        }
         span{
             margin-left: 20px;
             color: #fff;
@@ -332,6 +360,17 @@ export default{
                 font-weight: bold;
                 font-style: italic;
                 font-synthesis: style;
+                animation: typing 2s steps(10,end);
+                @keyframes typing {
+                    from{
+                        opacity: 0;
+                        width: 0;
+                    }
+                    to{
+                        opacity: 1;
+                        width: 100%;
+                    }
+                }
                 background: linear-gradient(
                 180deg,
                 #FFFBF3 16%,
@@ -346,6 +385,15 @@ export default{
                 margin: 0 7px;
                 font-style: italic;
                 font-synthesis: style;
+                animation: breath 2s ease infinite;
+                @keyframes breath {
+                    0%,100%{
+                        opacity: 0.6;
+                    }
+                    50%{
+                        opacity: 1;
+                    }
+                }
             }
             .subtitle-unit{
                 font-size: 14px;
@@ -364,6 +412,17 @@ export default{
                 font-weight: bold;
                 font-style: italic;
                 font-synthesis: style;
+                animation: typing 2s steps(10,end);
+                @keyframes typing {
+                    from{
+                        opacity: 0;
+                        width: 0;
+                    }
+                    to{
+                        opacity: 1;
+                        width: 100%;
+                    }
+                }
                 background: linear-gradient(
                 180deg,
                 #FFFBF3 16%,
@@ -396,6 +455,17 @@ export default{
         .detail-monitor-data{
             margin-bottom: 17px;
             align-items: baseline;
+            animation: sideInLeft 2s ease;
+            @keyframes sideInLeft {
+                from{
+                    opacity: 0;
+                    transform: translateX(-100%);
+                }
+                to{
+                    opacity: 1;
+                    transform: translateX(0);
+                }
+            }
             .data-content{
                 color: #FFE3AB;
             }
@@ -413,6 +483,17 @@ export default{
         .detail-monitor-data{
             margin-bottom: 17px;
             align-items: baseline;
+            animation: sideInLeft 2s ease;
+            @keyframes sideInLeft {
+                from{
+                    opacity: 0;
+                    transform: translateX(-100%);
+                }
+                to{
+                    opacity: 1;
+                    transform: translateX(0);
+                }
+            }
             .data-content{
                 color: #FFE3AB;
             }
@@ -429,6 +510,17 @@ export default{
         .detail-monitor-data{
             margin-bottom: 17px;
             align-items: baseline;
+            animation: sideInLeft 2s ease;
+            @keyframes sideInLeft {
+                from{
+                    opacity: 0;
+                    transform: translateX(-100%);
+                }
+                to{
+                    opacity: 1;
+                    transform: translateX(0);
+                }
+            }
             .data-content{
                 color: #FFE3AB;
             }
