@@ -16,6 +16,11 @@ export default{
 </script>
 
 <style scoped lang='scss'>
+@keyframes bounce {
+    0%{opacity: 0.2; transform: translateY(0) scale(1); }
+    50% {opacity: 0.5; transform: translateY(-50px) scale(1.2); }
+    100%{opacity: 1; transform: translateY(0) scale(1); }
+}
 .resource{
     width: 86px;
     height: 76px;
@@ -26,6 +31,7 @@ export default{
     transition: transform 0.2s ease-in;
     background-image: url('../assets/images/地理时空.png');
     background-repeat: no-repeat;
+    animation: bounce 2s ease 1;
     span{
         background: linear-gradient(
         180deg,

@@ -57,6 +57,11 @@ export default{
     width: 1356px;
     display: flex;
     justify-content: center;
+    @keyframes bounce {
+        0%{opacity: 0.2; transform: translateY(0) scale(1); }
+        50% {opacity: 0.5; transform: translateY(-50px) scale(1.2); }
+        100%{opacity: 1; transform: translateY(0) scale(1); }
+    }
     .events{
         display: flex;
         width: 161px;
@@ -71,6 +76,7 @@ export default{
         margin-top: 60px;
         margin-left: 18px;
         vertical-align: bottom;
+        animation: bounce 2s ease 1;
         .events-num{
             color: #ffc144;
             font-size: 24px;

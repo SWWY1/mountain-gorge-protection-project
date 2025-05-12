@@ -23,14 +23,14 @@ import ScaleBox from './components/ScaleBox.vue'
 </template>
 
 <style lang="less">
-@keyframes slideIn {
-    0% {
-    transform: translateX(-100%);
-    }
-    100% {
-    transform: translateX(0);
-    }
-}
+// @keyframes slideIn {
+//     0% {
+//     transform: translateX(-100%);
+//     }
+//     100% {
+//     transform: translateX(0);
+//     }
+// }
 ::-webkit-scrollbar{
     width: 0 !important;
 }
