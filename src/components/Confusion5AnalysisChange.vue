@@ -144,12 +144,12 @@ export default{
         td:nth-child(3){
             width: 70px;
             font-size: 13px;
-            animation: breathing 2s ease infinite;
+            animation: breathing 1s ease infinite;
         }
         td:nth-child(4){
             width: 70px;
             font-size: 13px;
-            animation: breathing 2s ease infinite;
+            animation: breathing 1s ease infinite;
         }
     }
 }

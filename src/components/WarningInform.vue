@@ -13,6 +13,11 @@
 </script>
 
 <style scoped lang='scss'>
+@keyframes breathing {
+    0% { opacity: 0.8; transform: scale(1); }
+    50% { opacity: 1; transform: scale(1.1); }
+    100% { opacity: 0.8; transform: scale(1); }
+}
 .container{
     width: 1356px;
     height: 50px;
@@ -28,12 +33,7 @@
         justify-content: center;
         background-image: url('../assets/images/top-警情通告.png');
         background-repeat: no-repeat;
-        animation: breathing 1.5s ease 2s infinite;
-        @keyframes breathing {
-            0% { opacity: 0.8; transform: scale(1); }
-            50% { opacity: 1; transform: scale(1.1); }
-            100% { opacity: 0.8; transform: scale(1); }
-        }
+        animation: breathing 1.5s ease infinite;
         img{
             width: 19px;
             height: 23px;

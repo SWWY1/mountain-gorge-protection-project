@@ -258,9 +258,65 @@ export default{
 </script>
 
 <style scoped lang='scss'>
-.monitor-total{
+@keyframes popUp {
+    0% { transform: scale(0.9); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+@keyframes fadeIn {
+    from{
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+}
+@keyframes typing {
+    from{
+        opacity: 0;
+        width: 0;
+    }
+    to{
+        opacity: 1;
+        width: 100%;
+    }
+}
+@keyframes breath {
+    0%,100%{
+        opacity: 0.6;
+    }
+    50%{
+        opacity: 1;
+    }
+}
+@keyframes breathing {
+    0%,100%{
+        opacity: 0.6;
+        transform: scale(1)
+    }
+    50%{
+        opacity: 1;
+        transform: scale(1.1)
+    }
+}
+@keyframes sideInLeft {
+    from{
+        opacity: 0;
+        transform: translateX(-100%);
+    }
+    to{
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+@keyframes spinner {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+    .monitor-total{
     display: flex;
     margin-left: 23px;
+    animation: sideInLeft 1s ease;
     .monitor-num{
         width: 146px;
         height: 43px;
@@ -268,19 +324,12 @@ export default{
         align-items: flex-end;
         flex-wrap: wrap;
         padding: 25px 0 23px 0;
-            animation: fadeIn 2s ease;
-            @keyframes fadeIn {
-                from{
-                    opacity: 0;
-                }
-                to{
-                    opacity: 1;
-                }
-            }
+        animation: fadeIn 1s ease;
         img{
             width: 43px;
             height: 43px;
             margin: 7px 9px 9px 5px;
+            animation: popUp 1s ease,spinner 1s linear 1,;
         }
         .total{
             .total-font{
@@ -298,17 +347,7 @@ export default{
                     margin-right: 11px;
                     font-style: italic;
                     font-synthesis: style;
-                    animation: breathing 2s ease infinite;
-                    @keyframes breathing {
-                        0%,100%{
-                            opacity: 0.6;
-                            transform: scale(1)
-                        }
-                        50%{
-                            opacity: 1;
-                            transform: scale(1.1)
-                        }
-                    }
+                    animation: breathing 1s ease infinite;
                 }
                 .total-unit{
                     width: 12px;
@@ -329,17 +368,8 @@ export default{
         margin-left: 23px;
         font-size: 15px;
         background-image: url('../assets/images/资源监测.png');
-        background-repeat: no-repeat;animation: typing 2s steps(10,end);
-        @keyframes typing {
-            from{
-                opacity: 0;
-                width: 0;
-            }
-            to{
-                opacity: 1;
-                width: 100%;
-            }
-        }
+        background-repeat: no-repeat;
+        animation: typing 1s steps(10,end);
         span{
             margin-left: 20px;
             color: #fff;
@@ -350,6 +380,7 @@ export default{
         display: flex;
         margin: 10px 0 0 7px;
         position: relative;
+        animation: fadeIn 1.5s ease;
         .font{
             position: absolute;
             top: 8px;
@@ -360,17 +391,6 @@ export default{
                 font-weight: bold;
                 font-style: italic;
                 font-synthesis: style;
-                animation: typing 2s steps(10,end);
-                @keyframes typing {
-                    from{
-                        opacity: 0;
-                        width: 0;
-                    }
-                    to{
-                        opacity: 1;
-                        width: 100%;
-                    }
-                }
                 background: linear-gradient(
                 180deg,
                 #FFFBF3 16%,
@@ -385,15 +405,7 @@ export default{
                 margin: 0 7px;
                 font-style: italic;
                 font-synthesis: style;
-                animation: breath 2s ease infinite;
-                @keyframes breath {
-                    0%,100%{
-                        opacity: 0.6;
-                    }
-                    50%{
-                        opacity: 1;
-                    }
-                }
+                animation: breath 1s ease infinite;
             }
             .subtitle-unit{
                 font-size: 14px;
@@ -412,17 +424,6 @@ export default{
                 font-weight: bold;
                 font-style: italic;
                 font-synthesis: style;
-                animation: typing 2s steps(10,end);
-                @keyframes typing {
-                    from{
-                        opacity: 0;
-                        width: 0;
-                    }
-                    to{
-                        opacity: 1;
-                        width: 100%;
-                    }
-                }
                 background: linear-gradient(
                 180deg,
                 #FFFBF3 16%,
@@ -437,6 +438,7 @@ export default{
                 margin: 0 7px;
                 font-style: italic;
                 font-synthesis: style;
+                animation: breath 1s ease infinite;
             }
             .subtitle-unit{
                 font-size: 14px;
@@ -455,17 +457,7 @@ export default{
         .detail-monitor-data{
             margin-bottom: 17px;
             align-items: baseline;
-            animation: sideInLeft 2s ease;
-            @keyframes sideInLeft {
-                from{
-                    opacity: 0;
-                    transform: translateX(-100%);
-                }
-                to{
-                    opacity: 1;
-                    transform: translateX(0);
-                }
-            }
+            animation: sideInLeft 1s ease;
             .data-content{
                 color: #FFE3AB;
             }
@@ -483,17 +475,7 @@ export default{
         .detail-monitor-data{
             margin-bottom: 17px;
             align-items: baseline;
-            animation: sideInLeft 2s ease;
-            @keyframes sideInLeft {
-                from{
-                    opacity: 0;
-                    transform: translateX(-100%);
-                }
-                to{
-                    opacity: 1;
-                    transform: translateX(0);
-                }
-            }
+            animation: sideInLeft 1s ease;
             .data-content{
                 color: #FFE3AB;
             }
@@ -510,17 +492,7 @@ export default{
         .detail-monitor-data{
             margin-bottom: 17px;
             align-items: baseline;
-            animation: sideInLeft 2s ease;
-            @keyframes sideInLeft {
-                from{
-                    opacity: 0;
-                    transform: translateX(-100%);
-                }
-                to{
-                    opacity: 1;
-                    transform: translateX(0);
-                }
-            }
+            animation: sideInLeft 1s ease;
             .data-content{
                 color: #FFE3AB;
             }

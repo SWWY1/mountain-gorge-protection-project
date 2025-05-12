@@ -270,7 +270,7 @@ const initRightChart=() => {
         text-align: left;
         align-items: center;
         background-image: url('../assets/images/左-天空地网.png');
-        animation: fadeIn 2s ease;
+        animation: fadeIn 1s ease;
         span{
             margin-left: 36px;
             background: linear-gradient(
@@ -285,7 +285,7 @@ const initRightChart=() => {
     }
     .total-left{
         .title-left{
-            animation: sideInRight 2s ease;
+            animation: sideInRight 1s ease;
             width: 264px;
             height: 19px;
             line-height: 16px;
@@ -310,7 +310,7 @@ const initRightChart=() => {
     }
     .total-right{
         .title-right{
-            animation: sideInRight 2s ease;
+            animation: sideInRight 1s ease;
             width: 264px;
             height: 19px;
             line-height: 16px;

@@ -31,7 +31,7 @@ export default{
     transition: transform 0.2s ease-in;
     background-image: url('../assets/images/地理时空.png');
     background-repeat: no-repeat;
-    animation: bounce 2s ease 1;
+    animation: bounce 1s ease 1;
     span{
         background: linear-gradient(
         180deg,

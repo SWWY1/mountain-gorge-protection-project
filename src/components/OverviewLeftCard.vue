@@ -38,6 +38,16 @@ import SkyMonitorSystem from './SkyMonitorSystem.vue'
 </script>
 
 <style scoped lang='scss'>
+@keyframes sideInLeft {
+    from{
+        opacity: 0;
+        transform: translateX(-100%);
+    }
+    to{
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
 .left-card{
     color: #B8FFE8;
     .elButton{
@@ -74,17 +84,7 @@ import SkyMonitorSystem from './SkyMonitorSystem.vue'
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
         }
-        animation: typing 2s steps(10,end);
-        @keyframes typing {
-            from{
-                opacity: 0;
-                width: 0;
-            }
-            to{
-                opacity: 1;
-                width: 100%;
-            }
-        }
+        animation: sideInLeft 1s ease;
     }
     .sky-monitor-system{
         background-image: url('../assets//images/天地网背景.png');
