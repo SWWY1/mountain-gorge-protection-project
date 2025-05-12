@@ -74,8 +74,17 @@ export default{
 </script>
 
 <style scoped lang='less'>
+@keyframes breathing {
+    0%,100%{
+        opacity: 0.6;
+        transform: scale(1)
+    }
+    50%{
+        opacity: 1;
+        transform: scale(1.1)
+    }
+}
 .container{
-    
     .change-head{
         width: 258px;
         height: 37px;
@@ -135,10 +144,12 @@ export default{
         td:nth-child(3){
             width: 70px;
             font-size: 13px;
+            animation: breathing 2s ease infinite;
         }
         td:nth-child(4){
             width: 70px;
             font-size: 13px;
+            animation: breathing 2s ease infinite;
         }
     }
 }

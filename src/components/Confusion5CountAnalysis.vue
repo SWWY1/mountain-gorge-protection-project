@@ -167,6 +167,28 @@ const initRightChart=() => {
 </script>
 
 <style scoped lang='less'>
+@keyframes fadeIn {
+    from{
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+}
+@keyframes sideInRight {
+    from{
+        opacity: 0;
+        transform: translateX(100%);
+    }
+    to{
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+@keyframes spinner {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
 .container{
     background-image: url('../assets/images/五乱背景.png');
     .nav{
@@ -177,6 +199,7 @@ const initRightChart=() => {
         text-align: left;
         align-items: center;
         background-image: url('../assets/images/左-天空地网.png');
+        animation: fadeIn 2s ease,sideInRight 2s ease;
         span{
             margin-left: 36px;
             background: linear-gradient(
@@ -190,6 +213,7 @@ const initRightChart=() => {
     }
     .total-left{
         .title-left{
+            animation: sideInRight 2s ease;
             width: 264px;
             height: 19px;
             line-height: 16px;
@@ -210,10 +234,12 @@ const initRightChart=() => {
             font-size: 12px;
             margin-top: 18px;
             margin-left: 35px;
+            animation: spinner 1s linear 1;
         }
     }
     .total-right{
         .title-line{
+            animation: sideInRight 2s ease;
             width: 264px;
             height: 19px;
             line-height: 16px;
@@ -234,8 +260,8 @@ const initRightChart=() => {
             font-size: 12px;
             margin-top: 18px;
             margin-left: 35px;
+            animation: spinner 1s linear 1;
         }
     }
-
 }
 </style>

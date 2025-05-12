@@ -236,6 +236,30 @@ const initRightChart=() => {
 </script>
 
 <style scoped lang='less'>
+@keyframes fadeIn {
+    from{
+        opacity: 0;
+        transform: translateX(100%);
+    }
+    to{
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+@keyframes sideInRight {
+    from{
+        opacity: 0;
+        transform: translateX(100%);
+    }
+    to{
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+@keyframes skewIn {
+    0% { transform: translateX(100%) skewX(10deg); }
+    100% { transform: translateX(0) skewX(0); }
+}
 .container{
     background-image: url('../assets/images/五乱背景.png');
     .nav{
@@ -246,6 +270,7 @@ const initRightChart=() => {
         text-align: left;
         align-items: center;
         background-image: url('../assets/images/左-天空地网.png');
+        animation: fadeIn 2s ease;
         span{
             margin-left: 36px;
             background: linear-gradient(
@@ -256,9 +281,11 @@ const initRightChart=() => {
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
         }
+        
     }
     .total-left{
         .title-left{
+            animation: sideInRight 2s ease;
             width: 264px;
             height: 19px;
             line-height: 16px;
@@ -278,10 +305,12 @@ const initRightChart=() => {
             height: 300px;
             font-size: 12px;
             margin-left: 35px;
+            animation: skewIn 1s ease-out;
         }
     }
     .total-right{
         .title-right{
+            animation: sideInRight 2s ease;
             width: 264px;
             height: 19px;
             line-height: 16px;
@@ -302,6 +331,7 @@ const initRightChart=() => {
             height: 300px;
             font-size: 12px;
             margin-left: 35px;
+            animation: skewIn 1s ease-out;
         }
     }
 
