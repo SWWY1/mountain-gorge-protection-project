@@ -1,24 +1,27 @@
 <template>
     <div class="left-card">
         <!-- 地址下拉框 -->
-        <el-dropdown>
-            <el-button class="elButton" type="primary">
-                全市范围
-                <el-icon class="el-icon--right"><img src="../assets/images/倒三角.png" alt=""></el-icon>
-            </el-button>
-            <template #dropdown>
-                <el-dropdown-menu>
-                <el-dropdown-item>全市范围内</el-dropdown-item>
-                <el-dropdown-item>高新区</el-dropdown-item>
-                <el-dropdown-item>鄠邑区</el-dropdown-item>
-                <el-dropdown-item>长安区</el-dropdown-item>
-                <el-dropdown-item>灞桥区</el-dropdown-item>
-                <el-dropdown-item>临潼区</el-dropdown-item>
-                <el-dropdown-item>周至县</el-dropdown-item>
-                <el-dropdown-item>蓝田县</el-dropdown-item>
-                </el-dropdown-menu>
-            </template>
-        </el-dropdown>
+        <div class="address">
+            <el-select
+            v-model="value"
+            filterable
+            placeholder="全市范围"
+            style="width: 240px"
+            class="elSelect"
+            suffix-icon="none"
+            >
+                <el-option
+                v-for="item in options"
+                :key="item.value"
+                :label="item.label"
+                :value="item.value"
+                />
+            </el-select>
+            <img src="../assets/images/倒三角.png" alt="">
+        </div>
+
+
+        
 
         <!-- 天地网检测体系 -->
         <div class="sky-monitor-system">
@@ -35,9 +38,45 @@
 import { ref } from 'vue'
 import SkyMonitorSystem from './SkyMonitorSystem.vue'
 
+const value = ref('')
+const options = [
+    {
+        value: '全市范围内',
+        label: '全市范围内',
+    },
+    {
+        value: '高新区',
+        label: '高新区',
+    },
+    {
+        value: '鄠邑区',
+        label: '鄠邑区',
+    },
+    {
+        value: '长安区',
+        label: '长安区',
+    },
+    {
+        value: '灞桥区',
+        label: '灞桥区',
+    },
+    {
+        value: '临潼区',
+        label: '临潼区',
+    },
+    {
+        value: '周至县',
+        label: '周至县',
+    },
+    {
+        value: '蓝田县',
+        label: '蓝田县',
+    },
+]
+
 </script>
 
-<style scoped lang='scss'>
+<style scoped lang='less'>
 @keyframes sideInLeft {
     from{
         opacity: 0;
@@ -50,23 +89,33 @@ import SkyMonitorSystem from './SkyMonitorSystem.vue'
 }
 .left-card{
     color: #B8FFE8;
-    .elButton{
-        width: 207px;
-        height: 32px;
+    .address{
         display: flex;
-        font-size: 15px;
-        margin-top: 32px;
-        justify-content: space-between;
-        border: 1px solid #0A8456;
-        background-color: rgba(0, 0, 0, 0);
-        --el-color-primary: rgba(0, 0, 0, 0);
-        --el-fill-color-blank: rgba(0, 0, 0, 0);
-        --el-button-outline-color: rgba(0, 0, 0, 0);
-        .el-icon--right{
-            margin-left: 104px;
-        }
+        align-items: center;
         animation: sideInLeft 1.5s ease;
+        .elSelect{
+            width: 207px;
+            height: 32px;
+            display: flex;
+            font-size: 15px;
+            margin-top: 32px;
+            justify-content: space-between;
+            border: 1px solid #0A8456;
+            background-color: rgba(0, 0, 0, 0);
+            --el-border-color: rgba(0,0,0,0);
+            --el-color-primary: rgba(0, 0, 0, 0);
+            --el-border-color-hover: rgba(0,0,0,0);
+            --el-fill-color-blank: rgba(0, 0, 0, 0);
+            --el-button-outline-color: rgba(0, 0, 0, 0);
+        }
+        img{
+            width: 16px;
+            height: 9px;
+            margin-left: -30px;
+            margin-top: 30px;
+        }
     }
+    
     .nav{
         height: 36px;
         font-size: 18px;
