@@ -74,36 +74,36 @@ const initBarChart=() => {
             },
             series: [
                 {
-                data: [360,50,240,38,92,160],
-                itemStyle:{
-                            color: {
-                                type: 'linear',
-                                x: 0,
-                                y: 0,
-                                x2: 0,
-                                y2: 1,
-                                colorStops: [
-                                    {
-                                        offset: 0,
-                                        color: '#F65C5C'
-                                    },
-                                    {
-                                        offset: 1,
-                                        color: '#D83636'
-                                    }
-                                ],
+                    data: [360,50,240,38,92,160],
+                    itemStyle:{
+                                color: {
+                                    type: 'linear',
+                                    x: 0,
+                                    y: 0,
+                                    x2: 0,
+                                    y2: 1,
+                                    colorStops: [
+                                        {
+                                            offset: 0,
+                                            color: '#F65C5C'
+                                        },
+                                        {
+                                            offset: 1,
+                                            color: '#D83636'
+                                        }
+                                    ],
+                                },
                             },
-                        },
-                type: 'bar',
-                color:'#E74A4A',
-                barWidth:13,
-                label:{
-                    show:true,
-                    position:'top',
-                    textStyle:{
-                        color:'#fff',
-                        fontSize:14
-                    }
+                    type: 'bar',
+                    color:'#E74A4A',
+                    barWidth:13,
+                    label:{
+                        show:true,
+                        position:'top',
+                        textStyle:{
+                            color:'#fff',
+                            fontSize:14
+                        }
                     }
                 }
             ]
@@ -334,6 +334,5 @@ const initRightChart=() => {
             animation: skewIn 1s ease-out;
         }
     }
-
 }
 </style>

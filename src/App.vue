@@ -4,7 +4,6 @@ import Body from './components/Body.vue'
 import OverviewLeftCard from './components/OverviewLeftCard.vue'
 import Confudion5Count from './components/Confusion5Count.vue'
 import ScaleBox from './components/ScaleBox.vue'
-
 </script>
 
 <template>     
@@ -23,14 +22,6 @@ import ScaleBox from './components/ScaleBox.vue'
 </template>
 
 <style lang="less">
-// @keyframes slideIn {
-//     0% {
-//     transform: translateX(-100%);
-//     }
-//     100% {
-//     transform: translateX(0);
-//     }
-// }
 ::-webkit-scrollbar{
     width: 0 !important;
 }

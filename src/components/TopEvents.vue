@@ -7,7 +7,6 @@
             <div class="events-title">{{ item.title }}</div>
         </div>
     </div>
-
 </template>
 
 <script>
@@ -49,7 +48,6 @@ export default{
         }
     }
 }
-
 </script>
 
 <style  lang='less'>

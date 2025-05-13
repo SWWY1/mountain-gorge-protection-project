@@ -14,20 +14,6 @@ import { ref } from 'vue'
 import Confusion5DatePicker from './Confusion5DatePicker.vue';
 import Confusion5CountArea from './Confusion5CountArea.vue';
 import Confusion5CountAnalysis from './Confusion5CountAnalysis.vue';
-
-const value1 = ref('')
-
-
-const initials = ['全市范围内', '高新区', '鄠邑区', '长安区', '灞桥区', '临潼区', '周至县', '蓝田县']
-
-const value = ref([])
-const options = ref(
-    Array.from({ length: 1000 }).map((_, idx) => ({
-        value: `Option ${idx + 1}`,
-        label: `${initials[idx % 10]}`,
-    }))
-)
-
 </script>
 
 <style scoped lang='scss'>

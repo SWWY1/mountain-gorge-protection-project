@@ -19,19 +19,13 @@
             </el-select>
             <img src="../assets/images/倒三角.png" alt="">
         </div>
-
-
-        
-
         <!-- 天地网检测体系 -->
         <div class="sky-monitor-system">
             <div class="nav"><span>天空地网监测体系</span></div>
             <!-- 不同方式监测数量展示 -->
             <SkyMonitorSystem/>
         </div>
-
     </div>
-
 </template>
 
 <script setup lang='ts'>
@@ -73,7 +67,6 @@ const options = [
         label: '蓝田县',
     },
 ]
-
 </script>
 
 <style scoped lang='less'>
@@ -115,7 +108,6 @@ const options = [
             margin-top: 30px;
         }
     }
-    
     .nav{
         height: 36px;
         font-size: 18px;

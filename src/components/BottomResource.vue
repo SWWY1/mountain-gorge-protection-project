@@ -63,5 +63,4 @@ export default{
         filter: drop-shadow(0.717px 1.867px 2.5px rgba(1,22,15,0.35));
     }
 }
-
 </style>

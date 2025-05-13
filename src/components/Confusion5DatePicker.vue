@@ -29,9 +29,6 @@ const defaultTime = ref<[Date,Date]>([
     new Date(2000, 1, 1, 0, 0, 0),
     new Date(2000, 2, 1, 23, 59, 59),
 ])
-
-
-
 </script>
 
 <style scoped lang='less'>
@@ -59,7 +56,7 @@ const defaultTime = ref<[Date,Date]>([
         background-repeat: no-repeat;
         background-image: url('../assets/images/本月.png');
         transition: background-image 0.3s ease-out;
-    }
+        }
     }
     .phase:hover{
         background-image: url('../assets/images/本周.png');

@@ -15,9 +15,9 @@
     <!-- 不同方式监测数据展示 -->
     <div class="monitor-data">
         <!-- 1、卫星资源监测 -->
-        <!-- 标题 -->
+            <!-- 标题 -->
         <div class="title-font"><span>卫星资源监测</span></div>
-        <!-- 副标题 -->
+            <!-- 副标题 -->
         <div class="subtitle">
             <img src="../assets/images/卫星总数.png" >
             <div class="font" >
@@ -34,11 +34,10 @@
                 <span class="data-content">{{ item.content }}</span>
             </div>
         </div>
-
         <!-- 2、无人机监测 -->
-        <!-- 标题 -->
+            <!-- 标题 -->
         <div class="title-font"><span>无人机监测</span></div>
-        <!-- 副标题 -->
+            <!-- 副标题 -->
         <div class="subtitle">
             <img src="../assets/images/无人机.png" >
             <div class="font" >
@@ -55,11 +54,10 @@
                 <span class="data-content">{{ item.content }}</span>
             </div>
         </div>
-
         <!-- 3、地面传感器监测 -->
-        <!-- 标题 -->
+            <!-- 标题 -->
         <div class="title-font"><span>地面传感器监测</span></div>
-        <!-- 副标题 -->
+            <!-- 副标题 -->
         <div class="subtitle">
             <img src="../assets/images/地面传感器.png" >
             <div class="font" >
@@ -76,11 +74,10 @@
                 <span class="data-content">{{ item.content }}</span>
             </div>
         </div>
-
         <!-- 4、网格员巡查监测 -->
-        <!-- 标题 -->
+            <!-- 标题 -->
         <div class="title-font"><span>网格员巡查监测</span></div>
-        <!-- 副标题 -->
+            <!-- 副标题 -->
         <div class="subtitle">
             <img src="../assets/images/网格员.png" >
             <div class="font" >
@@ -106,7 +103,7 @@
                     <img src="../assets/images/左-小三角.png" >
                     <span class="monitor-data-title">{{ item1.name }}</span>
                     <span class="data-content">{{ item1.content }}</span>
-                </div>
+            </div>
         </div>
     </div>
 </template>
@@ -116,7 +113,6 @@ import find from '../assets/images/卫星发现.png'
 import walk from '../assets/images/无人机巡查.png'
 import monitor from '../assets/images/地传监测.png'
 import man from '../assets/images/网格员上报.png'
-
 import triangle from '../assets/images/小三角.png'
 
 export default{
@@ -313,7 +309,7 @@ export default{
     0% { transform: rotate(0deg); }
     100% { transform: rotate(360deg); }
 }
-    .monitor-total{
+.monitor-total{
     display: flex;
     margin-left: 23px;
     animation: sideInLeft 1.5s ease;
@@ -499,5 +495,4 @@ export default{
         }
     }
 }
-
 </style>

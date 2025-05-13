@@ -5,12 +5,11 @@
             <!-- 时间日期 -->
             <div class="time">
                 {{ currentTime }}
-                    <!-- {{ dateFormat?.split(' ')[1]  }} -->
             </div>    
             <div class="date">
                 <span>
-                {{ dateFormat?.split(' ')[0]  }}
-                {{ dateFormat?.split(' ')[2]  }}
+                    {{ dateFormat?.split(' ')[0]  }}
+                    {{ dateFormat?.split(' ')[2]  }}
                 </span> 
             </div>
             <!-- 导航按钮 -->
@@ -34,7 +33,6 @@
             </div>
         </div>
     </div>
-
 </template>
 
 <script setup lang='ts'>
@@ -47,7 +45,6 @@ const state = reactive({
         icon: '',
     },
 });
-
 
 const dateFormat = computed(() => {
     var y = state.date.getFullYear();
@@ -97,24 +94,24 @@ onBeforeUnmount(() => {
 </script>
 
 <style scoped lang='scss'>
+@keyframes sideInTop {
+    0%{
+        opacity: 0;
+        transform: translateY(-30px) scale(1);
+    }
+    50%{
+        opacity: 0.5;
+        transform: translateY(-15px) scale(1.1);
+    }
+    100%{
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
 .container{
     min-width: 2560px;
     display: flex;
     animation: sideInTop 1s ease;
-    @keyframes sideInTop {
-        0%{
-            opacity: 0;
-            transform: translateY(-30px) scale(1);
-        }
-        50%{
-            opacity: 0.5;
-            transform: translateY(-15px) scale(1.1);
-        }
-        100%{
-            opacity: 1;
-            transform: translateY(0) scale(1);
-        }
-    }
 }
 .left-nav{
     display: flex;  
@@ -125,7 +122,6 @@ onBeforeUnmount(() => {
         letter-spacing: 1px;
         line-height: 42px;
         text-transform: uppercase;
-        // color: #ffffff;
         width: 122px;
         height: 25px;
     }
@@ -236,8 +232,6 @@ onBeforeUnmount(() => {
         font-size: 22px;
         color: #7cc1b1;
         font-weight: 500;
-        // font-family: "Source Han Sans CN";
-        // text-align: right;
         filter: drop-shadow(0.717px 1.867px 2.5px rgba(1,22,15,0.35));
         width: 177px;
         height: 42px;
@@ -273,8 +267,6 @@ onBeforeUnmount(() => {
         font-size: 22px;
         color: #7cc1b1;
         font-weight: 500;
-        // font-family: "Source Han Sans CN";
-        // text-align: right;
         filter: drop-shadow(0.717px 1.867px 2.5px rgba(1,22,15,0.35));
         width: 177px;
         height: 42px;
@@ -330,5 +322,4 @@ onBeforeUnmount(() => {
         }
     }
 }
-
 </style>

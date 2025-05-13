@@ -31,7 +31,6 @@ onMounted(()=>{
     initRightChart()
 })
 
-
 const chartLine = ref()
 let lineChart;
 const initRightChart=() => {
@@ -155,15 +154,11 @@ const initRightChart=() => {
     const obs2 =new ResizeObserver(()=>{
         lineChart.resize()
         })
-
-        obs2.observe(chartLine.value)
-        onBeforeUnmount( ()=>{
-            obs2.disconnect()
-        })
+    obs2.observe(chartLine.value)
+    onBeforeUnmount( ()=>{
+        obs2.disconnect()
+    })
 }
-
-
-
 </script>
 
 <style scoped lang='less'>

@@ -16,8 +16,6 @@ import WarningInform from './WarningInform.vue';
 import TopEvents from './TopEvents.vue';
 import CenterContent from './CenterContent.vue';
 import BottomResource from './BottomResource.vue';
-
-
 </script>
 
 <style scoped lang='scss'>

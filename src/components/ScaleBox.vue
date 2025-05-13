@@ -9,12 +9,12 @@ export default {
     name: "ScaleBox",
     props: {},
     data() {
-    return {
-        scale: 0,
-        width: 2560,
-        height: 960,
-    };
-},
+        return {
+            scale: 0,
+            width: 2560,
+            height: 960,
+        };
+    },
     mounted() {
         this.setScale();
         window.addEventListener("resize", this.debounce(this.setScale, 30));
@@ -69,7 +69,6 @@ export default {
     transition: 0.3s;
     z-index: 999;
     background-image: url('../assets/images/背景.png');
-    // background: rgba(255, 0, 0, 0.3);
 }
 </style>
 
