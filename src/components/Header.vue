@@ -102,13 +102,17 @@ onBeforeUnmount(() => {
     display: flex;
     animation: sideInTop 1s ease;
     @keyframes sideInTop {
-        from{
+        0%{
             opacity: 0;
-            transform: translateY(-50px);
+            transform: translateY(-30px) scale(1);
         }
-        to{
+        50%{
+            opacity: 0.5;
+            transform: translateY(-15px) scale(1.1);
+        }
+        100%{
             opacity: 1;
-            transform: translateY(0);
+            transform: translateY(0) scale(1);
         }
     }
 }
