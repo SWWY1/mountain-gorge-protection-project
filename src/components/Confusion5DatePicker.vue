@@ -35,9 +35,20 @@ const defaultTime = ref<[Date,Date]>([
 </script>
 
 <style scoped lang='less'>
+@keyframes sideInRight {
+    from{
+        opacity: 0;
+        transform: translateX(100%);
+    }
+    to{
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
 .date-picker{
     height: 34px;
     display: flex;
+    animation: sideInRight 1.5s ease;
     .phase-option{
         display: flex;
         line-height: 34px;

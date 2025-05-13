@@ -65,6 +65,7 @@ import SkyMonitorSystem from './SkyMonitorSystem.vue'
         .el-icon--right{
             margin-left: 104px;
         }
+        animation: sideInLeft 1.5s ease;
     }
     .nav{
         height: 36px;

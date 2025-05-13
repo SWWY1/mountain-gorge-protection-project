@@ -285,7 +285,7 @@ const initRightChart=() => {
     }
     .total-left{
         .title-left{
-            animation: sideInRight 1s ease;
+            animation: sideInRight 1.5s ease;
             width: 264px;
             height: 19px;
             line-height: 16px;
@@ -310,7 +310,7 @@ const initRightChart=() => {
     }
     .total-right{
         .title-right{
-            animation: sideInRight 1s ease;
+            animation: sideInRight 1.5s ease;
             width: 264px;
             height: 19px;
             line-height: 16px;

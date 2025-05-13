@@ -316,7 +316,7 @@ export default{
     .monitor-total{
     display: flex;
     margin-left: 23px;
-    animation: sideInLeft 1s ease;
+    animation: sideInLeft 1.5s ease;
     .monitor-num{
         width: 146px;
         height: 43px;
@@ -457,7 +457,7 @@ export default{
         .detail-monitor-data{
             margin-bottom: 17px;
             align-items: baseline;
-            animation: sideInLeft 1s ease;
+            animation: sideInLeft 1.5s ease;
             .data-content{
                 color: #FFE3AB;
             }
@@ -475,7 +475,7 @@ export default{
         .detail-monitor-data{
             margin-bottom: 17px;
             align-items: baseline;
-            animation: sideInLeft 1s ease;
+            animation: sideInLeft 1.5s ease;
             .data-content{
                 color: #FFE3AB;
             }
@@ -492,7 +492,7 @@ export default{
         .detail-monitor-data{
             margin-bottom: 17px;
             align-items: baseline;
-            animation: sideInLeft 1s ease;
+            animation: sideInLeft 1.5s ease;
             .data-content{
                 color: #FFE3AB;
             }
