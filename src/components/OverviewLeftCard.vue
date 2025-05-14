@@ -7,8 +7,8 @@
             filterable
             placeholder="全市范围"
             style="width: 240px"
-            class="elSelect"
-            suffix-icon="none"
+            class="el-select"
+            :suffix-icon="triangle"
             >
                 <el-option
                 v-for="item in options"
@@ -17,7 +17,6 @@
                 :value="item.value"
                 />
             </el-select>
-            <img src="../assets/images/倒三角.png" alt="">
         </div>
         <!-- 天地网检测体系 -->
         <div class="sky-monitor-system">
@@ -31,6 +30,7 @@
 <script setup lang='ts'>
 import { ref } from 'vue'
 import SkyMonitorSystem from './SkyMonitorSystem.vue'
+import triangle from './Triangle.vue'
 
 const value = ref('')
 const options = [
@@ -83,16 +83,11 @@ const options = [
 .left-card{
     color: #B8FFE8;
     .address{
-        display: flex;
-        align-items: center;
         animation: sideInLeft 1.5s ease;
-        .elSelect{
-            width: 207px;
+        .el-select{
             height: 32px;
-            display: flex;
             font-size: 15px;
             margin-top: 32px;
-            justify-content: space-between;
             border: 1px solid #0A8456;
             background-color: rgba(0, 0, 0, 0);
             --el-border-color: rgba(0,0,0,0);
@@ -100,12 +95,6 @@ const options = [
             --el-border-color-hover: rgba(0,0,0,0);
             --el-fill-color-blank: rgba(0, 0, 0, 0);
             --el-button-outline-color: rgba(0, 0, 0, 0);
-        }
-        img{
-            width: 16px;
-            height: 9px;
-            margin-left: -30px;
-            margin-top: 30px;
         }
     }
     .nav{
