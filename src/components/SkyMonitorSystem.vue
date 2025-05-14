@@ -326,6 +326,10 @@ export default{
             height: 43px;
             margin: 7px 9px 9px 5px;
             animation: popUp 1s ease,spinner 1s linear 1,;
+            &:hover{
+                transform: scale(1.2);
+                transition: transform 1s ease;
+            }
         }
         .total{
             .total-font{
@@ -457,6 +461,11 @@ export default{
             .data-content{
                 color: #FFE3AB;
             }
+            &:hover{
+                transform: scale(1.1);
+                transition: transform 0.5s ease,text-shadow 0.5s ease;
+                text-shadow: 0 0 5px #dcfef150,0 0 10px #dcfef150,0 0 15px #dcfef150,0 0 20px #dcfef150;
+            }
         }
     }
     .monitor-detail-data{
@@ -475,6 +484,11 @@ export default{
             .data-content{
                 color: #FFE3AB;
             }
+            &:hover{
+                transform: scale(1.1);
+                transition: transform 1s ease,text-shadow 1s ease;
+                text-shadow: 0 0 5px #dcfef150,0 0 10px #dcfef150,0 0 15px #dcfef150,0 0 20px #dcfef150;
+            }
         }
     }
     .detail-data{
@@ -491,6 +505,11 @@ export default{
             animation: sideInLeft 1.5s ease;
             .data-content{
                 color: #FFE3AB;
+            }
+            &:hover{
+                transform: scale(1.1);
+                transition: transform 1s ease,text-shadow 1s ease;
+                text-shadow: 0 0 5px #dcfef150,0 0 10px #dcfef150,0 0 15px #dcfef150,0 0 20px #dcfef150;
             }
         }
     }
