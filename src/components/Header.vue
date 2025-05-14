@@ -116,35 +116,36 @@ onBeforeUnmount(() => {
 .left-nav{
     display: flex;  
     text-align: center;
+    align-items: center;
     .time{
-        color: #E1E5E4;
-        font-size: 25px;
-        letter-spacing: 1px;
-        line-height: 42px;
-        text-transform: uppercase;
         width: 122px;
         height: 25px;
+        font-size: 30px;
+        line-height: 42px;
+        margin-right: 12px;
+        color: #E1E5E4;
+        letter-spacing: 1px;
+        text-transform: uppercase;
     }
     .date{
-        color: #E1E5E4;
-        font-size: 14px;
-        letter-spacing: 0px;
-        line-height: 20px;
-        text-transform: uppercase;
         width: 61px;
         height: 32px;
         font-size: 10px;
         text-align: left;
+        line-height: 20px;
+        color: #E1E5E4;
+        letter-spacing: 0px;
         margin-right: 102px;
+        text-transform: uppercase;
     }
     .overview{
-        font-size: 22px;
-        color: #F5BD4A;
-        font-weight: 500;
-        filter: drop-shadow(0.717px 1.867px 2.5px rgba(25,17,0,0.35));
         width: 177px;
         height: 42px;
+        font-size: 22px;
+        font-weight: bold;
         line-height: 42px;
+        color: #7cc1b1;
+        filter: drop-shadow(0.717px 1.867px 2.5px rgba(25,17,0,0.35));
         background-image: url('../assets/images/五乱专题-绿.png');
         transition: background-image 0.3s ease-out;
         span{
@@ -170,13 +171,13 @@ onBeforeUnmount(() => {
         }
     }
     .confusion5{
-        font-size: 22px;
-        color: #7cc1b1;
-        font-weight: 500;
-        filter: drop-shadow(0.717px 1.867px 2.5px rgba(1,22,15,0.35));
         width: 177px;
         height: 42px;
+        font-size: 22px;
+        font-weight: bold;
         line-height: 42px;
+        color: #7cc1b1;
+        filter: drop-shadow(0.717px 1.867px 2.5px rgba(25,17,0,0.35));
         background-image: url('../assets/images/五乱专题-绿.png');
         transition: background-image 0.3s ease-out;
         margin-left: 21px;
@@ -205,16 +206,17 @@ onBeforeUnmount(() => {
     }
 }
 .center-nav{
-    font-size: 34px;
-    letter-spacing: 2px;
-    line-height: 37px;
-    text-transform: uppercase;
-    color: #ffffff;
-    font-weight: bold;
-    margin-top: -17px;
-    filter: drop-shadow(0.927px 2.853px 0px rgba(9,65,44,0.57));
     width: 371px;
     height: 20px;
+    font-size: 36px;
+    font-weight: bold;
+    line-height: 37px;
+    margin-top: -10px;
+    color: #ffffff;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-family: Arial, Helvetica, sans-serif;
+    filter: drop-shadow(0.927px 2.853px 0px rgba(9,65,44,0.57));
     span{           
         padding-left: 35px;
         background: linear-gradient(
@@ -229,13 +231,13 @@ onBeforeUnmount(() => {
 .right-nav{
     display: flex;  
     .water-air{
-        font-size: 22px;
-        color: #7cc1b1;
-        font-weight: 500;
-        filter: drop-shadow(0.717px 1.867px 2.5px rgba(1,22,15,0.35));
         width: 177px;
         height: 42px;
+        font-size: 22px;
+        font-weight: bold;
         line-height: 42px;
+        color: #7cc1b1;
+        filter: drop-shadow(0.717px 1.867px 2.5px rgba(25,17,0,0.35));
         background-image: url('../assets/images/五乱专题-绿.png');
         transition: background-image 0.3s ease-out;
         margin-left: 346px;
@@ -264,13 +266,13 @@ onBeforeUnmount(() => {
         }
     }
     .fire-alarm{
-        font-size: 22px;
-        color: #7cc1b1;
-        font-weight: 500;
-        filter: drop-shadow(0.717px 1.867px 2.5px rgba(1,22,15,0.35));
         width: 177px;
         height: 42px;
+        font-size: 22px;
+        font-weight: bold;
         line-height: 42px;
+        color: #7cc1b1;
+        filter: drop-shadow(0.717px 1.867px 2.5px rgba(25,17,0,0.35));
         background-image: url('../assets/images/五乱专题-绿.png');
         transition: background-image 0.3s ease-out;
         span{

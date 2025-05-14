@@ -34,6 +34,7 @@ import ScaleBox from './components/ScaleBox.vue'
 }
 .container{
     display: flex;
+    font-family: "Source Han Sans CN";
     .overview-left{
         width: 602px;
         height: 825px;
