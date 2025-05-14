@@ -43,7 +43,6 @@ export default{
         font-size: 18px;
         color: #36D59A;
         font-weight: 500;
-        filter: drop-shadow(0.717px 1.867px 2.5px rgba(1,22,15,0.35));
     }
 }
 .resource:hover{
@@ -56,11 +55,10 @@ export default{
         );
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
-        text-shadow: 0 0 5px #dcfef150,0 0 10px #dcfef150,0 0 15px #dcfef150,0 0 20px #dcfef150;
         font-size: 18px;
         color: #36D59A;
         font-weight: 500;
-        filter: drop-shadow(0.717px 1.867px 2.5px rgba(1,22,15,0.35));
+                filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.8));
     }
 }
 </style>
