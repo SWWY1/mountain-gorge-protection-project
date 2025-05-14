@@ -34,7 +34,6 @@ import ScaleBox from './components/ScaleBox.vue'
 }
 .container{
     display: flex;
-    animation: slideIn 1s ease-in-out;
     .overview-left{
         width: 602px;
         height: 825px;
