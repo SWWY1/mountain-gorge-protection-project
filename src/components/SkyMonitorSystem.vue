@@ -329,6 +329,7 @@ export default{
             &:hover{
                 transform: scale(1.2);
                 transition: transform 1s ease;
+                filter: drop-shadow(0 0 4px rgba(255, 255, 255, 0.5));
             }
         }
         .total{
