@@ -255,7 +255,7 @@ const initRightChart=() => {
             font-size: 12px;
             margin-top: 18px;
             margin-left: 35px;
-            animation: spinner 1.5s linear 1;
+            animation: fadeIn 1.5s linear 1;
         }
     }
 }
