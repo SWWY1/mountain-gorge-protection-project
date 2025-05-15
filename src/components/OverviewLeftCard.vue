@@ -103,19 +103,18 @@ const options = [
         margin-top: 23px;
         display: flex;
         align-items: center;
-        overflow: hidden;
         background-image: url('../assets/images/左-天空地网.png');
+        animation: sideInLeft 1s ease;
         span{
             margin-left: 36px;
             background: linear-gradient(
             180deg,
             #EAF9F7 16%,
-            #439479 100%
-        );
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
+            #60C3A1 100%
+            );
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
         }
-        animation: sideInLeft 1s ease;
     }
     .sky-monitor-system{
         background-image: url('../assets//images/天地网背景.png');

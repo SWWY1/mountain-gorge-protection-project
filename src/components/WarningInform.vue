@@ -21,9 +21,7 @@
     width: 1356px;
     height: 50px;
     margin: 72px auto 0;
-    display: flex;
     align-items: center;
-    justify-content: center;
     .alarm{
         width: 800px;
         height: 43px;

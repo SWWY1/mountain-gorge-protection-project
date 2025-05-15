@@ -18,10 +18,8 @@ import Confusion5CountAnalysis from './Confusion5CountAnalysis.vue';
 
 <style scoped lang='scss'>
 .container{
-    width: 602px;
     display: flex;
     flex-wrap: wrap;
-    margin: 0;
     color: #F1F3F3;
     .date-picker{
         margin-top: 34px;

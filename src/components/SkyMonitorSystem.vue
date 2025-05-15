@@ -318,7 +318,6 @@ export default{
         height: 43px;
         display: flex;
         align-items: flex-end;
-        flex-wrap: wrap;
         padding: 25px 0 23px 0;
         animation: fadeIn 1s ease;
         img{

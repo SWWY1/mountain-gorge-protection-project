@@ -109,218 +109,208 @@ onBeforeUnmount(() => {
     }
 }
 .container{
-    min-width: 2560px;
-    display: flex;
     animation: sideInTop 1s ease;
-}
-.left-nav{
-    display: flex;  
-    text-align: center;
-    align-items: center;
-    .time{
-        width: 122px;
-        height: 25px;
-        font-size: 30px;
-        line-height: 42px;
-        margin-right: 12px;
-        color: #E1E5E4;
-        letter-spacing: 1px;
-        text-transform: uppercase;
-    }
-    .date{
-        width: 61px;
-        height: 32px;
-        font-size: 10px;
-        text-align: left;
-        line-height: 20px;
-        color: #E1E5E4;
-        letter-spacing: 0px;
-        margin-right: 102px;
-        text-transform: uppercase;
-    }
-    .overview{
-        width: 177px;
-        height: 42px;
-        font-size: 22px;
-        font-weight: bold;
-        line-height: 42px;
-        color: #7cc1b1;
-        filter: drop-shadow(0.717px 1.867px 2.5px rgba(25,17,0,0.35));
-        background-image: url('../assets/images/五乱专题-绿.png');
-        transition: background-image 0.3s ease-out;
-        span{
-            background: linear-gradient(
-            180deg,
-            #FFFBF3 16%,
-            #15CE89 100%
-        );
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
-        }
-        &:hover{
-            background-image: url('../assets/images/综合展示.png');
-            span{
-                background: linear-gradient(
-                180deg,
-                #FFFBF3 16%,
-                #FFC44E 100%
-            );
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            }
-        }
-    }
-    .confusion5{
-        width: 177px;
-        height: 42px;
-        font-size: 22px;
-        font-weight: bold;
-        line-height: 42px;
-        color: #7cc1b1;
-        filter: drop-shadow(0.717px 1.867px 2.5px rgba(25,17,0,0.35));
-        background-image: url('../assets/images/五乱专题-绿.png');
-        transition: background-image 0.3s ease-out;
-        margin-left: 21px;
-        margin-right: 393px;
-        span{
-            background: linear-gradient(
-            180deg,
-            #FFFBF3 16%,
-            #15CE89 100%
-        );
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
-        }
-        &:hover{
-            background-image: url('../assets/images/综合展示.png');
-            span{
-                background: linear-gradient(
-                180deg,
-                #FFFBF3 16%,
-                #FFC44E 100%
-            );
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            }
-        }
-    }
-}
-.center-nav{
-    width: 371px;
-    height: 20px;
-    font-size: 36px;
-    font-weight: bold;
-    line-height: 37px;
-    margin-top: -10px;
-    color: #ffffff;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-    font-family: Arial, Helvetica, sans-serif;
-    filter: drop-shadow(0.927px 2.853px 0px rgba(9,65,44,0.57));
-    span{           
-        padding-left: 35px;
-        background: linear-gradient(
-        180deg,
-        #FFFBF3 16%,
-        #15CE89 100%
-        );
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
-        }
-}
-.right-nav{
-    display: flex;  
-    .water-air{
-        width: 177px;
-        height: 42px;
-        font-size: 22px;
-        font-weight: bold;
-        line-height: 42px;
-        color: #7cc1b1;
-        filter: drop-shadow(0.717px 1.867px 2.5px rgba(25,17,0,0.35));
-        background-image: url('../assets/images/五乱专题-绿.png');
-        transition: background-image 0.3s ease-out;
-        margin-left: 346px;
-        margin-right: 21px;
-        span{
-            padding-left: 30px;
-            background: linear-gradient(
-            180deg,
-            #FFFBF3 16%,
-            #15CE89 100%
-        );
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
-        }
-        &:hover{
-            background-image: url('../assets/images/综合展示.png');
-            span{
-                background: linear-gradient(
-                180deg,
-                #FFFBF3 16%,
-                #FFC44E 100%
-            );
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            }
-        }
-    }
-    .fire-alarm{
-        width: 177px;
-        height: 42px;
-        font-size: 22px;
-        font-weight: bold;
-        line-height: 42px;
-        color: #7cc1b1;
-        filter: drop-shadow(0.717px 1.867px 2.5px rgba(25,17,0,0.35));
-        background-image: url('../assets/images/五乱专题-绿.png');
-        transition: background-image 0.3s ease-out;
-        span{
-            padding-left: 45px;
-            background: linear-gradient(
-            180deg,
-            #FFFBF3 16%,
-            #15CE89 100%
-        );
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
-        }
-        &:hover{
-            background-image: url('../assets/images/综合展示.png');
-            span{
-                background: linear-gradient(
-                180deg,
-                #FFFBF3 16%,
-                #FFC44E 100%
-            );
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            }
-        }
-    }
-    .weather{
-        color: #E1E5E4;
-        width: 92px;
-        height: 35px;
-        margin-left: 216px;
-        font-size: 14px;
-        img{
-            width: 22px;
-            height: 16px;
-            margin-right: 13px;
-        }
-        .temp{
-            color: #1BD78A;
-            width: 55px;
-            height: 13px;
-            font-size: 13px;
-        }
-        .air{
+    .left-nav{
+        display: flex;  
+        text-align: center;
+        align-items: center;
+        .time{
+            width: 122px;
+            height: 25px;
+            font-size: 31px;
+            line-height: 25px;
+            margin-right: 12px;
             color: #E1E5E4;
-            display: block;
+            letter-spacing: 1px;
         }
-        .type{
-            color: #1BD78A;
+        .date{
+            width: 61px;
+            height: 40px;
+            font-size: 10px;
+            text-align: left;
+            line-height: 20px;
+            color: #E1E5E4;
+            letter-spacing: 0px;
+            margin-right: 102px;
+        }
+        .overview{
+            width: 177px;
+            height: 42px;
+            font-size: 22px;
+            line-height: 42px;
+            font-weight: bold;
+            transition: background-image 0.3s ease-out;
+            background-image: url('../assets/images/五乱专题-绿.png');
+            filter: drop-shadow(0.717px 1.867px 2.5px rgba(25,17,0,0.35));
+            span{
+                background: linear-gradient(
+                180deg,
+                #FFFBF3 16%,
+                #15CE89 100%
+                );
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+            }
+            &:hover{
+                background-image: url('../assets/images/综合展示.png');
+                span{
+                    background: linear-gradient(
+                    180deg,
+                    #FFFBF3 16%,
+                    #FFC44E 100%
+                    );
+                    -webkit-background-clip: text;
+                    -webkit-text-fill-color: transparent;
+                }
+            }
+        }
+        .confusion5{
+            width: 177px;
+            height: 42px;
+            font-size: 22px;
+            font-weight: bold;
+            line-height: 42px;
+            margin-left: 21px;
+            margin-right: 393px;
+            background-image: url('../assets/images/五乱专题-绿.png');
+            filter: drop-shadow(0.717px 1.867px 2.5px rgba(25,17,0,0.35));
+            transition: background-image 0.3s ease-out;
+            span{
+                background: linear-gradient(
+                180deg,
+                #FFFBF3 16%,
+                #15CE89 100%
+                );
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+            }
+            &:hover{
+                background-image: url('../assets/images/综合展示.png');
+                span{
+                    background: linear-gradient(
+                    180deg,
+                    #FFFBF3 16%,
+                    #FFC44E 100%
+                );
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+                }
+            }
+        }
+    }
+    .center-nav{
+        width: 371px;
+        height: 20px;
+        font-size: 36px;
+        line-height: 37px;
+        margin-top: -10px;
+        font-weight: bold;
+        letter-spacing: 2px;
+        font-family: Arial, Helvetica, sans-serif;
+        filter: drop-shadow(0.927px 2.853px 0px rgba(9,65,44,0.57));
+        span{           
+            padding-left: 35px;
+            background: linear-gradient(
+            180deg,
+            #FFFBF3 16%,
+            #15CE89 100%
+            );
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    }
+    .right-nav{
+        display: flex;
+        .water-air{
+            width: 177px;
+            height: 42px;
+            font-size: 22px;
+            line-height: 42px;
+            font-weight: bold;
+            margin-left: 346px;
+            margin-right: 21px;
+            background-image: url('../assets/images/五乱专题-绿.png');
+            filter: drop-shadow(0.717px 1.867px 2.5px rgba(25,17,0,0.35));
+            transition: background-image 0.3s ease-out;
+            span{
+                padding-left: 30px;
+                background: linear-gradient(
+                180deg,
+                #FFFBF3 16%,
+                #15CE89 100%
+                );
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+            }
+            &:hover{
+                background-image: url('../assets/images/综合展示.png');
+                span{
+                    background: linear-gradient(
+                    180deg,
+                    #FFFBF3 16%,
+                    #FFC44E 100%
+                    );
+                    -webkit-background-clip: text;
+                    -webkit-text-fill-color: transparent;
+                }
+            }
+        }
+        .fire-alarm{
+            width: 177px;
+            height: 42px;
+            font-size: 22px;
+            line-height: 42px;
+            font-weight: bold;
+            filter: drop-shadow(0.717px 1.867px 2.5px rgba(25,17,0,0.35));
+            background-image: url('../assets/images/五乱专题-绿.png');
+            transition: background-image 0.3s ease-out;
+            span{
+                padding-left: 45px;
+                background: linear-gradient(
+                180deg,
+                #FFFBF3 16%,
+                #15CE89 100%
+                );
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+            }
+            &:hover{
+                background-image: url('../assets/images/综合展示.png');
+                span{
+                    background: linear-gradient(
+                    180deg,
+                    #FFFBF3 16%,
+                    #FFC44E 100%
+                    );
+                    -webkit-background-clip: text;
+                    -webkit-text-fill-color: transparent;
+                }
+            }
+        }
+        .weather{
+            color: #E1E5E4;
+            width: 92px;
+            height: 35px;
+            margin-left: 216px;
+            font-size: 14px;
+            img{
+                width: 22px;
+                height: 16px;
+                margin-right: 13px;
+            }
+            .temp{
+                color: #1BD78A;
+                width: 55px;
+                height: 13px;
+                font-size: 13px;
+            }
+            .air{
+                color: #E1E5E4;
+                display: block;
+            }
+            .type{
+                color: #1BD78A;
+            }
         }
     }
 }

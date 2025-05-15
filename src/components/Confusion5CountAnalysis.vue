@@ -191,7 +191,6 @@ const initRightChart=() => {
         height: 36px;
         display: flex;
         font-size: 18px;
-        text-align: left;
         align-items: center;
         background-image: url('../assets/images/左-天空地网.png');
         animation: fadeIn 1.5s ease,sideInRight 1.5s ease;
@@ -201,22 +200,21 @@ const initRightChart=() => {
             180deg,
             #EAF9F7 16%,
             #61CDA7 100%
-        );
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
+            );
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
         }
     }
     .total-left{
         .title-left{
-            animation: sideInRight 1.5s ease;
             width: 264px;
             height: 19px;
             line-height: 16px;
-            text-align: left;
             margin-top: 20px;
             margin-left: 35px;
             background-image: url('../assets/images/资源监测.png');
             background-repeat: no-repeat;
+            animation: sideInRight 1.5s ease;
             span{
                 margin-left: 20px;
                 font-size: 15px;
@@ -226,7 +224,6 @@ const initRightChart=() => {
         .bar-chart{
             width: 258px;
             height: 300px;
-            font-size: 12px;
             margin-top: 18px;
             margin-left: 35px;
             animation: spinner 1.5s linear 1;
@@ -234,15 +231,14 @@ const initRightChart=() => {
     }
     .total-right{
         .title-line{
-            animation: sideInRight 1.5s ease;
             width: 264px;
             height: 19px;
             line-height: 16px;
-            text-align: left;
             margin-top: 20px;
             margin-left: 35px;
             background-image: url('../assets/images/资源监测.png');
             background-repeat: no-repeat;
+            animation: sideInRight 1.5s ease;
             span{
                 margin-left: 20px;
                 font-size: 15px;
@@ -252,7 +248,6 @@ const initRightChart=() => {
         .chart-line{
             width: 264px;
             height: 250px;
-            font-size: 12px;
             margin-top: 18px;
             margin-left: 35px;
             animation: fadeIn 1.5s linear 1;

@@ -276,24 +276,23 @@ const initRightChart=() => {
             background: linear-gradient(
             180deg,
             #EAF9F7 16%,
-            #61CDA7 100%
-        );
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
+            #60C3A1 100%
+            );
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
         }
         
     }
     .total-left{
         .title-left{
-            animation: sideInRight 1.5s ease;
             width: 264px;
             height: 19px;
             line-height: 16px;
-            text-align: left;
             margin-top: 20px;
             margin-left: 35px;
             background-image: url('../assets/images/资源监测.png');
             background-repeat: no-repeat;
+            animation: sideInRight 1.5s ease;
             span{
                 margin-left: 20px;
                 font-size: 15px;
@@ -303,23 +302,21 @@ const initRightChart=() => {
         .bar-chart{
             width: 258px;
             height: 300px;
-            font-size: 12px;
             margin-left: 35px;
             animation: skewIn 1s ease-out;
         }
     }
     .total-right{
         .title-right{
-            animation: sideInRight 1.5s ease;
             width: 264px;
             height: 19px;
             line-height: 16px;
-            text-align: left;
-                color: #fff;
+            color: #fff;
             margin-top: 20px;
             margin-left: 35px;
             background-image: url('../assets/images/资源监测.png');
             background-repeat: no-repeat;
+            animation: sideInRight 1.5s ease;
             span{
                 margin-left: 20px;
                 font-size: 15px;
@@ -329,7 +326,6 @@ const initRightChart=() => {
         .chart-right{
             width: 258px;
             height: 300px;
-            font-size: 12px;
             margin-left: 35px;
             animation: skewIn 1s ease-out;
         }
