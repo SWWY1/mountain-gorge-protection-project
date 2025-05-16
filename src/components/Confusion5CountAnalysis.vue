@@ -226,7 +226,7 @@ const initRightChart=() => {
             height: 300px;
             margin-top: 18px;
             margin-left: 35px;
-            animation: spinner 1.5s linear 1;
+            animation: fadeIn 3s ease;
         }
     }
     .total-right{
@@ -250,7 +250,7 @@ const initRightChart=() => {
             height: 250px;
             margin-top: 18px;
             margin-left: 35px;
-            animation: fadeIn 1.5s linear 1;
+            animation: fadeIn 2s ease;
         }
     }
 }
