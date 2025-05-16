@@ -64,7 +64,7 @@ export default{
         display: flex;
         width: 161px;
         height: 66px;
-        transform: translate(0,0);
+        transform: translate(0,0) scale(1);
         align-items: center;
         justify-content: center;
         transition: background-image,transform 0.2s ease-in;
@@ -94,7 +94,7 @@ export default{
     }
     .events:hover{
         color: #FFB0B0;
-        transform: translate(0,-10px);
+        transform: translate(0,-10px) scale(1.1);
         background-image: url('../assets/images/886乱采乱挖.png');
         background-repeat: no-repeat;
         .events-num{
