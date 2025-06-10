@@ -7,6 +7,7 @@
 <script setup>
     import {onMounted} from "vue";
     import * as Cesium from "cesium";
+    import * as regionData from "../../public/xian.json"
     let viewer;
 
     Cesium.Ion.defaultAccessToken = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqdGkiOiJiYzBhMGU5Mi1lZTcwLTQ3OGUtODcxNy04NTc3NDg3MDE4YTAiLCJpZCI6MzA5Mzc2LCJpYXQiOjE3NDkwOTA3NjN9.IEDTl1ImynzJ5UGL5LXPLixSrZqZs4E9VtbJBBRdkwA';
@@ -43,11 +44,219 @@
     }
     const initMap = () => {
         viewer = new Cesium.Viewer('cesiumContainer',cesiumConfig)
+
+        
+        // 添加第1个标签
+        viewer.entities.add({
+            name: '新城区',
+            position: Cesium.Cartesian3.fromDegrees(108.959903, 34.26927, 0),
+            label: {
+                text: '新城区',
+                font: '8pt sans-serif',
+                style: Cesium.LabelStyle.FILL_AND_OUTLINE,
+                outlineWidth: 2,
+                verticalOrigin: Cesium.VerticalOrigin.BOTTOM,
+                pixelOffset: new Cesium.Cartesian2(0, -10)
+            }
+        })
+
+        // 添加第2个标签
+        viewer.entities.add({
+            name: '碑林区',
+            position: Cesium.Cartesian3.fromDegrees(108.946994, 34.251061, 0),
+            label: {
+                text: '碑林区',
+                font: '8pt sans-serif',
+                style: Cesium.LabelStyle.FILL_AND_OUTLINE,
+                outlineWidth: 2,
+                verticalOrigin: Cesium.VerticalOrigin.BOTTOM,
+                pixelOffset: new Cesium.Cartesian2(0, -10)
+            }
+        })
+        
+        // 添加第3个标签
+        viewer.entities.add({
+            name: '莲湖区',
+            position: Cesium.Cartesian3.fromDegrees(108.933194, 34.2656, 0),
+            label: {
+                text: '莲湖区',
+                font: '8pt sans-serif',
+                style: Cesium.LabelStyle.FILL_AND_OUTLINE,
+                outlineWidth: 2,
+                verticalOrigin: Cesium.VerticalOrigin.BOTTOM,
+                pixelOffset: new Cesium.Cartesian2(0, -10)
+            }
+        })
+
+        // 添加第4个标签
+        viewer.entities.add({
+            name: '灞桥区',
+            position: Cesium.Cartesian3.fromDegrees(109.067261, 34.267453, 0),
+            label: {
+                text: '灞桥区',
+                font: '8pt sans-serif',
+                style: Cesium.LabelStyle.FILL_AND_OUTLINE,
+                outlineWidth: 2,
+                verticalOrigin: Cesium.VerticalOrigin.BOTTOM,
+                pixelOffset: new Cesium.Cartesian2(0, -10)
+            }
+        })
+        
+        // 添加第5个标签
+        viewer.entities.add({
+            name: '未央区',
+            position: Cesium.Cartesian3.fromDegrees(108.946022, 34.30823, 0),
+            label: {
+                text: '未央区',
+                font: '8pt sans-serif',
+                style: Cesium.LabelStyle.FILL_AND_OUTLINE,
+                outlineWidth: 2,
+                verticalOrigin: Cesium.VerticalOrigin.BOTTOM,
+                pixelOffset: new Cesium.Cartesian2(0, -10)
+            }
+        })
+
+        // 添加第6个标签
+        viewer.entities.add({
+            name: '雁塔区',
+            position: Cesium.Cartesian3.fromDegrees(108.926593, 34.213389, 0),
+            label: {
+                text: '雁塔区',
+                font: '8pt sans-serif',
+                style: Cesium.LabelStyle.FILL_AND_OUTLINE,
+                outlineWidth: 2,
+                verticalOrigin: Cesium.VerticalOrigin.BOTTOM,
+                pixelOffset: new Cesium.Cartesian2(0, -10)
+            }
+        })
+        
+        // 添加第7个标签
+        viewer.entities.add({
+            name: '阎良区',
+            position: Cesium.Cartesian3.fromDegrees(109.22802, 34.662141, 0),
+            label: {
+                text: '阎良区',
+                font: '8pt sans-serif',
+                style: Cesium.LabelStyle.FILL_AND_OUTLINE,
+                outlineWidth: 2,
+                verticalOrigin: Cesium.VerticalOrigin.BOTTOM,
+                pixelOffset: new Cesium.Cartesian2(0, -10)
+            }
+        })
+
+        // 添加第8个标签
+        viewer.entities.add({
+            name: '临潼区',
+            position: Cesium.Cartesian3.fromDegrees(109.213986, 34.372065, 0),
+            label: {
+                text: '临潼区',
+                font: '8pt sans-serif',
+                style: Cesium.LabelStyle.FILL_AND_OUTLINE,
+                outlineWidth: 2,
+                verticalOrigin: Cesium.VerticalOrigin.BOTTOM,
+                pixelOffset: new Cesium.Cartesian2(0, -10)
+            }
+        })
+        
+        // 添加第9个标签
+        viewer.entities.add({
+            name: '长安区',
+            position: Cesium.Cartesian3.fromDegrees(108.941579, 34.157097, 0),
+            label: {
+                text: '长安区',
+                font: '8pt sans-serif',
+                style: Cesium.LabelStyle.FILL_AND_OUTLINE,
+                outlineWidth: 2,
+                verticalOrigin: Cesium.VerticalOrigin.BOTTOM,
+                pixelOffset: new Cesium.Cartesian2(0, -10)
+            }
+        })
+        
+        // 添加第10个标签
+        viewer.entities.add({
+            name: '高陵区',
+            position: Cesium.Cartesian3.fromDegrees(109.088896, 34.535065, 0),
+            label: {
+                text: '高陵区',
+                font: '8pt sans-serif',
+                style: Cesium.LabelStyle.FILL_AND_OUTLINE,
+                outlineWidth: 2,
+                verticalOrigin: Cesium.VerticalOrigin.BOTTOM,
+                pixelOffset: new Cesium.Cartesian2(0, -10)
+            }
+        })
+
+        // 添加第11个标签
+        viewer.entities.add({
+            name: '鄠邑区',
+            position: Cesium.Cartesian3.fromDegrees(108.607385, 34.108668, 0),
+            label: {
+                text: '鄠邑区',
+                font: '8pt sans-serif',
+                style: Cesium.LabelStyle.FILL_AND_OUTLINE,
+                outlineWidth: 2,
+                verticalOrigin: Cesium.VerticalOrigin.BOTTOM,
+                pixelOffset: new Cesium.Cartesian2(0, -10)
+            }
+        })
+        
+        // 添加第12个标签
+        viewer.entities.add({
+            name: '蓝田县',
+            position: Cesium.Cartesian3.fromDegrees(109.317634, 34.156189, 0),
+            label: {
+                text: '蓝田县',
+                font: '8pt sans-serif',
+                style: Cesium.LabelStyle.FILL_AND_OUTLINE,
+                outlineWidth: 2,
+                verticalOrigin: Cesium.VerticalOrigin.BOTTOM,
+                pixelOffset: new Cesium.Cartesian2(0, -10)
+            }
+        })
+
+        // 添加第13个标签
+        viewer.entities.add({
+            name: '周至县',
+            position: Cesium.Cartesian3.fromDegrees(108.216465, 34.161532, 0),
+            label: {
+                text: '周至县',
+                font: '8pt sans-serif',
+                style: Cesium.LabelStyle.FILL_AND_OUTLINE,
+                outlineWidth: 2,
+                verticalOrigin: Cesium.VerticalOrigin.BOTTOM,
+                pixelOffset: new Cesium.Cartesian2(0, -10)
+            }
+        })
+        
+        
+        /*let labels = viewer.entities.add(new Cesium.LabelCollection());
+        labels.add({
+            position : new Cesium.Cartesian3(108.995801, 34.294005, 3.0),
+            text : 'A label'
+        });
+        labels.add({
+            position : new Cesium.Cartesian3(4.0, 5.0, 6.0),
+            text : 'Another label'
+        });*/
+
+        /*const label = viewer.entities.add({
+            position: Cesium.Cartesian3.fromDegrees(108.953361, 34.292663), // 经纬度坐标
+            label: {
+            text: 'Hello 新城区', // 标签文本
+            font: '14px monospace', // 字体样式
+            style: Cesium.LabelStyle.FILL_AND_OUTLINE, // 标签样式
+            outlineColor: Cesium.Color.BLACK, // 轮廓颜色
+            outlineWidth: 2, // 轮廓宽度
+            showBackground: true, // 是否显示背景
+            backgroundColor: new Cesium.Color(0.165, 0.165, 0.165, 0.8), // 背景颜色和透明度
+            },
+        })*/
+
         // 加载GeoJSON数据源
         Cesium.GeoJsonDataSource.load('../../public/xian.json', {
-            stroke: Cesium.Color.SKYBLUE,
-            strokeWidth: 3,
-            fill: Cesium.Color.SKYBLUE.withAlpha(0.3),
+            stroke: Cesium.Color.SKYBLUE.withAlpha(0.7),
+            strokeWidth: 3000,
+            fill: Cesium.Color.SKYBLUE.withAlpha(0),
              // 添加发光边缘效果
             outline: true,
             outlineColor: Cesium.Color.SKYBLUE,
