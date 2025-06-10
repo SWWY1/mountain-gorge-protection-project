@@ -61,6 +61,43 @@
         .then(dataSource => {
             // 添加数据源到Viewer
             viewer.dataSources.add(dataSource);
+
+            // 获取所有实体
+            const entities = dataSource.entities.values;
+            // 创建遮罩多边形（全球范围减去高亮区域）
+            createInverseMask(entities);
+            function createInverseMask(entities) {
+                // 创建全球范围的矩形
+                const worldRectangle = Cesium.Rectangle.fromDegrees(-180, -90, 180, 90);
+                
+                // 创建遮罩实体
+                viewer.entities.add({
+                    name: 'global_mask',
+                    rectangle: {
+                        coordinates: worldRectangle,
+                        material: new Cesium.ColorMaterialProperty(
+                            Cesium.Color.BLACK.withAlpha(0.7)
+                        ),
+                        stRotation: 0,
+                        classificationType: Cesium.ClassificationType.TERRAIN
+                    }
+                });
+
+                // 在每个高亮区域创建"洞"
+                entities.forEach(entity => {
+                    if (entity.polygon) {
+                        const positions = entity.polygon.hierarchy.getValue().positions;
+                        viewer.entities.add({
+                            polygon: {
+                            hierarchy: positions,
+                            material: Cesium.Color.TRANSPARENT,
+                            perPositionHeight: true,
+                            classificationType: Cesium.ClassificationType.TERRAIN
+                            }
+                        });
+                    }
+                });
+            }
             
             // 第一步：使用zoomTo()自动聚焦到GeoJSON区域
             return viewer.zoomTo(dataSource);
