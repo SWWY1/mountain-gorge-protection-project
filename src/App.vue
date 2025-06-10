@@ -29,8 +29,7 @@ import ScaleBox from './components/ScaleBox.vue'
     width: 0 !important;height: 0;
 }
 .header-top{
-    margin-top: 30px;
-    margin-left: 50px;
+    margin: 30px 50px 0;
 }
 .container{
     display: flex;
