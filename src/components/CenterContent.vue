@@ -18,6 +18,7 @@ async function loadGeoJSON(url) {
 
 async function initCesium() {
     const geojson = await loadGeoJSON('../../public/xian.json');
+    const locations = geojson.features
 
     // 使用turf计算范围
     const extent = turf.bbox(geojson); 
@@ -102,6 +103,23 @@ async function initCesium() {
                         classificationType: Cesium.ClassificationType.TERRAIN
                     }
                 });
+            }
+        });
+    }
+
+    // 为每个区域添加标签
+    for (let i = 0; i < locations.length; i++) {
+        const loc = locations[i];
+        viewer.entities.add({
+            position: Cesium.Cartesian3.fromDegrees(loc.properties.centroid[0],loc.properties.centroid[1]),
+            label: {
+                text: loc.properties.name,
+                font: '10pt sans-serif',
+                style: Cesium.LabelStyle.FILL_AND_OUTLINE,
+                outlineWidth: 2,
+                verticalOrigin: Cesium.VerticalOrigin.BOTTOM,
+                pixelOffset: new Cesium.Cartesian2(0, -10),
+                fillColor : Cesium.Color.WHITESMOKE
             }
         });
     }
