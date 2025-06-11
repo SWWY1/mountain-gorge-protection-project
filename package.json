@@ -11,7 +11,7 @@
   "dependencies": {
     "@turf/turf": "^7.2.0",
     "animate.css": "^4.1.1",
-    "cesium": "1.99",
+    "cesium": "^1.99.0",
     "echarts": "^5.6.0",
     "element-plus": "^2.9.7",
     "gsap": "^3.13.0",
