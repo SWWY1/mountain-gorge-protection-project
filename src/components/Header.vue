@@ -13,8 +13,9 @@
                 </span> 
             </div>
             <!-- 导航按钮 -->
-            <div class="overview" to="overview"><span>综合展示</span></div>
-            <div class="confusion5" to="confusion5"><span>五乱专题</span></div>
+            <router-link v-for="menu in MENULISTLEFT" :to="menu.path" :key="menu.name">
+                <span>{{ menu.name }}</span>
+            </router-link>
         </div>
         <!-- 主题 -->
         <div class="center-nav">
@@ -23,8 +24,9 @@
         <!-- 右侧导航栏 -->
         <div class="right-nav">
             <!-- 导航按钮 -->
-            <div class="water-air" to="water-air"><span>水质空气专题</span></div>
-            <div class="fire-alarm" to="fire-alarm"><span>防火专题</span></div>
+            <router-link v-for="menu in MENULISTRIGHT" :to="menu.path" :key="menu.name">
+                <span>{{ menu.name }}</span>
+            </router-link>
             <!-- 空气质量 -->
             <div class="weather">
                 <img src="../assets/images/天气.png" alt="">
@@ -37,6 +39,12 @@
 
 <script setup lang='ts'>
 import {ref,reactive,computed, onMounted,onBeforeUnmount} from 'vue';
+import { MENULISTLEFT,MENULISTRIGHT } from '../const/common';
+import {useRoute} from "vue-router";
+
+const route = useRoute();
+
+
 const state = reactive({
     date: new Date(),
     weather: {
@@ -133,7 +141,7 @@ onBeforeUnmount(() => {
             letter-spacing: 0px;
             margin-right: 102px;
         }
-        .overview{
+        /*.overview{
             width: 177px;
             height: 42px;
             font-size: 22px;
@@ -163,18 +171,17 @@ onBeforeUnmount(() => {
                     -webkit-text-fill-color: transparent;
                 }
             }
-        }
-        .confusion5{
+        }*/
+        router-link{
             width: 177px;
             height: 42px;
             font-size: 22px;
             font-weight: bold;
             line-height: 42px;
             margin-left: 21px;
-            margin-right: 393px;
-            background-image: url('../assets/images/五乱专题-绿.png');
+            background: url('../assets/images/五乱专题-绿.png') no-repeat;
             filter: drop-shadow(0.717px 1.867px 2.5px rgba(25,17,0,0.35));
-            transition: background-image 0.3s ease-out;
+            transition: background 0.3s ease-out;
             span{
                 background: linear-gradient(
                 180deg,
@@ -204,6 +211,7 @@ onBeforeUnmount(() => {
         font-size: 36px;
         line-height: 37px;
         margin-top: -10px;
+        margin: -10px auto 0 auto;
         font-weight: bold;
         letter-spacing: 2px;
         font-family: Arial, Helvetica, sans-serif;
@@ -220,20 +228,21 @@ onBeforeUnmount(() => {
         }
     }
     .right-nav{
-        display: flex;
-        .water-air{
+        display: flex;  
+        text-align: center;
+        align-items: center;
+        router-link{
             width: 177px;
             height: 42px;
             font-size: 22px;
-            line-height: 42px;
             font-weight: bold;
-            margin-left: 346px;
+            line-height: 42px;
             margin-right: 21px;
-            background-image: url('../assets/images/五乱专题-绿.png');
+            text-align: center;
+            background: url('../assets/images/五乱专题-绿.png') no-repeat;
             filter: drop-shadow(0.717px 1.867px 2.5px rgba(25,17,0,0.35));
-            transition: background-image 0.3s ease-out;
+            transition: background 0.3s ease-out;
             span{
-                padding-left: 30px;
                 background: linear-gradient(
                 180deg,
                 #FFFBF3 16%,
@@ -255,7 +264,7 @@ onBeforeUnmount(() => {
                 }
             }
         }
-        .fire-alarm{
+        /*.fire-alarm{
             width: 177px;
             height: 42px;
             font-size: 22px;
@@ -286,7 +295,7 @@ onBeforeUnmount(() => {
                     -webkit-text-fill-color: transparent;
                 }
             }
-        }
+        }*/
         .weather{
             color: #E1E5E4;
             width: 92px;

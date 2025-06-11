@@ -71,8 +71,7 @@ export default{
         background-image: url('../assets/images/175乱搭乱建.png');
         background-repeat: no-repeat;
         color: #fff;
-        margin-top: 60px;
-        margin-left: 18px;
+        margin: 30px 9px;
         vertical-align: bottom;
         animation: bounce 1s ease;
         .events-num{
