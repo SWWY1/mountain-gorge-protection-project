@@ -14,7 +14,9 @@
             </div>
             <!-- 导航按钮 -->
             <router-link v-for="menu in MENULISTLEFT" :to="menu.path" :key="menu.name">
-                <span>{{ menu.name }}</span>
+                <div class="overview">
+                    <span>{{ menu.name }}</span>
+                </div>
             </router-link>
         </div>
         <!-- 主题 -->
@@ -25,7 +27,9 @@
         <div class="right-nav">
             <!-- 导航按钮 -->
             <router-link v-for="menu in MENULISTRIGHT" :to="menu.path" :key="menu.name">
-                <span>{{ menu.name }}</span>
+                <div class="fire-alarm">
+                    <span>{{ menu.name }}</span>
+                </div>
             </router-link>
             <!-- 空气质量 -->
             <div class="weather">
@@ -39,7 +43,7 @@
 
 <script setup lang='ts'>
 import {ref,reactive,computed, onMounted,onBeforeUnmount} from 'vue';
-import { MENULISTLEFT,MENULISTRIGHT } from '../const/common';
+import { MENULISTLEFT,MENULISTRIGHT } from '../const/common.js';
 import {useRoute} from "vue-router";
 
 const route = useRoute();
@@ -172,7 +176,7 @@ onBeforeUnmount(() => {
                 }
             }
         }*/
-        router-link{
+        .overview{
             width: 177px;
             height: 42px;
             font-size: 22px;
@@ -231,7 +235,7 @@ onBeforeUnmount(() => {
         display: flex;  
         text-align: center;
         align-items: center;
-        router-link{
+        .fire-alarm{
             width: 177px;
             height: 42px;
             font-size: 22px;

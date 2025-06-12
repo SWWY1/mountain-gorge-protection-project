@@ -1,12 +1,11 @@
 <template>
-    <!-- <Confusion5Count/> -->
-   <div></div>
+    <h1>这是五乱专题</h1>
 </template>
 
 <script setup lang='ts'>
-// import Confusion5Count from '../components/Confusion5Count.vue';
 
 </script>
 
 <style scoped lang='less'>
+
 </style>

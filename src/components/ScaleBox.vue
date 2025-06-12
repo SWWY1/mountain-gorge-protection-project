@@ -1,5 +1,6 @@
 <template>
     <div class="ScaleBox" ref="ScaleBox" :style="{ width: width + 'px',height: height + 'px',}">
+        
         <slot></slot>
     </div>
 </template>
@@ -68,7 +69,7 @@ export default {
     top: 50%;
     transition: 0.3s;
     z-index: 999;
-    background-image: url('../assets/images/背景.png');
+    // background-image: url('../assets/images/背景.png');
 }
 </style>
 
