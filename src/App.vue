@@ -1,12 +1,9 @@
 <script setup>
-import ScaleBox from './components/ScaleBox.vue'
 </script>
 
-<template>     
-    <ScaleBox>
-        <!-- 路由出口 -->
-        <router-view></router-view>
-    </ScaleBox>
+<template>    
+    <!-- 路由出口 -->
+    <router-view></router-view>
 </template>
 
 <style lang="less">

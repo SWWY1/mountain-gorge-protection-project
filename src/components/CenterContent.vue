@@ -1,6 +1,6 @@
 <template>
     <div class="container">
-        <div class="cesium" id="cesiumContainer" style="width: 100%;height: 96%;"></div>
+        <div class="cesium" id="cesiumContainer" style="width: 100%;height: 100%;"></div>
     </div>
 </template>
 
@@ -29,7 +29,7 @@ async function initCesium() {
     );
 
     // 调整视角高度
-    Cesium.Camera.DEFAULT_VIEW_FACTOR = 0
+    Cesium.Camera.DEFAULT_VIEW_FACTOR = 0.03
     
     // 创建Viewer实例
     const viewer = new Cesium.Viewer('cesiumContainer', {
@@ -133,7 +133,7 @@ onMounted(() => {
 
 <style lang="less" scoped>
 .container{
-    width: 1356px;
-    height: 566px;
+    width: 100%;
+    height: 100%;
 }
 </style>

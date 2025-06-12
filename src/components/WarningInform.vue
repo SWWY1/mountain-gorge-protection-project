@@ -20,7 +20,7 @@
 .container{
     width: 1356px;
     height: 50px;
-    margin: 72px auto 0;
+    margin: 40px auto 0;
     align-items: center;
     .alarm{
         width: 800px;

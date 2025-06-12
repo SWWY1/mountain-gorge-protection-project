@@ -25,7 +25,7 @@ export default{
     width: 86px;
     height: 76px;
     display: flex;
-    margin: -20px 43px 0;
+    margin: 700px 43px 0;
     justify-content: center;
     transform: scale(1);
     transition: transform 0.2s ease-in;
