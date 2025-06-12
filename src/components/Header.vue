@@ -101,7 +101,7 @@ onBeforeUnmount(() => {
 });
 </script>
 
-<style scoped lang='scss'>
+<style scoped lang='less'>
 @keyframes sideInTop {
     0%{
         opacity: 0;

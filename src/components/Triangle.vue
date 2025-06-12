@@ -6,7 +6,7 @@
 <script>
 </script>
 
-<style scoped lang='scss'>
+<style scoped lang='less'>
 div{
     width: 16px;
     height: 9px;

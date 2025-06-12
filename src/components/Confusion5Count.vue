@@ -16,7 +16,7 @@ import Confusion5CountArea from './Confusion5CountArea.vue';
 import Confusion5CountAnalysis from './Confusion5CountAnalysis.vue';
 </script>
 
-<style scoped lang='scss'>
+<style scoped lang='less'>
 .container{
     display: flex;
     flex-wrap: wrap;

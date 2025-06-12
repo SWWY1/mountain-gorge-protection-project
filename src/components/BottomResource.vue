@@ -15,7 +15,7 @@ export default{
 }
 </script>
 
-<style scoped lang='scss'>
+<style scoped lang='less'>
 @keyframes bounce {
     0%{opacity: 0.2; transform: translateY(0) scale(1); text-shadow: none;}
     50% {opacity: 0.5; transform: translateY(-50px) scale(1.1); text-shadow: 0 0 5px #dcfef150,0 0 10px #dcfef150,0 0 15px #dcfef150,0 0 20px #dcfef150;}

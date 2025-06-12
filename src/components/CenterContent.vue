@@ -17,7 +17,7 @@ async function loadGeoJSON(url) {
 }
 
 async function initCesium() {
-    const geojson = await loadGeoJSON('../../public/xian.json');
+    const geojson = await loadGeoJSON('/xian.json');
     const locations = geojson.features
 
     // 使用turf计算范围

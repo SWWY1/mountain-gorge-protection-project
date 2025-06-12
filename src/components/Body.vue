@@ -18,7 +18,7 @@ import CenterContent from './CenterContent.vue';
 import BottomResource from './BottomResource.vue';
 </script>
 
-<style scoped lang='scss'>
+<style scoped lang='less'>
 .container{
     display: flex;
     flex-wrap: wrap;

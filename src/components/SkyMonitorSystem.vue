@@ -253,7 +253,7 @@ export default{
 }
 </script>
 
-<style scoped lang='scss'>
+<style scoped lang='less'>
 @keyframes popUp {
     0% { transform: scale(0.9); }
     50% { transform: scale(1.1); }
