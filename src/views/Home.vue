@@ -1,5 +1,5 @@
 <template> 
-    <ScaleBox>
+    <ScaleBox v-loading="isLoading" element-loading-background="rgba(0, 0, 0, 0.8)">
         <!-- 头部导航栏  -->
         <Header class="header-top"/>
         <router-view></router-view>
@@ -11,6 +11,10 @@
 import Header from '../components/Header.vue'
 import ScaleBox from '../components/ScaleBox.vue'
 import CenterContent from '../components/CenterContent.vue'
+
+import { ref } from 'vue'
+const isLoading = ref(true)
+setTimeout(() => isLoading.value = false, 3400)
 </script>
 
 <style scoped lang='less'>
