@@ -9,7 +9,7 @@ import {onMounted} from "vue";
 import * as Cesium from "cesium";
 import * as turf from '@turf/turf'
 
-Cesium.Ion.defaultAccessToken = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqdGkiOiJjYTk4MjNmMS1lMjRmLTQwMGQtOWI5Mi1mM2UxZWVkMWE4Y2EiLCJpZCI6MzA5Mzc2LCJpYXQiOjE3NDkwOTA5ODB9.YkYrBn7Ac1qIo48EqvVt1eZh1YUxLzNdJ1FOtXx70Jc';
+Cesium.Ion.defaultAccessToken = import.meta.env.VITE_CESIUM_ACCESS_TOKEN;
     
 async function loadGeoJSON(url) {
     const response = await fetch(url);

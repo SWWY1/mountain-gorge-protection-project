@@ -18,6 +18,7 @@ import Confusion5Count from '../components/Confusion5Count.vue';
 
 <style scoped lang='less'>
 .container{
+    pointer-events: none;
     display: flex;
     font-family: "Source Han Sans CN";
     .overview-left{
