@@ -1,11 +1,13 @@
 <template>
     <table class="change-head">
-        <th>
-            <td>序号</td>
-            <td>五乱类型</td>
-            <td>同比</td>
-            <td>环比</td>
-        </th>
+        <thead>
+            <tr>
+                <th>序号</th>
+                <th>五乱类型</th>
+                <th>同比</th>
+                <th>环比</th>
+            </tr>
+        </thead>
     </table>
     <table style="border-collapse: collapse;">
         <tr class="change-body" v-for="item in changeData" :key="item.id">
@@ -91,16 +93,16 @@ export default{
         font-size: 13px;
         vertical-align: middle;
         background-image: url('../assets/images/同环比.png');
-        td:first-child{
+        th:first-child{
             width: 58px;
         }
-        td:nth-child(2){
+        th:nth-child(2){
             width: 70px;
         }
-        td:nth-child(3){
+        th:nth-child(3){
             width: 70px;
         }
-        td:nth-child(4){
+        th:nth-child(4){
             width: 70px;
         }
     }
