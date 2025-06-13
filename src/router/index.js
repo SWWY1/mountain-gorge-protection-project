@@ -8,7 +8,7 @@ const routes = [
         component:Home,
         children:[
             {
-                path: '/OverView',
+                path: '/',
                 component: () =>import("../views/OverView.vue/") /*综合展示*/
             },
 

@@ -8,7 +8,7 @@ import FireAlarm from '../views/FireAlarm.vue'
 export const MENULISTLEFT = [
     {
         name: '综合展示',
-        path: '/OverView',
+        path: '/',
         component: OverView,
     },
     {
