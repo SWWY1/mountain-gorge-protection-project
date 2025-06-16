@@ -217,7 +217,7 @@ onBeforeUnmount(() => {
         margin-top: -10px;
         margin: -10px auto 0 auto;
         font-weight: bold;
-        letter-spacing: 2px;
+        letter-spacing: 4px;
         font-family: Arial, Helvetica, sans-serif;
         filter: drop-shadow(0.927px 2.853px 0px rgba(9,65,44,0.57));
         span{           

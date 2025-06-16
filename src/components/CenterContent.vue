@@ -1,5 +1,7 @@
 <template>
     <div class="container">
+        <img src="../assets/images/网格.png" alt="">
+        <div class="mask"></div>
         <div class="cesium" id="cesiumContainer" style="width: 100%;height: 100%;"></div>
     </div>
 </template>
@@ -70,42 +72,44 @@ async function initCesium() {
     const dataSource = await Cesium.GeoJsonDataSource.load(geojson);
     viewer.dataSources.add(dataSource);
     
+
     // 获取所有实体
     const entities = dataSource.entities.values;
-    // 创建遮罩多边形（全球范围减去高亮区域）
-    createInverseMask(entities);
-    function createInverseMask(entities) {
-        // 创建全球范围的矩形
-        const worldRectangle = Cesium.Rectangle.fromDegrees(-180, -90, 180, 90);
+    // // 创建遮罩多边形（全球范围减去高亮区域）
+    
+    // createInverseMask(entities);
+    // function createInverseMask(entities) {
+    //     // 创建全球范围的矩形
+    //     const worldRectangle = Cesium.Rectangle.fromDegrees(-180, -90, 180, 90);
         
-        // 创建遮罩实体
-        viewer.entities.add({
-            name: 'global_mask',
-            rectangle: {
-                coordinates: worldRectangle,
-                material: new Cesium.ColorMaterialProperty(
-                    Cesium.Color.BLACK.withAlpha(0.7)
-                ),
-                stRotation: 0,
-                classificationType: Cesium.ClassificationType.TERRAIN
-            }
-        });
+    //     // 创建遮罩实体
+    //     viewer.entities.add({
+    //         name: 'global_mask',
+    //         rectangle: {
+    //             coordinates: worldRectangle,
+    //             material: new Cesium.ColorMaterialProperty(
+    //                 Cesium.Color.BLACK.withAlpha(0.4)
+    //             ),
+    //             stRotation: 0,
+    //             classificationType: Cesium.ClassificationType.TERRAIN
+    //         }
+    //     });
 
-        // 在每个高亮区域创建"洞"
-        entities.forEach(entity => {
-            if (entity.polygon) {
-                const positions = entity.polygon.hierarchy.getValue().positions;
-                viewer.entities.add({
-                    polygon: {
-                        hierarchy: positions,
-                        material: Cesium.Color.TRANSPARENT,
-                        perPositionHeight: true,
-                        classificationType: Cesium.ClassificationType.TERRAIN
-                    }
-                });
-            }
-        });
-    }
+    //     // 在每个高亮区域创建"洞"
+    //     entities.forEach(entity => {
+    //         if (entity.polygon) {
+    //             const positions = entity.polygon.hierarchy.getValue().positions;
+    //             viewer.entities.add({
+    //                 polygon: {
+    //                     hierarchy: positions,
+    //                     material: Cesium.Color.TRANSPARENT,
+    //                     perPositionHeight: true,
+    //                     classificationType: Cesium.ClassificationType.TERRAIN
+    //                 }
+    //             });
+    //         }
+    //     });
+    // }
 
     // 为每个区域添加标签
     for (let i = 0; i < locations.length; i++) {
@@ -135,5 +139,20 @@ onMounted(() => {
 .container{
     width: 100%;
     height: 100%;
+    .mask{
+        position: absolute;
+        pointer-events: none;
+        width: 100%;
+        height: 100%;
+        top: 0;
+        left: 0;
+        z-index: 1;
+        background-image: radial-gradient(farthest-corner at 50% 45%,rgba(139,138,138,.12) 50%,#13362D 75%,#0e2a23 85%,#0E2A21 95%);
+    }
+    img{
+        position: absolute;
+        z-index: 2;
+        pointer-events: none;
+    }
 }
 </style>
