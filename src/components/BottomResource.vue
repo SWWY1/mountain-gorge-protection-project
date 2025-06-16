@@ -26,6 +26,7 @@ export default{
     height: 76px;
     display: flex;
     margin: 700px 43px 0;
+    pointer-events: auto;
     justify-content: center;
     transform: scale(1);
     transition: transform 0.2s ease-in;

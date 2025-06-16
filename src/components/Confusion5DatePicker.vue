@@ -45,6 +45,7 @@ const defaultTime = ref<[Date,Date]>([
 .date-picker{
     height: 34px;
     display: flex;
+    pointer-events: auto;
     animation: sideInRight 1.5s ease;
     .phase-option{
         display: flex;

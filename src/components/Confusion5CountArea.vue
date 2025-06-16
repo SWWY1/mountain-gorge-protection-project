@@ -261,6 +261,7 @@ const initRightChart=() => {
     100% { transform: translateX(0) skewX(0); }
 }
 .container{
+    pointer-events: auto;
     background-image: url('../assets/images/五乱背景.png');
     .nav{
         width: 100%;

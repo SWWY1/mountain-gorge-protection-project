@@ -60,6 +60,7 @@ export default{
     width: 1356px;
     display: flex;
     justify-content: center;
+    pointer-events: auto;
     .events{
         display: flex;
         width: 161px;

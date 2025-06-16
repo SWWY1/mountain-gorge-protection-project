@@ -82,6 +82,7 @@ const options = [
 }
 .left-card{
     color: #B8FFE8;
+    pointer-events: auto;
     .address{
         animation: sideInLeft 1.5s ease;
         .el-select{

@@ -185,6 +185,7 @@ const initRightChart=() => {
     100% { transform: rotate(360deg); }
 }
 .container{
+    pointer-events: auto;
     background-image: url('../assets/images/五乱背景.png');
     .nav{
         width: 100%;
