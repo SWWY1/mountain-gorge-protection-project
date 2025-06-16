@@ -514,4 +514,7 @@ export default{
         }
     }
 }
+.monitor-data-title{
+    margin-left: 7px;
+}
 </style>

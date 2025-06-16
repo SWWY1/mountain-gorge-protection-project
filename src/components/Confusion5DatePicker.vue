@@ -48,20 +48,23 @@ const defaultTime = ref<[Date,Date]>([
     pointer-events: auto;
     animation: sideInRight 1.5s ease;
     .phase-option{
+        width: 304px;
+        height: 34px;
         display: flex;
         line-height: 34px;
+        border-right: 1px solid #0A8456;
+        background-color: rgba(0a, 84, 56, .3);
         .phase{
-        width: 76px;
-        height: 34px;
-        text-align: center;
-        background-repeat: no-repeat;
-        background-image: url('../assets/images/本月.png');
-        transition: background-image 0.3s ease-out;
+            width: 76px;
+            height: 34px;
+            text-align: center;
+            border-top: 1px solid #0A8456;
+            border-left: 1px solid #0A8456;
+            border-bottom: 1px solid #0A8456;
         }
     }
     .phase:hover{
-        background-image: url('../assets/images/本周.png');
-        background-repeat: no-repeat;
+        background: radial-gradient(rgba(0a, 84, 56, .1) 50%,rgba(10,132,86,.5) 90%);;
     }
     .date-option{
         width: 279px;

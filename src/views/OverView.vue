@@ -24,7 +24,7 @@ import Confusion5Count from '../components/Confusion5Count.vue';
     .overview-left{
         width: 602px;
         height: 825px;
-        margin-left: 50px;
+        margin-left: 40px;
     }
     .body-center{
         width: 1276px;
@@ -33,7 +33,7 @@ import Confusion5Count from '../components/Confusion5Count.vue';
     .confusion5-right{
         width: 602px;
         height: 825px;
-        margin-right: 50px;
+        margin-right: 40px;
     }
 }
 </style>

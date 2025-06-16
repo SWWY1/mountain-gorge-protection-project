@@ -147,7 +147,7 @@ onMounted(() => {
         top: 0;
         left: 0;
         z-index: 1;
-        background-image: radial-gradient(farthest-corner at 50% 45%,rgba(139,138,138,.12) 50%,#13362D 75%,#0e2a23 85%,#0E2A21 95%);
+        background-image: radial-gradient(farthest-corner at 50% 45%,rgba(139,138,138,.1) 40%,#13362D 70%,#0e2a23 80%,#0E2A21 90%);
     }
     img{
         position: absolute;
