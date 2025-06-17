@@ -71,3 +71,38 @@ button:focus-visible {
     background-color: #f9f9f9;
   }
 }
+
+
+/* 修改所有选项背景色 */
+.el-popper{
+  background-color: rgba(00, 84, 56,.8) !important;
+}
+
+.el-select-dropdown__item {
+  background-color: rgba(00, 84, 56,.8) !important;
+  span{
+    color: #fff;
+  }
+}
+
+/* 悬停状态 */
+.el-select-dropdown__item:hover {
+  background-color: rgb(22, 220, 153) !important;
+  span{
+    color: #F9BC43;
+  }
+}
+
+/* 选中状态 */
+.el-select-dropdown__item.is-selected {
+  background-color: rgba(00, 84, 56,.8) !important;
+  span{
+    color: #F9BC43;
+  }
+}
+
+/* 禁用状态 */
+.el-select-dropdown__item.is-disabled {
+  background-color: #f5f7fa !important;
+}
+

@@ -9,6 +9,7 @@
             style="width: 240px"
             class="el-select"
             :suffix-icon="triangle"
+            popper-class="custom-select"
             >
                 <el-option
                 v-for="item in options"
@@ -120,5 +121,12 @@ const options = [
     .sky-monitor-system{
         background-image: url('../assets//images/天地网背景.png');
     }
+}
+/* 深度穿透修改 */
+::v-deep .custom-select .el-select-dropdown__item {
+    background: linear-gradient(90deg, #e3f2fd, #bbdefb) !important;
+}
+::v-deep .custom-select .el-select-dropdown__item:hover {
+    background: #90caf9 !important;
 }
 </style>
