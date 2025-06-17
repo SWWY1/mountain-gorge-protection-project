@@ -476,7 +476,7 @@ export default{
         margin-right: 33px;
         margin-bottom: 10px;
         justify-content: space-between;
-        grid-template-columns: 190px 1.5fr 1fr;
+        grid-template-columns: 190px 1.4fr 1fr;
         .detail-monitor-data{
             margin-bottom: 17px;
             align-items: baseline;
