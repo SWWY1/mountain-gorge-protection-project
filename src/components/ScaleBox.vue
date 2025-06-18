@@ -56,10 +56,21 @@ export default {
 </script>
 
 <style lang="less">
+@keyframes slideUp {
+    0% {
+        transform: scale(0.8) translate(-50%, 100%);
+        opacity: 0;
+    }
+    100% {
+        transform: scale(var(--scale)) translate(-50%, -50%);
+        opacity: 1;
+    }
+}
 #ScaleBox {
     --scale: 1;
 }
 .ScaleBox {
+    animation: slideUp 0.5s ease-out forwards;
     position: absolute;
     transform: scale(var(--scale)) translate(-50%, -50%);
     display: flex;

@@ -1,5 +1,5 @@
 <template> 
-    <ScaleBox v-loading="isLoading" element-loading-background="rgba(0, 0, 0, 0.8)">
+    <ScaleBox v-loading="isLoading" element-loading-background="rgba(0, 0, 0, 0.4)">
         <!-- 头部导航栏  -->
         <Header class="header-top"/>
         <router-view v-if="!isLoading"></router-view>
@@ -18,6 +18,7 @@ setTimeout(() => isLoading.value = false, 3400)
 </script>
 
 <style scoped lang='less'>
+
 .header-top{   
     display: flex;
     margin: 30px 50px 0;

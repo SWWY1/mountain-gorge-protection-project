@@ -116,7 +116,7 @@ async function initCesium() {
                 viewer.entities.add({
                     polygon: {
                         hierarchy: positions,
-                        material: Cesium.Color.DARKGREEN.withAlpha(0.5),
+                        material: Cesium.Color.DARKCYAN.withAlpha(0.5),
                         outline: true, // 启用边界线
                         outlineColor: Cesium.Color.fromCssColorString('#0A8456'), // 边界线颜色
                         outlineWidth: 10, // 边界线宽度
