@@ -176,7 +176,7 @@ onBeforeUnmount(() => {
                 }
             }
         }*/
-        .overview{
+        a{
             width: 177px;
             height: 42px;
             font-size: 22px;
@@ -195,7 +195,7 @@ onBeforeUnmount(() => {
                 -webkit-background-clip: text;
                 -webkit-text-fill-color: transparent;
             }
-            &:hover{
+            &:hover,&.router-link-exact-active{
                 background-image: url('../assets/images/综合展示.png');
                 span{
                     background: linear-gradient(
@@ -235,7 +235,7 @@ onBeforeUnmount(() => {
         display: flex;  
         text-align: center;
         align-items: center;
-        .fire-alarm{
+        a{
             width: 177px;
             height: 42px;
             font-size: 22px;
@@ -255,7 +255,7 @@ onBeforeUnmount(() => {
                 -webkit-background-clip: text;
                 -webkit-text-fill-color: transparent;
             }
-            &:hover{
+            &:hover,&.router-link-exact-active{
                 background-image: url('../assets/images/综合展示.png');
                 span{
                     background: linear-gradient(
