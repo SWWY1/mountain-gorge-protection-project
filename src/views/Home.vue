@@ -2,7 +2,7 @@
     <ScaleBox v-loading="isLoading" element-loading-background="rgba(0, 0, 0, 0.8)">
         <!-- 头部导航栏  -->
         <Header class="header-top"/>
-        <router-view></router-view>
+        <router-view v-if="!isLoading"></router-view>
         <CenterContent class="bg-image"/>
     </ScaleBox>
 </template>
