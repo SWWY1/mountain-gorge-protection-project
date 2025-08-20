@@ -2,28 +2,16 @@
     <div class="left-card">
         <!-- 地址下拉框 -->
         <div class="address">
-            <el-select
-            v-model="value"
-            filterable
-            placeholder="全市范围"
-            style="width: 240px"
-            class="el-select"
-            :suffix-icon="triangle"
-            popper-class="custom-select"
-            >
-                <el-option
-                v-for="item in options"
-                :key="item.value"
-                :label="item.label"
-                :value="item.value"
-                />
+            <el-select v-model="value" filterable placeholder="全市范围" style="width: 240px" class="el-select"
+                :suffix-icon="triangle" popper-class="custom-select">
+                <el-option v-for="item in options" :key="item.value" :label="item.label" :value="item.value" />
             </el-select>
         </div>
         <!-- 天地网检测体系 -->
         <div class="sky-monitor-system">
-            <div class="nav"><span>天空地网监测体系</span></div>
+            <div class="nav"><span>体系一</span></div>
             <!-- 不同方式监测数量展示 -->
-            <SkyMonitorSystem/>
+            <SkyMonitorSystem />
         </div>
     </div>
 </template>
@@ -72,34 +60,39 @@ const options = [
 
 <style scoped lang='less'>
 @keyframes sideInLeft {
-    from{
+    from {
         opacity: 0;
         transform: translateX(-100%);
     }
-    to{
+
+    to {
         opacity: 1;
         transform: translateX(0);
     }
 }
-.left-card{
+
+.left-card {
     color: #B8FFE8;
     pointer-events: auto;
-    .address{
+
+    .address {
         animation: sideInLeft 1.5s ease;
-        .el-select{
+
+        .el-select {
             height: 32px;
             font-size: 15px;
             margin-top: 32px;
             border: 1px solid #0A8456;
             background-color: rgba(0, 0, 0, 0);
-            --el-border-color: rgba(0,0,0,0);
+            --el-border-color: rgba(0, 0, 0, 0);
             --el-color-primary: rgba(0, 0, 0, 0);
-            --el-border-color-hover: rgba(0,0,0,0);
+            --el-border-color-hover: rgba(0, 0, 0, 0);
             --el-fill-color-blank: rgba(0, 0, 0, 0);
             --el-button-outline-color: rgba(0, 0, 0, 0);
         }
     }
-    .nav{
+
+    .nav {
         height: 36px;
         font-size: 18px;
         margin-top: 23px;
@@ -107,18 +100,18 @@ const options = [
         align-items: center;
         background-image: url('../assets/images/左-天空地网.png');
         animation: sideInLeft 1s ease;
-        span{
+
+        span {
             margin-left: 36px;
-            background: linear-gradient(
-            180deg,
-            #EAF9F7 16%,
-            #60C3A1 100%
-            );
+            background: linear-gradient(180deg,
+                    #EAF9F7 16%,
+                    #60C3A1 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
         }
     }
-    .sky-monitor-system{
+
+    .sky-monitor-system {
         background-image: url('../assets//images/天地网背景.png');
     }
 }

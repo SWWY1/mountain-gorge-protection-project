@@ -21,7 +21,7 @@ export const routes:RouteRecordRaw[] = [
                 },
                 component:OverView
             },
-            // 五乱
+            // 问题2
             {
                 path:"confusion5",
                 meta:{
@@ -30,7 +30,7 @@ export const routes:RouteRecordRaw[] = [
                 },
                 component: Confusion5
             },
-            // 水质空气
+            // 问题3
             {
                 path:"water-air",
                 meta:{
@@ -39,7 +39,7 @@ export const routes:RouteRecordRaw[] = [
                 },
                 component:WaterAir
             },
-            // 防火
+            // 问题4
             {
                 path:"fire-alarm",
                 meta:{

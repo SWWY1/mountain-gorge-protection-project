@@ -1,11 +1,12 @@
 <template>
     <div class="container">
         <!-- 综合展示 -->
-        <OverviewLeftCard class="overview-left"/>      
+        <OverviewLeftCard class="overview-left" />
         <!-- 中间-底部 -->
-        <Body class="body-center"/>
-        <!-- 五乱 -->
-        <Confusion5Count class="confusion5-right"/>
+
+        <Body class="body-center" />
+        <!-- 问题2 -->
+        <Confusion5Count class="confusion5-right" />
     </div>
 </template>
 
@@ -17,20 +18,23 @@ import Confusion5Count from '../components/Confusion5Count.vue';
 </script>
 
 <style scoped lang='less'>
-.container{
+.container {
     pointer-events: none;
     display: flex;
     font-family: "Source Han Sans CN";
-    .overview-left{
+
+    .overview-left {
         width: 602px;
         height: 825px;
         margin-left: 40px;
     }
-    .body-center{
+
+    .body-center {
         width: 1276px;
         height: 825px;
     }
-    .confusion5-right{
+
+    .confusion5-right {
         width: 602px;
         height: 825px;
         margin-right: 40px;

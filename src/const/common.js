@@ -12,7 +12,7 @@ export const MENULISTLEFT = [
         component: OverView,
     },
     {
-        name: '五乱专题',
+        name: '专题2',
         path: '/Confusion5',
         component: Confusion5,
 
@@ -20,13 +20,13 @@ export const MENULISTLEFT = [
 ]
 export const MENULISTRIGHT = [
     {
-        name: '水质空气专题',
+        name: '专题3',
         path: '/WaterAir',
         component: WaterAir,
 
     },
     {
-        name: '防火专题',
+        name: '专题4',
         path: '/FireAlarm',
         component: FireAlarm,
     }

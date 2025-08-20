@@ -6,10 +6,10 @@
 </template>
 
 <script>
-export default{
-    data(){
-        return{
-            resourceData:['地理时空','专项整治','清除',]
+export default {
+    data() {
+        return {
+            resourceData: ['选项1', '选项2', '选项3',]
         }
     }
 }
@@ -17,11 +17,26 @@ export default{
 
 <style scoped lang='less'>
 @keyframes bounce {
-    0%{opacity: 0.2; transform: translateY(0) scale(1); text-shadow: none;}
-    50% {opacity: 0.5; transform: translateY(-50px) scale(1.1); text-shadow: 0 0 5px #dcfef150,0 0 10px #dcfef150,0 0 15px #dcfef150,0 0 20px #dcfef150;}
-    100%{opacity: 1; transform: translateY(0) scale(1); text-shadow: none;}
+    0% {
+        opacity: 0.2;
+        transform: translateY(0) scale(1);
+        text-shadow: none;
+    }
+
+    50% {
+        opacity: 0.5;
+        transform: translateY(-50px) scale(1.1);
+        text-shadow: 0 0 5px #dcfef150, 0 0 10px #dcfef150, 0 0 15px #dcfef150, 0 0 20px #dcfef150;
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+        text-shadow: none;
+    }
 }
-.resource{
+
+.resource {
     width: 86px;
     height: 76px;
     display: flex;
@@ -33,12 +48,11 @@ export default{
     background-image: url('../assets/images/地理时空.png');
     background-repeat: no-repeat;
     animation: bounce 1s ease 1;
-    span{
-        background: linear-gradient(
-        180deg,
-        #FFFBF3 16%,
-        #36D59A 100%
-        );
+
+    span {
+        background: linear-gradient(180deg,
+                #FFFBF3 16%,
+                #36D59A 100%);
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
         font-size: 18px;
@@ -46,20 +60,20 @@ export default{
         font-weight: 500;
     }
 }
-.resource:hover{
+
+.resource:hover {
     transform: scale(1.1);
-    span{
-        background: linear-gradient(
-        180deg,
-        #FFFBF3 16%,
-        #36D59A 100%
-        );
+
+    span {
+        background: linear-gradient(180deg,
+                #FFFBF3 16%,
+                #36D59A 100%);
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
         font-size: 18px;
         color: #36D59A;
         font-weight: 500;
-                filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.8));
+        filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.8));
     }
 }
 </style>

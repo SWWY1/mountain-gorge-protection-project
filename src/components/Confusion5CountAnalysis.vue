@@ -1,39 +1,39 @@
 <template>
-    <div class="container">        
-        <div class="nav"><span>五乱事件统计统计分析</span></div>
+    <div class="container">
+        <div class="nav"><span>事件2统计统计分析</span></div>
         <!-- 左侧环比图 -->
         <div class="total-left">
             <div class="title-left">
-                <span>五乱事件变化同环比</span>
+                <span>事件2变化同环比</span>
             </div>
             <div ref="chartBar" class="bar-chart">
-                <Confusion5AnalysisChange/>
+                <Confusion5AnalysisChange />
             </div>
         </div>
         <!-- 右侧趋势图 -->
         <div class="total-right">
             <div class="title-line">
-                <span>五乱事件变化趋势图</span>
+                <span>事件2变化趋势图</span>
             </div>
             <div ref="chartLine" class="chart-line">
-                
+
             </div>
         </div>
     </div>
 </template>
 
 <script setup lang='ts'>
-import { ref,onMounted,onBeforeUnmount } from 'vue';
-import * as echarts from 'echarts';  
+import { ref, onMounted, onBeforeUnmount } from 'vue';
+import * as echarts from 'echarts';
 import Confusion5AnalysisChange from './Confusion5AnalysisChange.vue';
 
-onMounted(()=>{
+onMounted(() => {
     initRightChart()
 })
 
 const chartLine = ref()
 let lineChart;
-const initRightChart=() => {
+const initRightChart = () => {
     lineChart = echarts.init(chartLine.value)
     lineChart.setOption(
         {
@@ -43,47 +43,47 @@ const initRightChart=() => {
             legend: {
                 data: [
                     {
-                        name:'乱采乱挖',
-                        textStyle:{
-                            color:'#fff',
-                            fontSize:8
+                        name: '问题1',
+                        textStyle: {
+                            color: '#fff',
+                            fontSize: 8
                         },
-                        icon:'../assets/images/line图例-4.png'
+                        icon: '../assets/images/line图例-4.png'
                     },
                     {
-                        name:'乱搭乱建',
-                        textStyle:{
-                            color:'#EFF2F1',
-                            fontSize:8
+                        name: '问题2',
+                        textStyle: {
+                            color: '#EFF2F1',
+                            fontSize: 8
                         },
-                        icon:'../assets/images/line图例-4.png'
+                        icon: '../assets/images/line图例-4.png'
                     },
                     {
-                        name:'乱排乱放',
-                        textStyle:{
-                            color:'#EFF2F1',
-                            fontSize:8
+                        name: '问题3',
+                        textStyle: {
+                            color: '#EFF2F1',
+                            fontSize: 8
                         },
-                        icon:'../assets/images/line图例-4.png'
+                        icon: '../assets/images/line图例-4.png'
                     },
                     {
-                        name:'乱捕乱猎',
-                        textStyle:{
-                            color:'#EFF2F1',
-                            fontSize:8
+                        name: '问题4',
+                        textStyle: {
+                            color: '#EFF2F1',
+                            fontSize: 8
                         },
-                        icon:'../assets/images/line图例-4.png'
+                        icon: '../assets/images/line图例-4.png'
                     },
                     {
-                        name:'乱砍乱伐',
-                        textStyle:{
-                            color:'#EFF2F1',
-                            fontSize:8,
+                        name: '问题5',
+                        textStyle: {
+                            color: '#EFF2F1',
+                            fontSize: 8,
                         },
-                        icon:'../assets/images/line图例-4.png'
+                        icon: '../assets/images/line图例-4.png'
                     }
                 ],
-                itemWidth:4,
+                itemWidth: 4,
                 itemHeight: 11
             },
             grid: {
@@ -100,62 +100,62 @@ const initRightChart=() => {
                 type: 'category',
                 boundaryGap: true,
                 data: ['2月', '4月', '6月', '8月', '10月', '12月'],
-                axisLabel:{
-                    color:'white'
+                axisLabel: {
+                    color: 'white'
                 }
             },
             yAxis: {
                 type: 'value',
-                min:0,
-                max:30,
-                splitLine:{
-                    lineStyle:{
-                        type:'dashed',
-                        color:'#38554E'
+                min: 0,
+                max: 30,
+                splitLine: {
+                    lineStyle: {
+                        type: 'dashed',
+                        color: '#38554E'
                     }
                 }
             },
             series: [
                 {
-                name: '乱采乱挖',
-                type: 'line',
-                color:'#DE2DEE',
-                data: [27, 29, 21, 18, 21, 22],
+                    name: '问题1',
+                    type: 'line',
+                    color: '#DE2DEE',
+                    data: [27, 29, 21, 18, 21, 22],
                 },
                 {
-                name: '乱搭乱建',
-                type: 'line',
-                color:'#FFC144',
-                smooth: true,
-                data: [24, 18, 9, 10, 14, 18]
+                    name: '问题2',
+                    type: 'line',
+                    color: '#FFC144',
+                    smooth: true,
+                    data: [24, 18, 9, 10, 14, 18]
                 },
                 {
-                name: '乱排乱放',
-                type: 'line',
-                color:'#00FFC0',
-                data: [22, 15, 16, 13, 16, 20]
+                    name: '问题3',
+                    type: 'line',
+                    color: '#00FFC0',
+                    data: [22, 15, 16, 13, 16, 20]
                 },
                 {
-                name: '乱捕乱猎',
-                type: 'line',
-                color:'#04B4F6',
-                smooth: true,
-                data: [20, 21, 12, 10, 11, 15]
+                    name: '问题4',
+                    type: 'line',
+                    color: '#04B4F6',
+                    smooth: true,
+                    data: [20, 21, 12, 10, 11, 15]
                 },
                 {
-                name: '乱砍乱伐',
-                type: 'line',
-                color:'#FF5858',
-                data: [18, 14, 19, 15, 10, 12]
+                    name: '问题5',
+                    type: 'line',
+                    color: '#FF5858',
+                    data: [18, 14, 19, 15, 10, 12]
                 }
             ]
         }
     )
-    const obs2 =new ResizeObserver(()=>{
+    const obs2 = new ResizeObserver(() => {
         lineChart.resize()
-        })
+    })
     obs2.observe(chartLine.value)
-    onBeforeUnmount( ()=>{
+    onBeforeUnmount(() => {
         obs2.disconnect()
     })
 }
@@ -163,51 +163,62 @@ const initRightChart=() => {
 
 <style scoped lang='less'>
 @keyframes fadeIn {
-    from{
+    from {
         opacity: 0;
     }
-    to{
+
+    to {
         opacity: 1;
     }
 }
+
 @keyframes sideInRight {
-    from{
+    from {
         opacity: 0;
         transform: translateX(100%);
     }
-    to{
+
+    to {
         opacity: 1;
         transform: translateX(0);
     }
 }
+
 @keyframes spinner {
-    0% { transform: rotate(0deg); }
-    100% { transform: rotate(360deg); }
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
 }
-.container{
+
+.container {
     pointer-events: auto;
-    background-image: url('../assets/images/五乱背景.png');
-    .nav{
+    background-image: url('../assets/images/问题2背景.png');
+
+    .nav {
         width: 100%;
         height: 36px;
         display: flex;
         font-size: 18px;
         align-items: center;
         background-image: url('../assets/images/左-天空地网.png');
-        animation: fadeIn 1.5s ease,sideInRight 1.5s ease;
-        span{
+        animation: fadeIn 1.5s ease, sideInRight 1.5s ease;
+
+        span {
             margin-left: 36px;
-            background: linear-gradient(
-            180deg,
-            #EAF9F7 16%,
-            #61CDA7 100%
-            );
+            background: linear-gradient(180deg,
+                    #EAF9F7 16%,
+                    #61CDA7 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
         }
     }
-    .total-left{
-        .title-left{
+
+    .total-left {
+        .title-left {
             width: 264px;
             height: 19px;
             line-height: 16px;
@@ -216,13 +227,15 @@ const initRightChart=() => {
             background-image: url('../assets/images/资源监测.png');
             background-repeat: no-repeat;
             animation: sideInRight 1.5s ease;
-            span{
+
+            span {
                 margin-left: 20px;
                 font-size: 15px;
                 color: #fff;
             }
         }
-        .bar-chart{
+
+        .bar-chart {
             width: 258px;
             height: 300px;
             margin-top: 18px;
@@ -230,8 +243,9 @@ const initRightChart=() => {
             animation: fadeIn 3s ease;
         }
     }
-    .total-right{
-        .title-line{
+
+    .total-right {
+        .title-line {
             width: 264px;
             height: 19px;
             line-height: 16px;
@@ -240,13 +254,15 @@ const initRightChart=() => {
             background-image: url('../assets/images/资源监测.png');
             background-repeat: no-repeat;
             animation: sideInRight 1.5s ease;
-            span{
+
+            span {
                 margin-left: 20px;
                 font-size: 15px;
                 color: #fff;
             }
         }
-        .chart-line{
+
+        .chart-line {
             width: 264px;
             height: 250px;
             margin-top: 18px;

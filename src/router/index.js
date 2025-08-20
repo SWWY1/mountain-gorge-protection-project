@@ -14,12 +14,12 @@ const routes = [
 
             {
                 path:"/Confusion5",
-                component: ()=>import("../views/Confusion5.vue")/*五乱展示*/
+                component: ()=>import("../views/Confusion5.vue")/*问题2展示*/
             },
 
             {
                 path: '/WaterAir',
-                component: () =>import("../views/WaterAir.vue/") /*水质空气专题*/
+                component: () =>import("../views/WaterAir.vue/") /*专题3*/
             },
 
             {

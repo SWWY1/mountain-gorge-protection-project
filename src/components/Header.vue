@@ -5,12 +5,12 @@
             <!-- 时间日期 -->
             <div class="time">
                 {{ currentTime }}
-            </div>    
+            </div>
             <div class="date">
                 <span>
-                    {{ dateFormat?.split(' ')[0]  }}
-                    {{ dateFormat?.split(' ')[2]  }}
-                </span> 
+                    {{ dateFormat?.split(' ')[0] }}
+                    {{ dateFormat?.split(' ')[2] }}
+                </span>
             </div>
             <!-- 导航按钮 -->
             <router-link v-for="menu in MENULISTLEFT" :to="menu.path" :key="menu.name">
@@ -42,9 +42,9 @@
 </template>
 
 <script setup lang='ts'>
-import {ref,reactive,computed, onMounted,onBeforeUnmount} from 'vue';
-import { MENULISTLEFT,MENULISTRIGHT } from '../const/common.js';
-import {useRoute} from "vue-router";
+import { ref, reactive, computed, onMounted, onBeforeUnmount } from 'vue';
+import { MENULISTLEFT, MENULISTRIGHT } from '../const/common.js';
+import { useRoute } from "vue-router";
 
 const route = useRoute();
 
@@ -107,26 +107,31 @@ onBeforeUnmount(() => {
 
 <style scoped lang='less'>
 @keyframes sideInTop {
-    0%{
+    0% {
         opacity: 0;
         transform: translateY(-30px) scale(1);
     }
-    50%{
+
+    50% {
         opacity: 0.5;
         transform: translateY(-15px) scale(1.1);
     }
-    100%{
+
+    100% {
         opacity: 1;
         transform: translateY(0) scale(1);
     }
 }
-.container{
+
+.container {
     animation: sideInTop 1s ease;
-    .left-nav{
-        display: flex;  
+
+    .left-nav {
+        display: flex;
         text-align: center;
         align-items: center;
-        .time{
+
+        .time {
             width: 122px;
             height: 25px;
             font-size: 31px;
@@ -135,7 +140,8 @@ onBeforeUnmount(() => {
             color: #E1E5E4;
             letter-spacing: 1px;
         }
-        .date{
+
+        .date {
             width: 61px;
             height: 40px;
             font-size: 10px;
@@ -145,6 +151,7 @@ onBeforeUnmount(() => {
             letter-spacing: 0px;
             margin-right: 102px;
         }
+
         /*.overview{
             width: 177px;
             height: 42px;
@@ -176,7 +183,7 @@ onBeforeUnmount(() => {
                 }
             }
         }*/
-        a{
+        a {
             width: 177px;
             height: 42px;
             font-size: 22px;
@@ -184,32 +191,33 @@ onBeforeUnmount(() => {
             line-height: 42px;
             margin-left: 21px;
             background: url('../assets/images/五乱专题-绿.png') no-repeat;
-            filter: drop-shadow(0.717px 1.867px 2.5px rgba(25,17,0,0.35));
+            filter: drop-shadow(0.717px 1.867px 2.5px rgba(25, 17, 0, 0.35));
             transition: background 0.3s ease-out;
-            span{
-                background: linear-gradient(
-                180deg,
-                #FFFBF3 16%,
-                #15CE89 100%
-                );
+
+            span {
+                background: linear-gradient(180deg,
+                        #FFFBF3 16%,
+                        #15CE89 100%);
                 -webkit-background-clip: text;
                 -webkit-text-fill-color: transparent;
             }
-            &:hover,&.router-link-exact-active{
+
+            &:hover,
+            &.router-link-exact-active {
                 background-image: url('../assets/images/综合展示.png');
-                span{
-                    background: linear-gradient(
-                    180deg,
-                    #FFFBF3 16%,
-                    #FFC44E 100%
-                );
-                -webkit-background-clip: text;
-                -webkit-text-fill-color: transparent;
+
+                span {
+                    background: linear-gradient(180deg,
+                            #FFFBF3 16%,
+                            #FFC44E 100%);
+                    -webkit-background-clip: text;
+                    -webkit-text-fill-color: transparent;
                 }
             }
         }
     }
-    .center-nav{
+
+    .center-nav {
         width: 371px;
         height: 20px;
         font-size: 36px;
@@ -219,23 +227,24 @@ onBeforeUnmount(() => {
         font-weight: bold;
         letter-spacing: 4px;
         font-family: Arial, Helvetica, sans-serif;
-        filter: drop-shadow(0.927px 2.853px 0px rgba(9,65,44,0.57));
-        span{           
+        filter: drop-shadow(0.927px 2.853px 0px rgba(9, 65, 44, 0.57));
+
+        span {
             padding-left: 35px;
-            background: linear-gradient(
-            180deg,
-            #FFFBF3 16%,
-            #15CE89 100%
-            );
+            background: linear-gradient(180deg,
+                    #FFFBF3 16%,
+                    #15CE89 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
         }
     }
-    .right-nav{
-        display: flex;  
+
+    .right-nav {
+        display: flex;
         text-align: center;
         align-items: center;
-        a{
+
+        a {
             width: 177px;
             height: 42px;
             font-size: 22px;
@@ -244,30 +253,31 @@ onBeforeUnmount(() => {
             margin-right: 21px;
             text-align: center;
             background: url('../assets/images/五乱专题-绿.png') no-repeat;
-            filter: drop-shadow(0.717px 1.867px 2.5px rgba(25,17,0,0.35));
+            filter: drop-shadow(0.717px 1.867px 2.5px rgba(25, 17, 0, 0.35));
             transition: background 0.3s ease-out;
-            span{
-                background: linear-gradient(
-                180deg,
-                #FFFBF3 16%,
-                #15CE89 100%
-                );
+
+            span {
+                background: linear-gradient(180deg,
+                        #FFFBF3 16%,
+                        #15CE89 100%);
                 -webkit-background-clip: text;
                 -webkit-text-fill-color: transparent;
             }
-            &:hover,&.router-link-exact-active{
+
+            &:hover,
+            &.router-link-exact-active {
                 background-image: url('../assets/images/综合展示.png');
-                span{
-                    background: linear-gradient(
-                    180deg,
-                    #FFFBF3 16%,
-                    #FFC44E 100%
-                    );
+
+                span {
+                    background: linear-gradient(180deg,
+                            #FFFBF3 16%,
+                            #FFC44E 100%);
                     -webkit-background-clip: text;
                     -webkit-text-fill-color: transparent;
                 }
             }
         }
+
         /*.fire-alarm{
             width: 177px;
             height: 42px;
@@ -300,28 +310,32 @@ onBeforeUnmount(() => {
                 }
             }
         }*/
-        .weather{
+        .weather {
             color: #E1E5E4;
             width: 92px;
             height: 35px;
             margin-left: 216px;
             font-size: 14px;
-            img{
+
+            img {
                 width: 22px;
                 height: 16px;
                 margin-right: 13px;
             }
-            .temp{
+
+            .temp {
                 color: #1BD78A;
                 width: 55px;
                 height: 13px;
                 font-size: 13px;
             }
-            .air{
+
+            .air {
                 color: #E1E5E4;
                 display: block;
             }
-            .type{
+
+            .type {
                 color: #1BD78A;
             }
         }

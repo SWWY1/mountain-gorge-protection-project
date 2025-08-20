@@ -10,39 +10,39 @@
 </template>
 
 <script>
-export default{
-    data(){
-        return{
-            eventsData:[
+export default {
+    data() {
+        return {
+            eventsData: [
                 {
-                    num:886,
-                    unit:'件',
-                    title:'乱采乱挖',
+                    num: 101,
+                    unit: '件',
+                    title: '问题1',
                 },
                 {
-                    num:145,
-                    unit:'件',
-                    title:'乱搭乱建',
+                    num: 202,
+                    unit: '件',
+                    title: '问题2',
                 },
                 {
-                    num:85,
-                    unit:'件',
-                    title:'乱排乱放',
+                    num: 303,
+                    unit: '件',
+                    title: '问题3',
                 },
                 {
-                    num:125,
-                    unit:'件',
-                    title:'乱捕乱猎',
+                    num: 404,
+                    unit: '件',
+                    title: '问题4',
                 },
                 {
-                    num:36,
-                    unit:'件',
-                    title:'乱砍乱伐',
+                    num: 505,
+                    unit: '件',
+                    title: '问题5',
                 },
                 {
-                    num:25,
-                    unit:'件',
-                    title:'其他告警',
+                    num: 606,
+                    unit: '件',
+                    title: '其他问题',
                 },
             ]
         }
@@ -50,64 +50,87 @@ export default{
 }
 </script>
 
-<style  lang='less'>
+<style lang='less'>
 @keyframes bounce {
-    0%{opacity: 0.2; transform: translateY(0) scale(1); background-image: url('../assets/images/175乱搭乱建.png');}
-    50% {opacity: 0.5; transform: translateY(-50px) scale(1.1); background-image: url('../assets/images/886乱采乱挖.png');}
-    100%{opacity: 1; transform: translateY(0) scale(1); background-image: url('../assets/images/175乱搭乱建.png');}
+    0% {
+        opacity: 0.2;
+        transform: translateY(0) scale(1);
+        background-image: url('../assets/images/175问题2.png');
+    }
+
+    50% {
+        opacity: 0.5;
+        transform: translateY(-50px) scale(1.1);
+        background-image: url('../assets/images/886问题1.png');
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+        background-image: url('../assets/images/175问题2.png');
+    }
 }
-.container-events{
+
+.container-events {
     width: 1356px;
     display: flex;
     justify-content: center;
     pointer-events: auto;
-    .events{
+
+    .events {
         display: flex;
         width: 161px;
         height: 66px;
-        transform: translate(0,0) scale(1);
+        transform: translate(0, 0) scale(1);
         align-items: center;
         justify-content: center;
-        transition: background-image,transform 0.2s ease-in;
-        background-image: url('../assets/images/175乱搭乱建.png');
+        transition: background-image, transform 0.2s ease-in;
+        background-image: url('../assets/images/175问题2.png');
         background-repeat: no-repeat;
         color: #fff;
         margin: 30px 9px;
         vertical-align: bottom;
         animation: bounce 1s ease;
-        .events-num{
+
+        .events-num {
             color: #ffc144;
             font-size: 24px;
             font-weight: bold;
         }
-        .events-unit{
+
+        .events-unit {
             color: #ffc144;
             font-size: 15px;
             font-weight: 100;
             margin-left: 4px;
             margin-right: 10px;
         }
-        .events-title{
+
+        .events-title {
             font-size: 15px;
             font-weight: 500;
         }
     }
-    .events:hover{
+
+    .events:hover {
         color: #FFB0B0;
-        transform: translate(0,-10px) scale(1.1);
-        background-image: url('../assets/images/886乱采乱挖.png');
+        transform: translate(0, -10px) scale(1.1);
+        background-image: url('../assets/images/886问题1.png');
         background-repeat: no-repeat;
-        .events-num{
+
+        .events-num {
             font-size: 24px;
             font-weight: bold;
             color: #FFB0B0;
         }
-        .events-unit{
+
+        .events-unit {
             font-size: 15px;
             font-weight: 100;
             color: #FFB0B0;
         }
-        .events-title{
+
+        .events-title {
             font-size: 15px;
             font-weight: 500;
         }

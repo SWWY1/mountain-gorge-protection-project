@@ -3,7 +3,7 @@
         <!-- 警情通知 -->
         <div class="alarm">
             <img src="../assets/images/铃铛.png" alt="">
-            <span>今日接收问题线索5条：其中五乱4条、火情通告1条、水质空气1条...</span>
+            <span>今日接收问题线索5条：其中问题一4条、问题二1条、问题三1条...</span>
         </div>
     </div>
 </template>
@@ -13,16 +13,29 @@
 
 <style scoped lang='less'>
 @keyframes breathing {
-    0% { opacity: 0.8; transform: scale(1); }
-    50% { opacity: 1; transform: scale(1.1); }
-    100% { opacity: 0.8; transform: scale(1); }
+    0% {
+        opacity: 0.8;
+        transform: scale(1);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.1);
+    }
+
+    100% {
+        opacity: 0.8;
+        transform: scale(1);
+    }
 }
-.container{
+
+.container {
     width: 1356px;
     height: 50px;
     margin: 40px auto 0;
     align-items: center;
-    .alarm{
+
+    .alarm {
         width: 800px;
         height: 43px;
         display: flex;
@@ -31,15 +44,17 @@
         background-image: url('../assets/images/top-警情通告.png');
         background-repeat: no-repeat;
         animation: breathing 1.5s ease infinite;
-        img{
+
+        img {
             width: 19px;
             height: 23px;
             margin-right: 7px;
         }
-        span{
+
+        span {
             font-size: 16px;
             line-height: 34px;
-            text-transform: uppercase; 
+            text-transform: uppercase;
             color: #ffe3ab;
         }
     }
